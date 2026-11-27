@@ -11,6 +11,7 @@
 ## 在线查询 / npm
 
 - **网页版**：<https://halosunqaq.github.io/gpu-cpu-tiers/> —— 输入 `i9-14900K`、`RTX 5070 Ti`、`骁龙 8 Elite`、`Switch 2`，直接看它属于第几档、相当于桌面什么水平，也能翻完 22 张原表。
+- **npm 包**：<https://www.npmjs.com/package/gpu-cpu-tiers>
 - **命令行**：
 
   ```bash

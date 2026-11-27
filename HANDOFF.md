@@ -9,7 +9,7 @@
 
 - 工作区：`C:\Users\user\Desktop\项目助手\`（AGENTS.md：本工作区用于放置发布到 GitHub 上的项目，每个项目独立文件夹）
 - 项目目录：`项目助手\gpu-cpu-tiers\`，**它自己就是独立 git 仓库**（`main` 分支）。外层 `项目助手\.git` 没有任何提交，且 `.gitignore` 继续忽略本目录，不要往里塞东西。
-- 当前状态：**内容、网页、npm 包均已就绪，本地已提交；GitHub 仓库与 npm 发布待执行**（凭据问题见 §8）。
+- 当前状态：**已发布**。仓库 <https://github.com/HaloSunQAQ/gpu-cpu-tiers>，站点 <https://halosunqaq.github.io/gpu-cpu-tiers/>，npm `gpu-cpu-tiers@1.0.0`。
 - 上一轮工作区是 `Desktop\聊天助手\`，旧副本已不要（见 §9）。
 
 ## 二、做到哪了
@@ -23,7 +23,7 @@
 | npm 包（`gpu-cpu-tiers` + CLI） | 完成，`lib/`，`npm test` 通过 |
 | LICENSE（MIT + 数据 CC BY 4.0） | 完成 |
 | 首次提交 | 完成（提交信息见 §8） |
-| 推 GitHub / 开 Pages / `npm publish` | **未做**（需先处理 §8 的登录） |
+| 推 GitHub / 开 Pages / `npm publish` | **已完成**（2026-11-27）：仓库、Pages、npm 1.0.0 均已上线 |
 | 22 张表的完整海报（PNG） | 未做，只有 `posters/_probe` 里 4 张试渲染 |
 
 ## 三、目录地图
@@ -122,33 +122,25 @@ CPU-GPU-SoC_代际档位表_v2.xlsx
 - 表头、行头、空单元格的底色都来自 xlsx；深色主题下空单元格不要写内联背景，交给 CSS。
 - 站点是纯静态：`file://` 双击可能被某些浏览器拦 fetch，但数据已内联为 `data.js`，不依赖网络。
 
-## 八、发布（下一步就做这个）
+## 八、发布
 
-### GitHub
-- 已确认保存的 git 凭据账号：**HaloSunQAQ**（有 `repo`、`workflow` scope）。仓库尚不存在。
-- 建议仓库名 `gpu-cpu-tiers`，public；Pages 源设为 **main 分支 `/docs`**。
-- 首次提交信息：`feat: 22 表版档位表 + GitHub Pages 查询站 + npm 包`。
-- 命令（仓库建好后）：
+### 已上线
+- GitHub：<https://github.com/HaloSunQAQ/gpu-cpu-tiers>（public，`main`）
+- Pages：<https://halosunqaq.github.io/gpu-cpu-tiers/>（源：main 分支 `/docs`）
+- npm：<https://www.npmjs.com/package/gpu-cpu-tiers>（1.0.0）
 
-  ```powershell
-  cd C:\Users\user\Desktop\项目助手\gpu-cpu-tiers
-  git remote add origin https://github.com/HaloSunQAQ/gpu-cpu-tiers.git
-  git push -u origin main
-  ```
+### 发新版本
+1. 改完内容、跑 `python scripts/build_site_data.py` + `npm test`。
+2. `npm version patch`（或 minor / major），`git push`。
+3. `npm stage publish`（staging 不需要 2FA），记下 stage id。
+4. 到 <https://www.npmjs.com/settings/halosun/staged-packages> 点「批准」，用安全密钥完成 2FA。**CLI 的 `npm stage approve` 只认 TOTP，不认安全密钥**，所以本机走网页审批最省事。
+5. 验证：`npm view gpu-cpu-tiers version`、`npx gpu-cpu-tiers 14900K`。
 
-- Pages 地址：`https://halosunqaq.github.io/gpu-cpu-tiers/`（API 开 Pages：`POST /repos/HaloSunQAQ/gpu-cpu-tiers/pages`，source `main` + `/docs`）。
-
-### npm
-- 包名 `gpu-cpu-tiers`（已确认 npm 上未占用），版本 `1.0.0`，`files` 只含 `lib/`、README、两份 LICENSE。
-- 本机 **npm 未登录**（无 `~/.npmrc`，`npm whoami` 报 ENEEDAUTH）。先 `npm login`（建议 `--auth-type=web`），再：
-
-  ```powershell
-  cd C:\Users\user\Desktop\项目助手\gpu-cpu-tiers
-  npm publish --otp=<一次性验证码>
-  ```
-
-- 发布后验证：`npm view gpu-cpu-tiers version`、`npx gpu-cpu-tiers 14900K`。
-- 不要提交 `node_modules/`、`*.tgz`、`.npmrc`。
+### 注意
+- 账户已开 2FA（安全密钥/passkey，存在浏览器里），首次新包与每次批准都要过这个验证。
+- 本机 `~/.npmrc` 里的 token 是 **stage-only** 粒度：只能 stage，不能直接 publish；别把它当万能发布 token。
+- 不要把 token、`~/.npmrc`、`*.tgz` 提交进仓库。
+- GitHub 凭据走系统 Git Credential Manager（账号 HaloSunQAQ），`git push` 直接可用。
 
 ## 九、遗留与清理建议
 
