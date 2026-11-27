@@ -9,7 +9,7 @@
 
 - 工作区：`C:\Users\user\Desktop\项目助手\`（AGENTS.md：本工作区用于放置发布到 GitHub 上的项目，每个项目独立文件夹）
 - 项目目录：`项目助手\gpu-cpu-tiers\`，**它自己就是独立 git 仓库**（`main` 分支）。外层 `项目助手\.git` 没有任何提交，且 `.gitignore` 继续忽略本目录，不要往里塞东西。
-- 当前状态：**已发布**。仓库 <https://github.com/HaloSunQAQ/gpu-cpu-tiers>，站点 <https://halosunqaq.github.io/gpu-cpu-tiers/>，npm `gpu-cpu-tiers@1.0.0`。
+- 当前状态：**已发布**。仓库 <https://github.com/HaloSunQAQ/gpu-cpu-tiers>，站点 <https://halosunqaq.github.io/gpu-cpu-tiers/>，npm `gpu-cpu-tiers@1.0.1`（2026-11-27 起界面统一写作「显卡」）。
 - 上一轮工作区是 `Desktop\聊天助手\`，旧副本已不要（见 §9）。
 
 ## 二、做到哪了
@@ -23,7 +23,7 @@
 | npm 包（`gpu-cpu-tiers` + CLI） | 完成，`lib/`，`npm test` 通过 |
 | LICENSE（MIT + 数据 CC BY 4.0） | 完成 |
 | 首次提交 | 完成（提交信息见 §8） |
-| 推 GitHub / 开 Pages / `npm publish` | **已完成**（2026-11-27）：仓库、Pages、npm 1.0.0 均已上线 |
+| 推 GitHub / 开 Pages / `npm publish` | **已完成**（2026-11-27）：仓库、Pages、npm 1.0.1 均已上线 |
 | 22 张表的完整海报（PNG） | 未做，只有 `posters/_probe` 里 4 张试渲染 |
 
 ## 三、目录地图
@@ -129,7 +129,7 @@ CPU-GPU-SoC_代际档位表_v2.xlsx
 ### 已上线
 - GitHub：<https://github.com/HaloSunQAQ/gpu-cpu-tiers>（public，`main`）
 - Pages：<https://halosunqaq.github.io/gpu-cpu-tiers/>（源：main 分支 `/docs`）
-- npm：<https://www.npmjs.com/package/gpu-cpu-tiers>（1.0.0）
+- npm：<https://www.npmjs.com/package/gpu-cpu-tiers>（1.0.1）
 
 ### 发新版本
 1. 改完内容、跑 `python scripts/build_site_data.py` + `npm test`。
