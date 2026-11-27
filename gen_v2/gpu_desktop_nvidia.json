@@ -1,0 +1,1718 @@
+{
+ "sheet_name": "桌面GPU·NVIDIA",
+ "title": "桌面 GPU · NVIDIA · 代际 × 档位",
+ "subtitle": "3DMark Time Spy · 2002–2026",
+ "footnote": "布局：一张表只放一家（NVIDIA / AMD 分开），行=架构代际，列=该代产品档位；SUPER / Ti / XT / GRE 等刷新波次并入家族单元格，不单独占行。\n跑分口径：3DMark Time Spy Graphics。2003–2012 段为按频率/流处理器/理论算力拟合的硬估算（带 ~，误差约 ±30%~±80%），2013 年起为站点实测/基准分。\n着色：全表统一的绝对色标（<1000 / 2000 / 4000 / 8000 / 16000 / 32000，二倍递增，深蓝=低、深红=高），格内取家族最高分；所以本表最强格不一定是红色。列自左向右由强到弱、行自上而下由新到旧（左上角=最新+最强）。同格最多列 3 个家族，由弱到强排列。",
+ "vendors": [
+  {
+   "name": "NVIDIA",
+   "cols": [
+    "TITAN / 90",
+    "80",
+    "70",
+    "60",
+    "50",
+    "30 · GT"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "label": "GeForce FX (Rankine)",
+   "sub": "2003",
+   "cells": {
+    "NVIDIA": [
+     [],
+     [],
+     [
+      {
+       "family": "NVIDIA GeForce FX 5700",
+       "color_score": 67.0,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce FX 5700",
+         "suffix": "",
+         "score": 67.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [
+      {
+       "family": "NVIDIA GeForce FX 5200",
+       "color_score": 50.0,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce FX 5200",
+         "suffix": "",
+         "score": 50.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "NVIDIA GeForce FX 5500",
+       "color_score": 42.0,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce FX 5500",
+         "suffix": "",
+         "score": 42.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "GeForce 6/7 (Curie)",
+   "sub": "2004–2006",
+   "cells": {
+    "NVIDIA": [
+     [],
+     [
+      {
+       "family": "NVIDIA GeForce 7800 GTX 512",
+       "color_score": 248,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce 7800 GTX 512",
+         "suffix": "GTX 512",
+         "score": 248,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "NVIDIA GeForce 6800 GT",
+       "color_score": 127.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce 6800 GT",
+         "suffix": "GT",
+         "score": 137.0,
+         "est": true
+        },
+        {
+         "name": "NVIDIA GeForce 6800 Ultra",
+         "suffix": "Ultra",
+         "score": 137.0,
+         "est": true
+        },
+        {
+         "name": "NVIDIA GeForce 6800 GS",
+         "suffix": "GS",
+         "score": 130,
+         "est": true
+        },
+        {
+         "name": "NVIDIA GeForce 6800",
+         "suffix": "",
+         "score": 127.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [
+      {
+       "family": "NVIDIA GeForce 6600",
+       "color_score": 111.0,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce 6600",
+         "suffix": "",
+         "score": 111.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [
+      {
+       "family": "NVIDIA GeForce 6200",
+       "color_score": 92.0,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce 6200",
+         "suffix": "",
+         "score": 92.0,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "GeForce 8 (Tesla G80)",
+   "sub": "2006–2007",
+   "cells": {
+    "NVIDIA": [
+     [],
+     [
+      {
+       "family": "NVIDIA GeForce 8800 Ultra",
+       "color_score": 386.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce 8800 Ultra",
+         "suffix": "Ultra",
+         "score": 386.0,
+         "est": true
+        },
+        {
+         "name": "NVIDIA GeForce 8800 GTX",
+         "suffix": "GTX",
+         "score": 347.0,
+         "est": true
+        },
+        {
+         "name": "NVIDIA GeForce 8800 GT",
+         "suffix": "GT",
+         "score": 329.0,
+         "est": true
+        },
+        {
+         "name": "NVIDIA GeForce 8800 GS",
+         "suffix": "GS",
+         "score": 278.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [
+      {
+       "family": "NVIDIA GeForce 8600 GT",
+       "color_score": 128.0,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce 8600 GT",
+         "suffix": "GT",
+         "score": 128.0,
+         "est": true
+        },
+        {
+         "name": "NVIDIA GeForce 8600 GTS",
+         "suffix": "GTS",
+         "score": 128.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "NVIDIA GeForce 8500 GT",
+       "color_score": 62.0,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce 8500 GT",
+         "suffix": "GT",
+         "score": 62.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce 8400 GS",
+       "color_score": 141.0,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce 8400 GS",
+         "suffix": "GS",
+         "score": 141.0,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "GeForce 9 / GTX 200 (Tesla)",
+   "sub": "2008",
+   "cells": {
+    "NVIDIA": [
+     [
+      {
+       "family": "NVIDIA GeForce GTX 295",
+       "color_score": 700,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 295",
+         "suffix": "",
+         "score": 700,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "NVIDIA GeForce GTX 285",
+       "color_score": 620.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 285",
+         "suffix": "",
+         "score": 620.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "NVIDIA GeForce GTX 280",
+       "color_score": 570.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 280",
+         "suffix": "",
+         "score": 570.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "NVIDIA GeForce 9800 GTX&#x2B;",
+       "color_score": 437.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce 9800 GTX&#x2B;",
+         "suffix": "GTX&#x2B;",
+         "score": 437.0,
+         "est": true
+        },
+        {
+         "name": "GeForce 9800 GT",
+         "suffix": "GT",
+         "score": 394,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     [
+      {
+       "family": "NVIDIA GeForce GTX 260",
+       "color_score": 470.0,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 260",
+         "suffix": "",
+         "score": 470.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "GeForce 9600 GT",
+       "color_score": 347,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "GeForce 9600 GT",
+         "suffix": "GT",
+         "score": 347,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTS 250",
+       "color_score": 480,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "GeForce GTS 250",
+         "suffix": "",
+         "score": 480,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "GeForce 9500 GT",
+       "color_score": 230,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "GeForce 9500 GT",
+         "suffix": "GT",
+         "score": 230,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GT 240",
+       "color_score": 423,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce GT 240",
+         "suffix": "",
+         "score": 423,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "GeForce GT 220",
+       "color_score": 174,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce GT 220",
+         "suffix": "",
+         "score": 174,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "Fermi (GTX 400/500)",
+   "sub": "2010–2011",
+   "cells": {
+    "NVIDIA": [
+     [
+      {
+       "family": "NVIDIA GeForce GTX 590",
+       "color_score": 935.0,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 590",
+         "suffix": "",
+         "score": 935.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "NVIDIA GeForce GTX 580",
+       "color_score": 1050.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 580",
+         "suffix": "",
+         "score": 1050.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "NVIDIA GeForce GTX 480",
+       "color_score": 948.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 480",
+         "suffix": "",
+         "score": 948.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "NVIDIA GeForce GTX 570",
+       "color_score": 943.0,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 570",
+         "suffix": "",
+         "score": 943.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "NVIDIA GeForce GTX 470",
+       "color_score": 802.0,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 470",
+         "suffix": "",
+         "score": 802.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "NVIDIA GeForce GTX 560 Ti",
+       "color_score": 799.0,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 560 Ti",
+         "suffix": "Ti",
+         "score": 878.0,
+         "est": true
+        },
+        {
+         "name": "NVIDIA GeForce GTX 560",
+         "suffix": "",
+         "score": 799.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "NVIDIA GeForce GTX 465",
+       "color_score": 661.0,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 465",
+         "suffix": "",
+         "score": 661.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "NVIDIA GeForce GTX 460",
+       "color_score": 652.0,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 460",
+         "suffix": "",
+         "score": 652.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "NVIDIA GeForce GTX 550 Ti",
+       "color_score": 599.0,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 550 Ti",
+         "suffix": "Ti",
+         "score": 599.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "GeForce GTS 450",
+       "color_score": 246,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "GeForce GTS 450",
+         "suffix": "",
+         "score": 246,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GT 545",
+       "color_score": 237,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce GT 545",
+         "suffix": "",
+         "score": 237,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "GeForce GT 630",
+       "color_score": 173,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce GT 630",
+         "suffix": "",
+         "score": 173,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "GeForce GT 440",
+       "color_score": 156,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce GT 440",
+         "suffix": "",
+         "score": 156,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "Kepler (GTX 600/700/TITAN)",
+   "sub": "2012–2013",
+   "cells": {
+    "NVIDIA": [
+     [
+      {
+       "family": "NVIDIA GeForce GTX TITAN BLACK",
+       "color_score": 3970.0,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX TITAN BLACK",
+         "suffix": "",
+         "score": 3970.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "GeForce GTX TITAN",
+       "color_score": 2881,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "GeForce GTX TITAN",
+         "suffix": "",
+         "score": 2881,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "GeForce GTX TITAN Z",
+       "color_score": 2510,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "GeForce GTX TITAN Z",
+         "suffix": "",
+         "score": 2510,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "NVIDIA GeForce GTX 780 Ti",
+       "color_score": 2790,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 780 Ti",
+         "suffix": "Ti",
+         "score": 3269.0,
+         "est": true
+        },
+        {
+         "name": "GeForce GTX 780",
+         "suffix": "",
+         "score": 2790,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "GeForce GTX 680",
+       "color_score": 2004,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "GeForce GTX 680",
+         "suffix": "",
+         "score": 2004,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 770",
+       "color_score": 2153,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "GeForce GTX 770",
+         "suffix": "",
+         "score": 2153,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "GeForce GTX 670",
+       "color_score": 1838,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "GeForce GTX 670",
+         "suffix": "",
+         "score": 1838,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 760",
+       "color_score": 1660,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "GeForce GTX 760",
+         "suffix": "",
+         "score": 1660,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "GeForce GTX 660 Ti",
+       "color_score": 1194,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "GeForce GTX 660 Ti",
+         "suffix": "Ti",
+         "score": 1616,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 660",
+         "suffix": "",
+         "score": 1194,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 660 OEM",
+         "suffix": "OEM",
+         "score": 1194,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "NVIDIA GeForce GTX 650 Ti",
+       "color_score": 782.0,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "NVIDIA GeForce GTX 650 Ti",
+         "suffix": "Ti",
+         "score": 1118.0,
+         "est": true
+        },
+        {
+         "name": "NVIDIA GeForce GTX 650",
+         "suffix": "",
+         "score": 782.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GT 740",
+       "color_score": 516,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce GT 740",
+         "suffix": "",
+         "score": 516,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "GeForce GT 640",
+       "color_score": 409,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce GT 640",
+         "suffix": "",
+         "score": 409,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "GeForce GT 730",
+       "color_score": 310,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce GT 730",
+         "suffix": "",
+         "score": 310,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "Maxwell (GTX 700/900)",
+   "sub": "2014–2015",
+   "cells": {
+    "NVIDIA": [
+     [
+      {
+       "family": "GeForce GTX TITAN X",
+       "color_score": 5418,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "GeForce GTX TITAN X",
+         "suffix": "",
+         "score": 5418,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 980 Ti",
+       "color_score": 4362,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "GeForce GTX 980 Ti",
+         "suffix": "Ti",
+         "score": 5789,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 980",
+         "suffix": "",
+         "score": 4362,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 970",
+       "color_score": 3646,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "GeForce GTX 970",
+         "suffix": "",
+         "score": 3646,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 960",
+       "color_score": 2300,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "GeForce GTX 960",
+         "suffix": "",
+         "score": 2300,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 950",
+       "color_score": 1903,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "GeForce GTX 950",
+         "suffix": "",
+         "score": 1903,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "GeForce GTX 750 Ti",
+       "color_score": 1169,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "GeForce GTX 750 Ti",
+         "suffix": "Ti",
+         "score": 1276,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 750",
+         "suffix": "",
+         "score": 1169,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 750 GM206",
+         "suffix": "GM206",
+         "score": 1169,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "Pascal (GTX 10)",
+   "sub": "2016–2017",
+   "cells": {
+    "NVIDIA": [
+     [
+      {
+       "family": "TITAN V",
+       "color_score": 13217,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "TITAN V",
+         "suffix": "",
+         "score": 13217,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "TITAN Xp",
+       "color_score": 10208,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "TITAN Xp",
+         "suffix": "",
+         "score": 10208,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "TITAN X Pascal",
+       "color_score": 9844,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "TITAN X Pascal",
+         "suffix": "Pascal",
+         "score": 9844,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 1080 Ti",
+       "color_score": 7565,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "GeForce GTX 1080 Ti",
+         "suffix": "Ti",
+         "score": 9955,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1080",
+         "suffix": "",
+         "score": 7565,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 1070 Ti",
+       "color_score": 6078,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "GeForce GTX 1070 Ti",
+         "suffix": "Ti",
+         "score": 6839,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1070",
+         "suffix": "",
+         "score": 6078,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1070 GDDR5X",
+         "suffix": "GDDR5X",
+         "score": 6078,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 1060 6 GB",
+       "color_score": 4203,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "GeForce GTX 1060 6 GB",
+         "suffix": "6 GB",
+         "score": 4203,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1060 6 GB GDDR5X",
+         "suffix": "6 GB GDDR5X",
+         "score": 4203,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1060 6 GB GP104",
+         "suffix": "6 GB GP104",
+         "score": 4203,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1060 6 GB Rev. 2",
+         "suffix": "6 GB Rev. 2",
+         "score": 4203,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1060 3 GB",
+         "suffix": "3 GB",
+         "score": 3863,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1060 3 GB GP104",
+         "suffix": "3 GB GP104",
+         "score": 3863,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 1050 Ti",
+       "color_score": 1734,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "GeForce GTX 1050 Ti",
+         "suffix": "Ti",
+         "score": 2353,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1050",
+         "suffix": "",
+         "score": 1734,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GT 1030",
+       "color_score": 1087,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce GT 1030",
+         "suffix": "",
+         "score": 1087,
+         "est": false
+        },
+        {
+         "name": "GeForce GT 1030 DDR4",
+         "suffix": "DDR4",
+         "score": 638,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "GeForce GT 1010",
+       "color_score": 543,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce GT 1010",
+         "suffix": "",
+         "score": 543,
+         "est": false
+        },
+        {
+         "name": "GeForce GT 1010 DDR4",
+         "suffix": "DDR4",
+         "score": 543,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "Turing RTX 20",
+   "sub": "2018–2019",
+   "cells": {
+    "NVIDIA": [
+     [
+      {
+       "family": "TITAN RTX",
+       "color_score": 15001,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "TITAN RTX",
+         "suffix": "",
+         "score": 15001,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 2080 Ti",
+       "color_score": 11078,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "GeForce RTX 2080 Ti",
+         "suffix": "Ti",
+         "score": 14622,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 2080 SUPER",
+         "suffix": "SUPER",
+         "score": 11621,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 2080",
+         "suffix": "",
+         "score": 11078,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 2070 SUPER",
+       "color_score": 9088,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "GeForce RTX 2070 SUPER",
+         "suffix": "SUPER",
+         "score": 10169,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 2070",
+         "suffix": "",
+         "score": 9088,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 2060 SUPER",
+       "color_score": 7572,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "GeForce RTX 2060 SUPER",
+         "suffix": "SUPER",
+         "score": 8741,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 2060 12 GB",
+         "suffix": "12 GB",
+         "score": 8024,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 2060",
+         "suffix": "",
+         "score": 7572,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "GTX 16（无光追）",
+   "sub": "2019",
+   "cells": {
+    "NVIDIA": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "GeForce GTX 1660 Ti",
+       "color_score": 5444,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "GeForce GTX 1660 Ti",
+         "suffix": "Ti",
+         "score": 6346,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1660 SUPER",
+         "suffix": "SUPER",
+         "score": 6048,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1660",
+         "suffix": "",
+         "score": 5444,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 1650 SUPER",
+       "color_score": 3566,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "GeForce GTX 1650 SUPER",
+         "suffix": "SUPER",
+         "score": 4694,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1650",
+         "suffix": "",
+         "score": 3566,
+         "est": false
+        },
+        {
+         "name": "GeForce GTX 1650 GDDR6",
+         "suffix": "GDDR6",
+         "score": 3566,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce GTX 1630",
+       "color_score": 2100,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "GeForce GTX 1630",
+         "suffix": "",
+         "score": 2100,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "Ampere (RTX 30)",
+   "sub": "2020–2022",
+   "cells": {
+    "NVIDIA": [
+     [
+      {
+       "family": "GeForce RTX 3090 Ti",
+       "color_score": 19893,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "GeForce RTX 3090 Ti",
+         "suffix": "Ti",
+         "score": 21832,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 3090",
+         "suffix": "",
+         "score": 19893,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 3080 Ti",
+       "color_score": 17662,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "GeForce RTX 3080 Ti",
+         "suffix": "Ti",
+         "score": 19629,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 3080 12 GB",
+         "suffix": "12 GB",
+         "score": 18647,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 3080",
+         "suffix": "",
+         "score": 17662,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 3070 Ti",
+       "color_score": 13641,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "GeForce RTX 3070 Ti",
+         "suffix": "Ti",
+         "score": 14872,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 3070 Ti GA102",
+         "suffix": "Ti GA102",
+         "score": 14872,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 3070",
+         "suffix": "",
+         "score": 13641,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 3060 Ti GDDR6X",
+       "color_score": 8747,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "GeForce RTX 3060 Ti GDDR6X",
+         "suffix": "Ti GDDR6X",
+         "score": 12223,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 3060 Ti",
+         "suffix": "Ti",
+         "score": 11709,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 3060 Ti GA103",
+         "suffix": "Ti GA103",
+         "score": 11709,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 3060 GA104",
+         "suffix": "GA104",
+         "score": 8935,
+         "est": false
+        },
+        {
+         "name": "NVIDIA GeForce RTX 3060 12 GB",
+         "suffix": "12 GB",
+         "score": 8754,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 3060",
+         "suffix": "",
+         "score": 8747,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 3060 8 GB",
+         "suffix": "8 GB",
+         "score": 7384,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 3050 8 GB",
+       "color_score": 6300,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "GeForce RTX 3050 8 GB",
+         "suffix": "8 GB",
+         "score": 6300,
+         "est": true
+        },
+        {
+         "name": "GeForce RTX 3050 8 GB GA107",
+         "suffix": "8 GB GA107",
+         "score": 6200,
+         "est": true
+        },
+        {
+         "name": "GeForce RTX 3050 6 GB",
+         "suffix": "6 GB",
+         "score": 4853,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "Ada (RTX 40)",
+   "sub": "2022–2024",
+   "cells": {
+    "NVIDIA": [
+     [
+      {
+       "family": "GeForce RTX 4090",
+       "color_score": 36328,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "GeForce RTX 4090",
+         "suffix": "",
+         "score": 36328,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 4090 D",
+         "suffix": "D",
+         "score": 34163,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 4080 SUPER",
+       "color_score": 28173,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "GeForce RTX 4080 SUPER",
+         "suffix": "SUPER",
+         "score": 28304,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 4080",
+         "suffix": "",
+         "score": 28173,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 4070 Ti SUPER",
+       "color_score": 17887,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "GeForce RTX 4070 Ti SUPER",
+         "suffix": "Ti SUPER",
+         "score": 24314,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 4070 Ti",
+         "suffix": "Ti",
+         "score": 22771,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 4070 SUPER",
+         "suffix": "SUPER",
+         "score": 21035,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 4070",
+         "suffix": "",
+         "score": 17887,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 4060 Ti 8 GB",
+       "color_score": 10619,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "GeForce RTX 4060 Ti 8 GB",
+         "suffix": "Ti 8 GB",
+         "score": 13484,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 4060 Ti",
+         "suffix": "Ti",
+         "score": 13484,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 4060 Ti 16 GB",
+         "suffix": "Ti 16 GB",
+         "score": 13473,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 4060",
+         "suffix": "",
+         "score": 10619,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "Blackwell (RTX 50)",
+   "sub": "2025–2026",
+   "cells": {
+    "NVIDIA": [
+     [
+      {
+       "family": "GeForce RTX 5090 D",
+       "color_score": 46923,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "GeForce RTX 5090 D",
+         "suffix": "D",
+         "score": 48052,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 5090 D V2",
+         "suffix": "D V2",
+         "score": 46950,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 5090",
+         "suffix": "",
+         "score": 46923,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 5080",
+       "color_score": 32995,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "GeForce RTX 5080",
+         "suffix": "",
+         "score": 32995,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 5070 Ti",
+       "color_score": 22683,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "GeForce RTX 5070 Ti",
+         "suffix": "Ti",
+         "score": 27821,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 5070",
+         "suffix": "",
+         "score": 22683,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 5060 Ti 16 GB",
+       "color_score": 13731,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "GeForce RTX 5060 Ti 16 GB",
+         "suffix": "Ti 16 GB",
+         "score": 16065,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 5060 Ti 8 GB",
+         "suffix": "Ti 8 GB",
+         "score": 15883,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 5060 Ti",
+         "suffix": "Ti",
+         "score": 15882,
+         "est": false
+        },
+        {
+         "name": "GeForce RTX 5060",
+         "suffix": "",
+         "score": 13731,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "GeForce RTX 5050",
+       "color_score": 10205,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "GeForce RTX 5050",
+         "suffix": "",
+         "score": 10205,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  }
+ ]
+}

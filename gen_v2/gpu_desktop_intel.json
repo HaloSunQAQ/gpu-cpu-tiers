@@ -1,0 +1,175 @@
+{
+ "id": "gpu_desktop_intel",
+ "sheet_name": "桌面GPU·Intel",
+ "title": "桌面 GPU · Intel Arc · 代际 × 档位",
+ "subtitle": "Time Spy 显卡分 · 2022–2026",
+ "axis_label": "代际 / 架构",
+ "brand": "Intel",
+ "band_legend": true,
+ "vendors": [
+  {
+   "name": "Intel",
+   "title": "INTEL ARC",
+   "cols": [
+    "旗舰 70 系",
+    "主流 50 系",
+    "入门 30 系",
+    "工作站 Pro"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "label": "Alchemist (DG2)",
+   "sub": "2022–2023 · Xe-HPG · A770 16GB / A750",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "A770",
+       "color_score": 13560.0,
+       "variants": [
+        {
+         "name": "Arc A770",
+         "suffix": "",
+         "score": 13560.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "A750/A580",
+       "color_score": 12453.0,
+       "variants": [
+        {
+         "name": "Arc A580",
+         "suffix": "",
+         "score": 10855.0,
+         "est": false
+        },
+        {
+         "name": "Arc A750",
+         "suffix": "",
+         "score": 12453.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "A380/A310",
+       "color_score": 4235.0,
+       "variants": [
+        {
+         "name": "Arc A310",
+         "suffix": "",
+         "score": 3061.0,
+         "est": false
+        },
+        {
+         "name": "Arc A380",
+         "suffix": "",
+         "score": 4235.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Pro A60/A50/A40",
+       "color_score": 7434.0,
+       "variants": [
+        {
+         "name": "Pro A40",
+         "suffix": "",
+         "score": 3328.0,
+         "est": false
+        },
+        {
+         "name": "Pro A50",
+         "suffix": "",
+         "score": 3328.0,
+         "est": false
+        },
+        {
+         "name": "Pro A60",
+         "suffix": "",
+         "score": 7434.0,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "Battlemage (BMG-G21)",
+   "sub": "2024–2026 · Xe2 · B580 12GB / B570",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "B580",
+       "color_score": 14701.0,
+       "variants": [
+        {
+         "name": "Arc B580",
+         "suffix": "",
+         "score": 14701.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "B570",
+       "color_score": 12600.0,
+       "variants": [
+        {
+         "name": "Arc B570",
+         "suffix": "",
+         "score": 12600.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     [
+      {
+       "family": "Pro B70/B60/B50",
+       "color_score": 18294.0,
+       "variants": [
+        {
+         "name": "Pro B50",
+         "suffix": "",
+         "score": 7796.0,
+         "est": false
+        },
+        {
+         "name": "Pro B60",
+         "suffix": "",
+         "score": 13100.0,
+         "est": false
+        },
+        {
+         "name": "Pro B70",
+         "suffix": "",
+         "score": 18294.0,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "footnote": "口径：3DMark Time Spy 显卡分（topcpu.net 桌面 GPU 榜 2026-11 快照；Pro B50/B60/B70 为榜单外补充，B70 仅单一榜单来源、待交叉验证）。Intel 的桌面独显只有 Arc A 系（2022 Alchemist）与 B 系（2024 Battlemage）两代，Celestial 独立显卡尚未发布；表中不含核显（核显见「移动GPU·Intel」）。"
+}

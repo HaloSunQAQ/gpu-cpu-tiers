@@ -1,0 +1,1118 @@
+{
+  "generated_at": "2026-11-24 16:57",
+  "task": "Intel 独显 + 摩尔线程/景嘉微/其他国产与小众独显 3DMark Time Spy（优先显卡分）",
+  "score_basis": "默认 3DMark Time Spy Graphics（显卡分）；仅当无显卡分时使用 Time Spy 总分并在 notes 注明",
+  "scrape_sources": {
+    "gpu_desktop": {
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop",
+      "total_rows": 268,
+      "intel_matched": [
+        {
+          "rank": 38,
+          "name": "Intel Arc Pro B70",
+          "slug": "/cpu/intel-arc-pro-b70",
+          "spec": "32GB GDDR6 - 2026.03",
+          "score": 18294,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 54,
+          "name": "Arc B580",
+          "slug": "/cpu/arc-b580",
+          "spec": "12GB GDDR6 - 2024.12",
+          "score": 14701,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 62,
+          "name": "Arc A770",
+          "slug": "/cpu/arc-a770",
+          "spec": "16GB GDDR6 - 2022.10",
+          "score": 13560,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 68,
+          "name": "Intel Arc Pro B60",
+          "slug": "/cpu/intel-arc-pro-b60",
+          "spec": "24GB GDDR6 - 2025.09",
+          "score": 13100,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 73,
+          "name": "Arc B570",
+          "slug": "/cpu/arc-b570",
+          "spec": "10GB GDDR6 - 2025.01",
+          "score": 12600,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 74,
+          "name": "Arc A750",
+          "slug": "/cpu/arc-a750",
+          "spec": "8GB GDDR6 - 2022.10",
+          "score": 12453,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 85,
+          "name": "Arc A580",
+          "slug": "/cpu/arc-a580",
+          "spec": "8GB GDDR6 - 2023.10",
+          "score": 10855,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 112,
+          "name": "Intel Arc Pro B50",
+          "slug": "/cpu/intel-arc-pro-b50",
+          "spec": "16GB GDDR6 - 2025.09",
+          "score": 7796,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 117,
+          "name": "Arc Pro A60",
+          "slug": "/cpu/arc-pro-a60",
+          "spec": "12GB GDDR6 - 2023.06",
+          "score": 7434,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 152,
+          "name": "Arc A380",
+          "slug": "/cpu/arc-a380",
+          "spec": "6GB GDDR6 - 2022.06",
+          "score": 4235,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 176,
+          "name": "Arc Pro A40",
+          "slug": "/cpu/arc-pro-a40",
+          "spec": "6GB GDDR6 - 2022.08",
+          "score": 3328,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 177,
+          "name": "Arc Pro A50",
+          "slug": "/cpu/arc-pro-a50",
+          "spec": "6GB GDDR6 - 2022.08",
+          "score": 3328,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 178,
+          "name": "Arc A350",
+          "slug": "/cpu/arc-a350",
+          "spec": "4GB GDDR6 - 2022.01",
+          "score": 3239,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 181,
+          "name": "Arc A310",
+          "slug": "/cpu/arc-a310",
+          "spec": "4GB GDDR6 - 2022.10",
+          "score": 3061,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        },
+        {
+          "rank": 218,
+          "name": "Xe DG1",
+          "slug": "/cpu/xe-dg1",
+          "spec": "4GB LPDDR4X",
+          "score": 1484,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+        }
+      ]
+    },
+    "gpu_all": {
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy",
+      "total_rows": 627,
+      "intel_matched": [
+        {
+          "rank": 43,
+          "name": "Intel Arc Pro B70",
+          "slug": "/cpu/intel-arc-pro-b70",
+          "spec": "32GB GDDR6 - 2026.03",
+          "score": 18294,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 67,
+          "name": "Arc B580",
+          "slug": "/cpu/arc-b580",
+          "spec": "12GB GDDR6 - 2024.12",
+          "score": 14701,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 79,
+          "name": "Arc A770",
+          "slug": "/cpu/arc-a770",
+          "spec": "16GB GDDR6 - 2022.10",
+          "score": 13560,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 88,
+          "name": "Intel Arc Pro B60",
+          "slug": "/cpu/intel-arc-pro-b60",
+          "spec": "24GB GDDR6 - 2025.09",
+          "score": 13100,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 95,
+          "name": "Arc B570",
+          "slug": "/cpu/arc-b570",
+          "spec": "10GB GDDR6 - 2025.01",
+          "score": 12600,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 97,
+          "name": "Arc A750",
+          "slug": "/cpu/arc-a750",
+          "spec": "8GB GDDR6 - 2022.10",
+          "score": 12453,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 117,
+          "name": "Arc A580",
+          "slug": "/cpu/arc-a580",
+          "spec": "8GB GDDR6 - 2023.10",
+          "score": 10855,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 120,
+          "name": "Arc A770M",
+          "slug": "/cpu/arc-a770m",
+          "spec": "16GB GDDR6 - 2022.01",
+          "score": 10649,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 185,
+          "name": "Intel Arc Pro B50",
+          "slug": "/cpu/intel-arc-pro-b50",
+          "spec": "16GB GDDR6 - 2025.09",
+          "score": 7796,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 195,
+          "name": "Arc A730M",
+          "slug": "/cpu/arc-a730m",
+          "spec": "12GB GDDR6 - 2022.01",
+          "score": 7485,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 196,
+          "name": "Arc Pro A60",
+          "slug": "/cpu/arc-pro-a60",
+          "spec": "12GB GDDR6 - 2023.06",
+          "score": 7434,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 214,
+          "name": "Intel Arc B390",
+          "slug": "/cpu/intel-arc-b390",
+          "spec": "System Shared System Shared - 2026.01",
+          "score": 6656,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 226,
+          "name": "Intel Arc B370",
+          "slug": "/cpu/intel-arc-b370",
+          "spec": "System Shared System Shared - 2026.01",
+          "score": 6030,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 244,
+          "name": "Arc A550M",
+          "slug": "/cpu/arc-a550m",
+          "spec": "8GB GDDR6 - 2022.01",
+          "score": 5235,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 276,
+          "name": "Arc A380",
+          "slug": "/cpu/arc-a380",
+          "spec": "6GB GDDR6 - 2022.06",
+          "score": 4235,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 277,
+          "name": "Intel Arc 140V",
+          "slug": "/cpu/intel-arc-140v",
+          "spec": "16GB LPDDR5x - 2024.09",
+          "score": 4222,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 297,
+          "name": "Arc 140T Mobile",
+          "slug": "/cpu/arc-140t-mobile",
+          "spec": "System Shared System Shared - 2025.01",
+          "score": 3790,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 315,
+          "name": "Intel Arc 130V",
+          "slug": "/cpu/intel-arc-130v",
+          "spec": "16GB LPDDR5x - 2024.09",
+          "score": 3545,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 317,
+          "name": "Arc 130T Mobile",
+          "slug": "/cpu/arc-130t-mobile",
+          "spec": "System Shared System Shared - 2025.01",
+          "score": 3448,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 319,
+          "name": "Arc A370M",
+          "slug": "/cpu/arc-a370m",
+          "spec": "4GB GDDR6 - 2022.03",
+          "score": 3440,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 327,
+          "name": "Arc Pro A40",
+          "slug": "/cpu/arc-pro-a40",
+          "spec": "6GB GDDR6 - 2022.08",
+          "score": 3328,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 328,
+          "name": "Arc Pro A50",
+          "slug": "/cpu/arc-pro-a50",
+          "spec": "6GB GDDR6 - 2022.08",
+          "score": 3328,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 330,
+          "name": "Arc A350",
+          "slug": "/cpu/arc-a350",
+          "spec": "4GB GDDR6 - 2022.01",
+          "score": 3239,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 338,
+          "name": "Arc A310",
+          "slug": "/cpu/arc-a310",
+          "spec": "4GB GDDR6 - 2022.10",
+          "score": 3061,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 356,
+          "name": "Arc A350M",
+          "slug": "/cpu/arc-a350m",
+          "spec": "4GB GDDR6 - 2022.03",
+          "score": 2749,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        },
+        {
+          "rank": 423,
+          "name": "Xe DG1",
+          "slug": "/cpu/xe-dg1",
+          "spec": "4GB LPDDR4X",
+          "score": 1484,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+        }
+      ]
+    },
+    "gpu_mobile": {
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-mobile",
+      "total_rows": 190,
+      "intel_matched": [
+        {
+          "rank": 24,
+          "name": "Arc A770M",
+          "slug": "/cpu/arc-a770m",
+          "spec": "16GB GDDR6 - 2022.01",
+          "score": 10649,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-mobile"
+        },
+        {
+          "rank": 53,
+          "name": "Arc A730M",
+          "slug": "/cpu/arc-a730m",
+          "spec": "12GB GDDR6 - 2022.01",
+          "score": 7485,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-mobile"
+        },
+        {
+          "rank": 68,
+          "name": "Arc A550M",
+          "slug": "/cpu/arc-a550m",
+          "spec": "8GB GDDR6 - 2022.01",
+          "score": 5235,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-mobile"
+        },
+        {
+          "rank": 87,
+          "name": "Arc A370M",
+          "slug": "/cpu/arc-a370m",
+          "spec": "4GB GDDR6 - 2022.03",
+          "score": 3440,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-mobile"
+        },
+        {
+          "rank": 97,
+          "name": "Arc A350M",
+          "slug": "/cpu/arc-a350m",
+          "spec": "4GB GDDR6 - 2022.03",
+          "score": 2749,
+          "page_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-mobile"
+        }
+      ]
+    }
+  },
+  "notes_on_sources": [
+    "topcpu.net 三个 Time Spy 榜单（desktop/all/mobile）为 SSR 页面，直接正则解析；榜单未标注是显卡分还是总分，经与 Notebookcheck/官方跑分榜交叉校验，判定 topcpu 的数值为 Time Spy Graphics（显卡分）口径。",
+    "TechPowerUp GPU Database 403 不可用；Notebookcheck 榜与各家评测用于交叉校验与补缺。",
+    "国产卡（摩尔线程/景嘉微/芯动/天数智芯/格兰菲）在 topcpu 627+268+190 行中零命中，全部依赖官网规格 + 一手评测取证。"
+  ],
+  "rows": [
+    {
+      "name": "Intel Arc A310",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-128)",
+      "launch_year": 2022,
+      "ts_graphics": 3061,
+      "ts_total": "",
+      "vram_gb": 4,
+      "tdp_w": 30,
+      "notes": "Time Spy 显卡分；6 Xe 核 4GB 64bit，TBP 30W",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc A380",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-128)",
+      "launch_year": 2022,
+      "ts_graphics": 4235,
+      "ts_total": "",
+      "vram_gb": 6,
+      "tdp_w": 75,
+      "notes": "Time Spy 显卡分；8 Xe 核 6GB 96bit，TBP 75W",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc A580",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-256)",
+      "launch_year": 2023,
+      "ts_graphics": 10855,
+      "ts_total": "",
+      "vram_gb": 8,
+      "tdp_w": 185,
+      "notes": "Time Spy 显卡分；24 Xe 核 8GB 256bit，TBP 185W",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc A750",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-512)",
+      "launch_year": 2022,
+      "ts_graphics": 12453,
+      "ts_total": "",
+      "vram_gb": 8,
+      "tdp_w": 225,
+      "notes": "Time Spy 显卡分；28 Xe 核 8GB 256bit，TBP 225W",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc A770",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-512)",
+      "launch_year": 2022,
+      "ts_graphics": 13560,
+      "ts_total": "",
+      "vram_gb": 16,
+      "tdp_w": 225,
+      "notes": "Time Spy 显卡分；32 Xe 核，16GB 版（另有 8GB 版同芯片，分略低）；TBP 225W",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc B570",
+      "vendor": "Intel",
+      "arch": "Battlemage (BMG-G21)",
+      "launch_year": 2025,
+      "ts_graphics": 12600,
+      "ts_total": "",
+      "vram_gb": 10,
+      "tdp_w": 150,
+      "notes": "Time Spy 显卡分；10GB 160bit，TBP 150W",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc B580",
+      "vendor": "Intel",
+      "arch": "Battlemage (BMG-G21)",
+      "launch_year": 2024,
+      "ts_graphics": 14701,
+      "ts_total": "",
+      "vram_gb": 12,
+      "tdp_w": 190,
+      "notes": "Time Spy 显卡分；12GB 192bit，TBP 190W；第三方泄露分 14719 与此一致",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc Pro A40",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-128)",
+      "launch_year": 2022,
+      "ts_graphics": 3328,
+      "ts_total": "",
+      "vram_gb": 6,
+      "tdp_w": 50,
+      "notes": "Time Spy 显卡分；8 Xe 核 6GB 96bit，TBP 50W；A40/A50 榜单同为 3328，疑同一组样本",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc Pro A50",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-128)",
+      "launch_year": 2022,
+      "ts_graphics": 3328,
+      "ts_total": "",
+      "vram_gb": 6,
+      "tdp_w": 75,
+      "notes": "Time Spy 显卡分；同 A40 但 TBP 75W，榜单分值相同，谨慎引用",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc Pro A60",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-256)",
+      "launch_year": 2023,
+      "ts_graphics": 7434,
+      "ts_total": "",
+      "vram_gb": 12,
+      "tdp_w": 130,
+      "notes": "Time Spy 显卡分；16 Xe 核 12GB 192bit，TBP 130W",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc Pro B50",
+      "vendor": "Intel",
+      "arch": "Battlemage (BMG-G21)",
+      "launch_year": 2025,
+      "ts_graphics": 7796,
+      "ts_total": "",
+      "vram_gb": 16,
+      "tdp_w": "",
+      "notes": "清单外补充（2025 工作站卡）；Time Spy 显卡分；功耗未核实故留空",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc Pro B60",
+      "vendor": "Intel",
+      "arch": "Battlemage (BMG-G21)",
+      "launch_year": 2025,
+      "ts_graphics": 13100,
+      "ts_total": "",
+      "vram_gb": 24,
+      "tdp_w": "",
+      "notes": "清单外补充（2025 工作站卡）；Time Spy 显卡分；功耗未核实故留空",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Arc Pro B70",
+      "vendor": "Intel",
+      "arch": "Battlemage (BMG-G21)",
+      "launch_year": 2026,
+      "ts_graphics": 18294,
+      "ts_total": "",
+      "vram_gb": 32,
+      "tdp_w": "",
+      "notes": "清单外补充（2026 工作站卡，32GB）；分值明显高于 B580，仅单一榜单来源，待交叉验证",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop"
+    },
+    {
+      "name": "Intel Iris Xe MAX (DG1, 移动独显)",
+      "vendor": "Intel",
+      "arch": "Xe-LP (DG1)",
+      "launch_year": 2020,
+      "ts_graphics": 1743,
+      "ts_total": "",
+      "vram_gb": 4,
+      "tdp_w": "",
+      "notes": "Notebookcheck 收录的 Time Spy 显卡分 1743；topcpu 同代 'Xe DG1' 桌面 SDV 记 1484；XFastest 报 1826（疑为综合分）；96EU/4GB LPDDR4X",
+      "source_url": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html"
+    },
+    {
+      "name": "Intel Arc A770M (移动独显)",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-512)",
+      "launch_year": 2022,
+      "ts_graphics": 10649,
+      "ts_total": "",
+      "vram_gb": 16,
+      "tdp_w": 120,
+      "notes": "Time Spy 显卡分；移动版 32 Xe 核 16GB，TGP 120W；与桌面 A770 不可混用",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+    },
+    {
+      "name": "Intel Arc A730M (移动独显)",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-256)",
+      "launch_year": 2022,
+      "ts_graphics": 7485,
+      "ts_total": "",
+      "vram_gb": 12,
+      "tdp_w": 80,
+      "notes": "Time Spy 显卡分；移动版 24 Xe 核 12GB，TGP 80W",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+    },
+    {
+      "name": "Intel Arc A550M (移动独显)",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-128)",
+      "launch_year": 2022,
+      "ts_graphics": 5235,
+      "ts_total": "",
+      "vram_gb": 8,
+      "tdp_w": 60,
+      "notes": "Time Spy 显卡分；移动版 16 Xe 核 8GB，TGP 60W",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+    },
+    {
+      "name": "Intel Arc A370M (移动独显)",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-128)",
+      "launch_year": 2022,
+      "ts_graphics": 3440,
+      "ts_total": "",
+      "vram_gb": 4,
+      "tdp_w": "",
+      "notes": "Time Spy 显卡分；移动版 8 Xe 核 4GB；TGP 随整机设定浮动，未取固定值",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+    },
+    {
+      "name": "Intel Arc A350M (移动独显)",
+      "vendor": "Intel",
+      "arch": "Alchemist (DG2-128)",
+      "launch_year": 2022,
+      "ts_graphics": 2749,
+      "ts_total": "",
+      "vram_gb": 4,
+      "tdp_w": "",
+      "notes": "Time Spy 显卡分；移动版 6 Xe 核 4GB；TGP 随整机设定浮动，未取固定值",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+    },
+    {
+      "name": "Intel Arc 140V (Lunar Lake 核显, 8 Xe2)",
+      "vendor": "Intel",
+      "arch": "Xe2-LPG (Battlemage)",
+      "launch_year": 2024,
+      "ts_graphics": 4222,
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "核显，共享系统内存（无独立显存）；ZOL 实测 4010、Notebookcheck 4044–4317，此处取榜单 4222",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+    },
+    {
+      "name": "Intel Arc 130V (Lunar Lake 核显, 7 Xe2)",
+      "vendor": "Intel",
+      "arch": "Xe2-LPG (Battlemage)",
+      "launch_year": 2024,
+      "ts_graphics": 3545,
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "核显，共享系统内存；7 Xe2 核",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+    },
+    {
+      "name": "Intel Arc 140T (Arrow Lake-H 核显, 8 Xe)",
+      "vendor": "Intel",
+      "arch": "Xe-LPG+ (Alchemist+)",
+      "launch_year": 2025,
+      "ts_graphics": 3790,
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "核显，共享系统内存；8 Xe 核",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+    },
+    {
+      "name": "Intel Arc 130T (Arrow Lake-H 核显, 7 Xe)",
+      "vendor": "Intel",
+      "arch": "Xe-LPG+ (Alchemist+)",
+      "launch_year": 2025,
+      "ts_graphics": 3448,
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "核显，共享系统内存；7 Xe 核",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+    },
+    {
+      "name": "Intel Arc B390 (Panther Lake 核显, 12 Xe3)",
+      "vendor": "Intel",
+      "arch": "Xe3 (Celestial)",
+      "launch_year": 2026,
+      "ts_graphics": 6656,
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "核显，共享系统内存；媒体/爆料区间 6740–7865，Notebookcheck 6554，榜单 6656；亦用于 Arc G3 Extreme 掌机",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+    },
+    {
+      "name": "Intel Arc B370 (Panther Lake 核显, 10 Xe3)",
+      "vendor": "Intel",
+      "arch": "Xe3 (Celestial)",
+      "launch_year": 2026,
+      "ts_graphics": 6030,
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "核显，共享系统内存；10 Xe3 核",
+      "source_url": "https://www.topcpu.net/gpu-r/3dmark-time-spy"
+    },
+    {
+      "name": "摩尔线程 MTT S80",
+      "vendor": "摩尔线程",
+      "arch": "MUSA 1.0 (春晓)",
+      "launch_year": 2022,
+      "ts_graphics": 3452,
+      "ts_total": 3783,
+      "vram_gb": 16,
+      "tdp_w": 255,
+      "notes": "Time Spy 显卡分 3452 / 总分 3783（CPU 8315）；需 PES 270.90+ alpha 驱动才支持 DX12（2024-10）；4096 核 1.8GHz 16GB 256bit 448GB/s",
+      "source_url": "https://www.geeks3d.com/20241017/moore-threads-mtt-s80-graphics-card-tested-graphics-benchmarks/"
+    },
+    {
+      "name": "摩尔线程 MTT S70",
+      "vendor": "摩尔线程",
+      "arch": "MUSA 1.0 (春晓)",
+      "launch_year": 2023,
+      "ts_graphics": "",
+      "ts_total": 3011,
+      "vram_gb": 7,
+      "tdp_w": "",
+      "notes": "论坛 DX12 首日实测「Time Spy 3011」，原文未区分显卡分/总分，保守记入 ts_total（按 S80 显卡分/总分比值估算更接近显卡分 3020，无确证）；7GB 224bit，功耗未核实",
+      "source_url": "https://bbs.luobotou.org/thread-55967-1-1.html"
+    },
+    {
+      "name": "摩尔线程 MTT S60",
+      "vendor": "摩尔线程",
+      "arch": "MUSA 1.0 (春晓)",
+      "launch_year": "",
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "官网已无该型号页面（/product/S60 落到首页），检索无任何 3DMark 公开成绩：无公开 Time Spy",
+      "source_url": "https://www.mthreads.com/"
+    },
+    {
+      "name": "摩尔线程 MTT S30",
+      "vendor": "摩尔线程",
+      "arch": "MUSA 1.0 (春晓)",
+      "launch_year": 2023,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": 4,
+      "tdp_w": 40,
+      "notes": "入门办公卡 1024 核 1.3GHz 2.6TF 128bit；有 DX12 驱动但无公开 Time Spy",
+      "source_url": "https://www.mthreads.com/product/S30"
+    },
+    {
+      "name": "摩尔线程 MTT S4000",
+      "vendor": "摩尔线程",
+      "arch": "MUSA 2.0 (春晓)",
+      "launch_year": 2023,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": 48,
+      "tdp_w": 450,
+      "notes": "计算/推理卡 48GB 768GB/s PCIe5 450W；实测只有 Steel Nomad 2567、Fire Strike Ultra 5210（差评），无可靠 Time Spy；网传「Time Spy 超 RTX4090 15%」不采信",
+      "source_url": "https://t.cj.sina.com.cn/articles/view/5772303575/1580e5cd702701ajt8"
+    },
+    {
+      "name": "摩尔线程 MTT X300",
+      "vendor": "摩尔线程",
+      "arch": "MUSA 2.0 (春晓)",
+      "launch_year": 2024,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": 16,
+      "tdp_w": 255,
+      "notes": "专业图形卡（4096 核 14.7TF 16GB 256bit）；官网页只给 GLMark2/Glx-Gears/Unigine Heaven 相对值，无 Time Spy",
+      "source_url": "https://www.mthreads.com/product/X300"
+    },
+    {
+      "name": "摩尔线程 MTT S5000",
+      "vendor": "摩尔线程",
+      "arch": "MUSA 2.0 (春晓)",
+      "launch_year": 2025,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "OAM 计算模组（MGX 8-GPU 服务器），无图形输出，物理上无法跑 Time Spy",
+      "source_url": "https://www.mthreads.com/product/S5000"
+    },
+    {
+      "name": "摩尔线程 MTT S90（传闻型号）",
+      "vendor": "摩尔线程",
+      "arch": "MUSA",
+      "launch_year": "",
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "官方未确认的型号；网上流传「Time Spy 11800」出自 AI 生成的问答内容，无一手来源，不予采用：无公开可信 Time Spy",
+      "source_url": "https://www.ixbt.com/news/2025/07/27/geforce-rtx-4060-moore-threads-s90-moore-threads-s80.html"
+    },
+    {
+      "name": "景嘉微 JH920",
+      "vendor": "景嘉微",
+      "arch": "JM9 (第三代)",
+      "launch_year": 2021,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": 8,
+      "tdp_w": 30,
+      "notes": "API 仅 OpenGL 4.0 / Vulkan 1.1 / OpenCL 3.0，无 DirectX 12，无法运行 Time Spy；14nm 1.2GHz FP32 1.5TF 8GB 128GB/s 或 4GB 96GB/s",
+      "source_url": "https://baike.baidu.com/item/JH920/59453001"
+    },
+    {
+      "name": "景嘉微 JH920M（移动版）",
+      "vendor": "景嘉微",
+      "arch": "JM9 (第三代)",
+      "launch_year": 2021,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "JH920 移动版本；检索无任何 3DMark 公开成绩，且同样缺 DX12 支持：无公开 Time Spy",
+      "source_url": "https://baike.baidu.com/item/JH920/59453001"
+    },
+    {
+      "name": "景嘉微 JM9231 / JM9271（JM9 系列桌面）",
+      "vendor": "景嘉微",
+      "arch": "JM9 (第一/二代)",
+      "launch_year": 2021,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": 8,
+      "tdp_w": "",
+      "notes": "JM9 系列早期桌面型号；公开资料无 3DMark 成绩，DX 支持最高 DirectX 11 级别：无公开 Time Spy",
+      "source_url": "https://baike.baidu.com/item/JH920/59453001"
+    },
+    {
+      "name": "景嘉微 JM11 系列",
+      "vendor": "景嘉微",
+      "arch": "JM11",
+      "launch_year": 2025,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": 64,
+      "tdp_w": 150,
+      "notes": "官方 API 为 OpenGL 4.6 / OpenCL 3.0 / Vulkan 1.3 / DirectX 11（仍非 DX12），无法跑 Time Spy；64GB DDR4 1024bit，FP32 6TF，<150W；网传 Fire Strike 32000 分无一手来源不采信",
+      "source_url": "https://caifuhao.eastmoney.com/news/20250120024219020151760"
+    },
+    {
+      "name": "砺算 LX 7G100",
+      "vendor": "其他",
+      "arch": "TrueGPU (天图, 6nm)",
+      "launch_year": 2026,
+      "ts_graphics": 7582,
+      "ts_total": 8406,
+      "vram_gb": 12,
+      "tdp_w": 225,
+      "notes": "2026-11 媒体实测：Time Spy 总分 8406 / 显卡分 7582；2026-05 首发评测显卡分 7301，驱动优化后提升；12GB GDDR6 192bit 456GB/s，DX12/Vulkan/WHQL",
+      "source_url": "https://post.smzdm.com/p/a6z4lnvg/"
+    },
+    {
+      "name": "格兰菲 Glenfly Arise 1020 (Arise-GT10C0)",
+      "vendor": "其他",
+      "arch": "Arise",
+      "launch_year": 2022,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": 2,
+      "tdp_w": "",
+      "notes": "仅支持 DirectX 11，无法运行 Time Spy；公开成绩只有 3DMark 11 P965 / E245；28nm 2GB",
+      "source_url": "https://www.nichepcgamer.com/archives/glenfly-arise-1020-benchmark.html"
+    },
+    {
+      "name": "芯动科技 风华 1 号 (Fantasy One)",
+      "vendor": "其他",
+      "arch": "Fantasy",
+      "launch_year": 2021,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "数据中心 GPU（BXT 系列 IP），无 DX12 驱动与 3DMark 公开成绩：无公开 Time Spy",
+      "source_url": "https://www.innosilicon.com/"
+    },
+    {
+      "name": "芯动科技 风华 2 号",
+      "vendor": "其他",
+      "arch": "Fantasy",
+      "launch_year": 2022,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "仅公布 GLmark2 > 6500、Unigine Heaven 结果，4–15W 档；无公开 Time Spy",
+      "source_url": "https://mirrorfrog.com/docs/cards/others/innosilicon-fenghua-2/"
+    },
+    {
+      "name": "天数智芯 BI-V100",
+      "vendor": "其他",
+      "arch": "Iluvatar CoreX",
+      "launch_year": 2021,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "纯 GPGPU 计算卡，无图形输出：无公开 Time Spy",
+      "source_url": "https://www.iluvatar.com/"
+    },
+    {
+      "name": "兆芯 C960 核显",
+      "vendor": "其他",
+      "arch": "Arise (S3 授权图形)",
+      "launch_year": 2019,
+      "ts_graphics": "",
+      "ts_total": "",
+      "vram_gb": "",
+      "tdp_w": "",
+      "notes": "兆芯处理器集成核显（DX11 级），无公开 Time Spy；独立显卡请见格兰菲 Arise 1020",
+      "source_url": "https://www.zhaoxin.com/"
+    }
+  ],
+  "coverage_audit": [
+    {
+      "model": "Arc A310",
+      "status": "有",
+      "evidence": "topcpu Time Spy 桌面榜 #181 = 3061"
+    },
+    {
+      "model": "Arc A380",
+      "status": "有",
+      "evidence": "topcpu #152 = 4235"
+    },
+    {
+      "model": "Arc A580",
+      "status": "有",
+      "evidence": "topcpu #85 = 10855"
+    },
+    {
+      "model": "Arc A750",
+      "status": "有",
+      "evidence": "topcpu #74 = 12453"
+    },
+    {
+      "model": "Arc A770",
+      "status": "有",
+      "evidence": "topcpu #62 = 13560"
+    },
+    {
+      "model": "Arc B570",
+      "status": "有",
+      "evidence": "topcpu #73 = 12600"
+    },
+    {
+      "model": "Arc B580",
+      "status": "有",
+      "evidence": "topcpu #54 = 14701（泄露 14719 互证）"
+    },
+    {
+      "model": "Arc Pro A40",
+      "status": "有",
+      "evidence": "topcpu #176 = 3328"
+    },
+    {
+      "model": "Arc Pro A50",
+      "status": "有",
+      "evidence": "topcpu #177 = 3328"
+    },
+    {
+      "model": "Arc Pro A60",
+      "status": "有",
+      "evidence": "topcpu #117 = 7434"
+    },
+    {
+      "model": "Iris Xe MAX (DG1)",
+      "status": "有",
+      "evidence": "Notebookcheck 显卡分 1743；topcpu 'Xe DG1' 1484"
+    },
+    {
+      "model": "Arc A350M",
+      "status": "有",
+      "evidence": "topcpu all #356 = 2749"
+    },
+    {
+      "model": "Arc A370M",
+      "status": "有",
+      "evidence": "topcpu all #319 = 3440"
+    },
+    {
+      "model": "Arc A550M",
+      "status": "有",
+      "evidence": "topcpu all #244 = 5235"
+    },
+    {
+      "model": "Arc A730M",
+      "status": "有",
+      "evidence": "topcpu all #195 = 7485"
+    },
+    {
+      "model": "Arc A770M",
+      "status": "有",
+      "evidence": "topcpu all #120 = 10649"
+    },
+    {
+      "model": "Arc 140V (Lunar Lake)",
+      "status": "有",
+      "evidence": "topcpu all #277 = 4222"
+    },
+    {
+      "model": "Arc 130V (Lunar Lake)",
+      "status": "有",
+      "evidence": "topcpu all #315 = 3545"
+    },
+    {
+      "model": "Arc B390 (Panther Lake)",
+      "status": "有",
+      "evidence": "topcpu all #214 = 6656"
+    },
+    {
+      "model": "Arc B370 (Panther Lake)",
+      "status": "有",
+      "evidence": "topcpu all #226 = 6030（清单外补充）"
+    },
+    {
+      "model": "Arc 140T / 130T (Arrow Lake-H)",
+      "status": "有",
+      "evidence": "topcpu all #297 = 3790 / #317 = 3448（清单外补充核显）"
+    },
+    {
+      "model": "Arc Pro B50 / B60 / B70",
+      "status": "有",
+      "evidence": "topcpu #112/#68/#38（清单外补充工作站卡）"
+    },
+    {
+      "model": "MTT S80",
+      "status": "有",
+      "evidence": "Time Spy 显卡分 3452 / 总分 3783（geek3d、ComputerBase）"
+    },
+    {
+      "model": "MTT S70",
+      "status": "部分",
+      "evidence": "论坛实测 3011 但未标注是总分还是显卡分，只记 ts_total"
+    },
+    {
+      "model": "MTT S60",
+      "status": "无",
+      "evidence": "官网无页面、无 3DMark 公开成绩"
+    },
+    {
+      "model": "MTT S30",
+      "status": "无",
+      "evidence": "有 DX12 支持但无公开 Time Spy"
+    },
+    {
+      "model": "MTT S4000",
+      "status": "无",
+      "evidence": "只有 Steel Nomad / Fire Strike Ultra 成绩"
+    },
+    {
+      "model": "MTT X300",
+      "status": "无",
+      "evidence": "官方只给 GLMark2 / Unigine Heaven 相对值"
+    },
+    {
+      "model": "MTT S5000",
+      "status": "无（物理不可能）",
+      "evidence": "OAM 计算模组，无图形输出"
+    },
+    {
+      "model": "景嘉微 JH920",
+      "status": "无（API 不支持）",
+      "evidence": "无 DirectX 12，最高 DX11 级/OpenGL 4.0"
+    },
+    {
+      "model": "景嘉微 JH920M",
+      "status": "无",
+      "evidence": "同上，且无任何 3DMark 公开记录"
+    },
+    {
+      "model": "景嘉微 JM9 系列（JM9231/JM9271）",
+      "status": "无",
+      "evidence": "同上"
+    },
+    {
+      "model": "景嘉微 JM11",
+      "status": "无（API 不支持）",
+      "evidence": "官方 API 为 DirectX 11，非 DX12"
+    },
+    {
+      "model": "芯动 风华1号 / 风华2号",
+      "status": "无",
+      "evidence": "仅 GLmark2 / Unigine Heaven"
+    },
+    {
+      "model": "格兰菲 Arise 1020",
+      "status": "无（API 不支持）",
+      "evidence": "DX11 only，只有 3DMark 11"
+    },
+    {
+      "model": "天数智芯",
+      "status": "无（物理不可能）",
+      "evidence": "纯 GPGPU 计算卡"
+    },
+    {
+      "model": "兆芯 C960 核显",
+      "status": "无",
+      "evidence": "DX11 级核显，无公开 Time Spy"
+    },
+    {
+      "model": "砺算 LX 7G100",
+      "status": "有",
+      "evidence": "2026-11 媒体实测 显卡分 7582 / 总分 8406"
+    },
+    {
+      "model": "topcpu「Arc A350」条目",
+      "status": "未采用",
+      "evidence": "与 A350M 分列两条（3239 vs 2749），Intel 无桌面 A350 型号，疑误标重复条目，未纳入"
+    },
+    {
+      "model": "TechPowerUp GPU Database",
+      "status": "不可用",
+      "evidence": "整站 403（Cloudflare），r.jina.ai 代理亦连接超时，无法逐卡取 Time Spy"
+    }
+  ]
+}

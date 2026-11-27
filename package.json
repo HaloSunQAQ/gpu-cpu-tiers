@@ -1,0 +1,46 @@
+{
+  "name": "gpu-cpu-tiers",
+  "version": "1.0.0",
+  "description": "用同一把尺子查处理器水平：桌面/移动 CPU（Cinebench R23）、GPU（3DMark Time Spy）、手机 SoC（GB6 折算 R23）与游戏机，覆盖 940 个型号。",
+  "keywords": [
+    "cpu",
+    "gpu",
+    "soc",
+    "benchmark",
+    "cinebench",
+    "r23",
+    "3dmark",
+    "time-spy",
+    "geekbench",
+    "hardware",
+    "dataset"
+  ],
+  "license": "MIT",
+  "author": "HaloSunQAQ",
+  "main": "lib/index.js",
+  "bin": {
+    "gpu-cpu-tier": "lib/cli.js"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/cli.js",
+    "lib/data.json",
+    "README.md",
+    "LICENSE",
+    "LICENSE-DATA"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node scripts/test_package.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HaloSunQAQ/gpu-cpu-tiers.git"
+  },
+  "homepage": "https://halosunqaq.github.io/gpu-cpu-tiers/",
+  "bugs": {
+    "url": "https://github.com/HaloSunQAQ/gpu-cpu-tiers/issues"
+  }
+}

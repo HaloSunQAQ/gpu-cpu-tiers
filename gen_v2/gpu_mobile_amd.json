@@ -1,0 +1,492 @@
+{
+ "sheet_name": "移动GPU·AMD",
+ "title": "移动 GPU · AMD · 代际 × 档位",
+ "subtitle": "3DMark Time Spy · 笔记本独显 · 2008–2026",
+ "footnote": "布局：一张表只放一家；行=架构代际，列=笔记本独显档位。跑分口径 3DMark Time Spy Graphics；早期为估算（带 ~）。\n同格最多 3 个家族，由弱到强；着色分档与桌面表一致。",
+ "vendors": [
+  {
+   "name": "AMD",
+   "cols": [
+    "500 · 400",
+    "600",
+    "700",
+    "800",
+    "900"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "label": "2012–2014 · GCN 1.0/2.0 移动版",
+   "sub": "",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "Radeon HD 7750M",
+       "color_score": 309,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon HD 7750M",
+         "suffix": "M",
+         "score": 309,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon HD 7650M",
+       "color_score": 470,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon HD 7650M",
+         "suffix": "M",
+         "score": 470,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon HD 7730M",
+       "color_score": 408,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon HD 7730M",
+         "suffix": "M",
+         "score": 408,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon HD 7850M",
+       "color_score": 148,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon HD 7850M",
+         "suffix": "M",
+         "score": 148,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon HD 7870M",
+       "color_score": 707,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon HD 7870M",
+         "suffix": "M",
+         "score": 707,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon HD 7970M",
+       "color_score": 1436,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon HD 7970M",
+         "suffix": "M",
+         "score": 1436,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2016–2017 · Polaris 移动版",
+   "sub": "",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "Radeon RX 540",
+       "color_score": 1014,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "Radeon RX 540",
+         "suffix": "",
+         "score": 1014,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 560X",
+       "color_score": 1847,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 560X",
+         "suffix": "X",
+         "score": 1847,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 470",
+       "color_score": 3229,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon RX 470",
+         "suffix": "",
+         "score": 3229,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 580",
+       "color_score": 3553,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon RX 580",
+         "suffix": "",
+         "score": 3553,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2018–2019 · Vega 移动版",
+   "sub": "",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "Radeon RX Vega M GH",
+       "color_score": 2907,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "Radeon RX Vega M GH",
+         "suffix": "",
+         "score": 2907,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX Vega M GL",
+       "color_score": 2104,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "Radeon RX Vega M GL",
+         "suffix": "",
+         "score": 2104,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2019 · RDNA 1 移动版",
+   "sub": "",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "Radeon RX 5500M",
+       "color_score": 4304,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon RX 5500M",
+         "suffix": "M",
+         "score": 4304,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 5300M",
+       "color_score": 3653,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon RX 5300M",
+         "suffix": "M",
+         "score": 3653,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 5600M",
+       "color_score": 6045,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 5600M",
+         "suffix": "M",
+         "score": 6045,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2020–2022 · RDNA 2 移动版",
+   "sub": "",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "Radeon RX 6550M",
+       "color_score": 4452,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon RX 6550M",
+         "suffix": "M",
+         "score": 4452,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 6500M",
+       "color_score": 4124,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon RX 6500M",
+         "suffix": "M",
+         "score": 4124,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 6650M XT",
+       "color_score": 9244,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 6650M XT",
+         "suffix": "M XT",
+         "score": 9244,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 6650M",
+         "suffix": "M",
+         "score": 8306,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 6600M",
+       "color_score": 8030,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 6600M",
+         "suffix": "M",
+         "score": 8030,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 6600S",
+         "suffix": "S",
+         "score": 7700,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 6700M",
+       "color_score": 9493,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon RX 6700M",
+         "suffix": "M",
+         "score": 9493,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 6700S",
+         "suffix": "S",
+         "score": 7826,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 6800M",
+       "color_score": 11498,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon RX 6800M",
+         "suffix": "M",
+         "score": 11498,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 6800S",
+         "suffix": "S",
+         "score": 8796,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 6850M XT",
+       "color_score": 10829,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon RX 6850M XT",
+         "suffix": "M XT",
+         "score": 10829,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2023–2024 · RDNA 3 移动版",
+   "sub": "",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "Radeon RX 7600S",
+       "color_score": 9155,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 7600S",
+         "suffix": "S",
+         "score": 9155,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 7600M XT",
+         "suffix": "M XT",
+         "score": 8828,
+         "est": false
+        },
+        {
+         "name": "AMD Radeon RX 7600M",
+         "suffix": "M",
+         "score": 8745,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 7700S",
+       "color_score": 10341,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon RX 7700S",
+         "suffix": "S",
+         "score": 10341,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 7800M",
+       "color_score": 13420,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon RX 7800M",
+         "suffix": "M",
+         "score": 13420,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 7900M",
+       "color_score": 18218,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon RX 7900M",
+         "suffix": "M",
+         "score": 18218,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

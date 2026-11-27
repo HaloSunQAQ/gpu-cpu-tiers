@@ -1,0 +1,339 @@
+{
+ "id": "console",
+ "sheet_name": "游戏机·掌机",
+ "title": "游戏机 / 掌机 · 世代 × 平台类型",
+ "subtitle": "Time Spy 等效（GPU）· 同 PC 色标",
+ "axis_label": "发售世代",
+ "brand": "",
+ "vendors": [
+  {
+   "name": "Console",
+   "title": "主机 / 掌机（定制硬件，分数为等效值）",
+   "cols": [
+    "家用主机",
+    "混合 / 掌机",
+    "PC 掌机"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "label": "2024–2025 · 第 9 代半代",
+   "sub": "PS5 Pro · Switch 2 · 新一代 PC 掌机",
+   "cells": {
+    "Console": [
+     [
+      {
+       "family": "PS5 Pro",
+       "color_score": 16530.0,
+       "variants": [
+        {
+         "name": "PS5 Pro",
+         "suffix": "",
+         "score": 16530.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Nintendo Switch 2",
+       "color_score": 2290.0,
+       "variants": [
+        {
+         "name": "Nintendo Switch 2",
+         "suffix": "",
+         "score": 2290.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "MSI Claw 8 AI+",
+       "color_score": 4044.0,
+       "variants": [
+        {
+         "name": "MSI Claw 8 AI+",
+         "suffix": "",
+         "score": 4044.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "MSI Claw A1M",
+       "color_score": 3271.0,
+       "variants": [
+        {
+         "name": "MSI Claw A1M",
+         "suffix": "",
+         "score": 3271.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "ROG Ally X",
+       "color_score": 3196.0,
+       "variants": [
+        {
+         "name": "ROG Ally X",
+         "suffix": "",
+         "score": 3196.0,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2023 · 第 9 代中期",
+   "sub": "PS5 Slim · Zen4 掌机潮",
+   "cells": {
+    "Console": [
+     [
+      {
+       "family": "PS5 Slim",
+       "color_score": 10180.0,
+       "variants": [
+        {
+         "name": "PS5 Slim",
+         "suffix": "",
+         "score": 10180.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [
+      {
+       "family": "Lenovo Legion Go",
+       "color_score": 3061.0,
+       "variants": [
+        {
+         "name": "Lenovo Legion Go",
+         "suffix": "",
+         "score": 3061.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AYANEO 2S",
+       "color_score": 2808.0,
+       "variants": [
+        {
+         "name": "AYANEO 2S",
+         "suffix": "",
+         "score": 2808.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "GPD Win 4",
+       "color_score": 2808.0,
+       "variants": [
+        {
+         "name": "GPD Win 4",
+         "suffix": "",
+         "score": 2808.0,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2020–2022 · 第 9 代",
+   "sub": "PS5 / Xbox Series · Steam Deck",
+   "cells": {
+    "Console": [
+     [
+      {
+       "family": "Xbox Series X",
+       "color_score": 12030.0,
+       "variants": [
+        {
+         "name": "Xbox Series X",
+         "suffix": "",
+         "score": 12030.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "PS5",
+       "color_score": 10180.0,
+       "variants": [
+        {
+         "name": "PS5",
+         "suffix": "",
+         "score": 10180.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Xbox Series S",
+       "color_score": 3960.0,
+       "variants": [
+        {
+         "name": "Xbox Series S",
+         "suffix": "",
+         "score": 3960.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [
+      {
+       "family": "Steam Deck LCD",
+       "color_score": 1769.0,
+       "variants": [
+        {
+         "name": "Steam Deck LCD",
+         "suffix": "",
+         "score": 1769.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AYANEO",
+       "color_score": 1163.0,
+       "variants": [
+        {
+         "name": "AYANEO",
+         "suffix": "",
+         "score": 1163.0,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2017 · 第 8 代增强",
+   "sub": "Xbox One X · Switch 首发",
+   "cells": {
+    "Console": [
+     [
+      {
+       "family": "Xbox One X",
+       "color_score": 4220.0,
+       "variants": [
+        {
+         "name": "Xbox One X",
+         "suffix": "",
+         "score": 4220.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Nintendo Switch",
+       "color_score": 350.0,
+       "variants": [
+        {
+         "name": "Nintendo Switch",
+         "suffix": "",
+         "score": 350.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2016 · 第 8 代半代",
+   "sub": "PS4 Pro · Xbox One S",
+   "cells": {
+    "Console": [
+     [
+      {
+       "family": "PS4 Pro",
+       "color_score": 2950.0,
+       "variants": [
+        {
+         "name": "PS4 Pro",
+         "suffix": "",
+         "score": 2950.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Xbox One S",
+       "color_score": 980.0,
+       "variants": [
+        {
+         "name": "Xbox One S",
+         "suffix": "",
+         "score": 980.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2013 · 第 8 代",
+   "sub": "PS4 / Xbox One 开局",
+   "cells": {
+    "Console": [
+     [
+      {
+       "family": "PS4",
+       "color_score": 1290.0,
+       "variants": [
+        {
+         "name": "PS4",
+         "suffix": "",
+         "score": 1290.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Xbox One",
+       "color_score": 920.0,
+       "variants": [
+        {
+         "name": "Xbox One",
+         "suffix": "",
+         "score": 920.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  }
+ ],
+ "footnote": "游戏机 / 掌机没有 PC 版 3DMark 与 Cinebench，表中的分是「同架构 PC 硬件的等效 Time Spy」：按 GPU 架构与 CU / 流处理器规模映射到最接近的 RDNA2 / RDNA3 / Ampere PC 显卡，再取该卡的平均分（k = 990 TS/TFLOPS，架构系数 RDNA2 1.00 / GCN 0.71 / Ampere 0.75 / Maxwell 0.89）。配色与其它表同一张绝对色标，所以 PS5 Pro（≈16530）是橙、Switch 2（≈2290）是青绿；带 ~ 为估算，量级可信、精度有限（主机 API 更贴近金属，实际游戏表现通常好于等效分）。PC 掌机型号多，同代只列 3 台代表（按等效分降序）。"
+}

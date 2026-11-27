@@ -1,0 +1,256 @@
+{
+ "id": "gpu_desktop_cn",
+ "kind": "flat",
+ "sheet_name": "桌面GPU·国产",
+ "title": "桌面 GPU · 国产厂商 · Time Spy 逐卡清单",
+ "subtitle": "摩尔线程 · 景嘉微 · 砺算 · 芯动 · 格兰菲 · 天数",
+ "brand": "摩尔线程",
+ "cols": [
+  {
+   "key": "name",
+   "label": "型号",
+   "width": 30
+  },
+  {
+   "key": "vendor",
+   "label": "厂商",
+   "width": 11
+  },
+  {
+   "key": "arch",
+   "label": "架构",
+   "width": 18
+  },
+  {
+   "key": "year",
+   "label": "年份",
+   "center": true,
+   "width": 8
+  },
+  {
+   "key": "score",
+   "label": "Time Spy 显卡分",
+   "band": true,
+   "center": true,
+   "width": 15
+  },
+  {
+   "key": "vram",
+   "label": "显存 GB",
+   "center": true,
+   "width": 9
+  },
+  {
+   "key": "tdp",
+   "label": "功耗 W",
+   "center": true,
+   "width": 8
+  },
+  {
+   "key": "note",
+   "label": "能否跑 Time Spy / 备注",
+   "width": 34
+  }
+ ],
+ "rows": [
+  {
+   "name": "砺算 LX 7G100",
+   "vendor": "砺算科技",
+   "arch": "TrueGPU (天图, 6nm)",
+   "year": "2026",
+   "score": "7582",
+   "_sort": 7582.0,
+   "vram": "12",
+   "tdp": "225",
+   "note": "可跑 Time Spy"
+  },
+  {
+   "name": "摩尔线程 MTT S80",
+   "vendor": "摩尔线程",
+   "arch": "MUSA 1.0 (春晓)",
+   "year": "2022",
+   "score": "3452",
+   "_sort": 3452.0,
+   "vram": "16",
+   "tdp": "255",
+   "note": "可跑 Time Spy"
+  },
+  {
+   "name": "摩尔线程 MTT S70",
+   "vendor": "摩尔线程",
+   "arch": "MUSA 1.0 (春晓)",
+   "year": "2023",
+   "score": "≈3011（总分）",
+   "_sort": 3011.0,
+   "vram": "7",
+   "tdp": "",
+   "note": "可跑 Time Spy"
+  },
+  {
+   "name": "摩尔线程 MTT S60",
+   "vendor": "摩尔线程",
+   "arch": "MUSA 1.0 (春晓)",
+   "year": "",
+   "score": "—",
+   "_sort": -1,
+   "vram": "",
+   "tdp": "",
+   "note": "无 Time Spy · 无公开成绩"
+  },
+  {
+   "name": "摩尔线程 MTT S30",
+   "vendor": "摩尔线程",
+   "arch": "MUSA 1.0 (春晓)",
+   "year": "2023",
+   "score": "—",
+   "_sort": -1,
+   "vram": "4",
+   "tdp": "40",
+   "note": "无 Time Spy · 入门办公卡 1024 核 1.3GHz 2.6TF 128b"
+  },
+  {
+   "name": "摩尔线程 MTT S4000",
+   "vendor": "摩尔线程",
+   "arch": "MUSA 2.0 (春晓)",
+   "year": "2023",
+   "score": "—",
+   "_sort": -1,
+   "vram": "48",
+   "tdp": "450",
+   "note": "无 Time Spy · 计算/推理卡 48GB 768GB/s PCIe5 450W"
+  },
+  {
+   "name": "摩尔线程 MTT X300",
+   "vendor": "摩尔线程",
+   "arch": "MUSA 2.0 (春晓)",
+   "year": "2024",
+   "score": "—",
+   "_sort": -1,
+   "vram": "16",
+   "tdp": "255",
+   "note": "无 Time Spy · 专业图形卡（4096 核 14.7TF 16GB 256bi"
+  },
+  {
+   "name": "摩尔线程 MTT S5000",
+   "vendor": "摩尔线程",
+   "arch": "MUSA 2.0 (春晓)",
+   "year": "2025",
+   "score": "—",
+   "_sort": -1,
+   "vram": "",
+   "tdp": "",
+   "note": "无 Time Spy · OAM 计算模组（MGX 8-GPU 服务器），无图形输出，"
+  },
+  {
+   "name": "摩尔线程 MTT S90（传闻型号）",
+   "vendor": "摩尔线程",
+   "arch": "MUSA",
+   "year": "",
+   "score": "—",
+   "_sort": -1,
+   "vram": "",
+   "tdp": "",
+   "note": "无 Time Spy · 无公开可信 Time Spy"
+  },
+  {
+   "name": "景嘉微 JH920",
+   "vendor": "景嘉微",
+   "arch": "JM9 (第三代)",
+   "year": "2021",
+   "score": "—",
+   "_sort": -1,
+   "vram": "8",
+   "tdp": "30",
+   "note": "无 Time Spy · API 仅 OpenGL 4.0 / Vulkan 1.1 "
+  },
+  {
+   "name": "景嘉微 JH920M（移动版）",
+   "vendor": "景嘉微",
+   "arch": "JM9 (第三代)",
+   "year": "2021",
+   "score": "—",
+   "_sort": -1,
+   "vram": "",
+   "tdp": "",
+   "note": "无 Time Spy · 无公开成绩"
+  },
+  {
+   "name": "景嘉微 JM9231 / JM9271（JM9 系列桌面）",
+   "vendor": "景嘉微",
+   "arch": "JM9 (第一/二代)",
+   "year": "2021",
+   "score": "—",
+   "_sort": -1,
+   "vram": "8",
+   "tdp": "",
+   "note": "无 Time Spy · 无公开成绩"
+  },
+  {
+   "name": "景嘉微 JM11 系列",
+   "vendor": "景嘉微",
+   "arch": "JM11",
+   "year": "2025",
+   "score": "—",
+   "_sort": -1,
+   "vram": "64",
+   "tdp": "150",
+   "note": "无 Time Spy · 官方 API 为 OpenGL 4.6 / OpenCL 3"
+  },
+  {
+   "name": "格兰菲 Glenfly Arise 1020 (Arise-GT10C0)",
+   "vendor": "格兰菲",
+   "arch": "Arise",
+   "year": "2022",
+   "score": "—",
+   "_sort": -1,
+   "vram": "2",
+   "tdp": "",
+   "note": "无 Time Spy · 仅支持 DirectX 11，跑不了；公开成绩只有 3DMa"
+  },
+  {
+   "name": "芯动科技 风华 1 号 (Fantasy One)",
+   "vendor": "芯动科技",
+   "arch": "Fantasy",
+   "year": "2021",
+   "score": "—",
+   "_sort": -1,
+   "vram": "",
+   "tdp": "",
+   "note": "无 Time Spy · 无公开成绩"
+  },
+  {
+   "name": "芯动科技 风华 2 号",
+   "vendor": "芯动科技",
+   "arch": "Fantasy",
+   "year": "2022",
+   "score": "—",
+   "_sort": -1,
+   "vram": "",
+   "tdp": "",
+   "note": "无 Time Spy · 仅公布 GLmark2 > 6500、Unigine Hea"
+  },
+  {
+   "name": "天数智芯 BI-V100",
+   "vendor": "天数智芯",
+   "arch": "Iluvatar CoreX",
+   "year": "2021",
+   "score": "—",
+   "_sort": -1,
+   "vram": "",
+   "tdp": "",
+   "note": "无 Time Spy · 无公开成绩"
+  },
+  {
+   "name": "兆芯 C960 核显",
+   "vendor": "兆芯",
+   "arch": "Arise (S3 授权图形)",
+   "year": "2019",
+   "score": "—",
+   "_sort": -1,
+   "vram": "",
+   "tdp": "",
+   "note": "无 Time Spy · 兆芯处理器集成核显（DX11 级），无公开成绩；独立显卡请见"
+  }
+ ],
+ "footnote": "说明：这张表按产品逐卡排列，不按档位矩阵——国产 GPU 型号少、档位未形成梯队，扁平清单更如实。Time Spy 需要 DirectX 12：景嘉微全系（JM9/JM11）只到 DX11，砺算 7G100 是国产里目前唯一有可信 Time Spy 显卡分的产品（7582）；摩尔线程 S80 3452（总分 3783）需 PES 270.90+ alpha 驱动才支持 DX12。网传「S90 Time Spy 11800」「JM11 Fire Strike 32000」「S4000 超 RTX4090 15%」均无一手来源，不采用。"
+}

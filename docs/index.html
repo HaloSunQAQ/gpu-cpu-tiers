@@ -1,0 +1,87 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>处理器档位查询 · GPU / CPU / SoC 代际档位表</title>
+<meta name="description" content="输入任意处理器型号，按 Cinebench R23 多核 / 3DMark Time Spy 的同一把尺子，查它属于第几档、相当于桌面什么水平。覆盖 2000 年至今的桌面与移动 CPU、GPU、手机 SoC 和游戏机。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#141b2b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141b2b'/%3E%3Crect x='7' y='8' width='18' height='3.4' fill='%23FDD835'/%3E%3Crect x='7' y='14.3' width='18' height='3.4' fill='%234DB6AC'/%3E%3Crect x='7' y='20.6' width='18' height='3.4' fill='%231976D2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./" aria-label="处理器档位表 首页">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-text">处理器档位表<small>GPU · CPU · SoC</small></span>
+    </a>
+    <nav class="tabs" aria-label="主导航">
+      <button type="button" class="tab is-active" data-view="search">查询</button>
+      <button type="button" class="tab" data-view="tables">档位表</button>
+      <button type="button" class="tab" data-view="about">口径与来源</button>
+    </nav>
+  </div>
+  <div class="tier-strip" aria-hidden="true">
+    <i style="background:#1976D2"></i><i style="background:#4FC3F7"></i><i style="background:#4DB6AC"></i><i style="background:#9CCC65"></i><i style="background:#FDD835"></i><i style="background:#EF6C00"></i><i style="background:#C62828"></i>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 查询 -->
+  <section id="view-search" class="view">
+    <div class="hero">
+      <h1>这颗处理器，到底什么水平？</h1>
+      <p class="lede">输入型号，按同一把尺子看它的位置：CPU 用 Cinebench R23 多核，GPU 用 3DMark Time Spy，手机 SoC 折算成 R23 等效分。数据来自 <span id="stat-entries">900+</span> 个型号、<span id="stat-sheets">21</span> 张厂商档位表。</p>
+
+      <form class="search" id="search-form" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg>
+        <input id="q" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false"
+               placeholder="i9-14900K、RTX 5070 Ti、骁龙 8 Elite、Switch 2…" aria-label="搜索处理器型号">
+        <button type="button" class="clear" id="clear" hidden aria-label="清空">×</button>
+        <button type="submit" class="go">查询</button>
+      </form>
+
+      <div class="filters" id="filters" role="group" aria-label="按平台筛选"></div>
+      <div class="examples" id="examples"></div>
+    </div>
+
+    <div class="results-head" id="results-head" hidden>
+      <p id="results-summary"></p>
+      <button type="button" class="linkish" id="reset">重置筛选</button>
+    </div>
+    <div id="results" class="results" aria-live="polite"></div>
+    <div id="welcome" class="welcome"></div>
+  </section>
+
+  <!-- 档位表 -->
+  <section id="view-tables" class="view" hidden>
+    <div class="layout">
+      <aside class="sidebar" aria-label="档位表目录">
+        <p class="sidebar-title">21 张表</p>
+        <div id="sheet-nav"></div>
+      </aside>
+      <div class="sheet-panel" id="sheet-view"></div>
+    </div>
+  </section>
+
+  <!-- 口径 -->
+  <section id="view-about" class="view" hidden>
+    <div class="about" id="about"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p><strong>处理器档位表</strong> · 分数整理自公开实测，用于判断代际与档位，不是精确性能对比；选型请以具体评测为准。</p>
+    <p class="fine">数据版本 <span id="data-date">—</span> · 表格源文件 <code>CPU-GPU-SoC_代际档位表_v2.xlsx</code>（仓库根目录）· 厂商名称与商标归各自权利人所有。</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

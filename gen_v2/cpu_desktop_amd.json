@@ -1,0 +1,1635 @@
+{
+ "sheet_name": "桌面CPU·AMD",
+ "title": "桌面 CPU · AMD · 代际 × 档位",
+ "subtitle": "Cinebench R23 多核 · 消费级 · 2000–2026",
+ "footnote": "布局：一张表只放一家（Intel / AMD 分开），行=代际，列=产品档位；对面厂商同代架构不再并排。\n跑分口径：Cinebench R23 多核。2000–2013 段为按核心数/频率拟合的硬估算（带 ~）。着色为全表统一绝对色标 1000 / 2000 / 4000 / 8000 / 16000 / 32000；列自左向右由强到弱、行由新到旧。\n同格最多 3 个家族，按家族内最高分排序（v2 修正 v1 的排序键错位），后缀以 / 并列、分数顺序对应。R9 9950X3D2 标 ~：源站 38579 是风冷工程样片成绩（HWBot 2026-04-15，撞 95–96 °C 温度墙），零售实测（StorageReview CB R23 42,555，比 9950X3D 高约 6%）按本表标度折算约 44,500–45,100，取 44,500。",
+ "vendors": [
+  {
+   "name": "AMD",
+   "cols": [
+    "入门",
+    "R3",
+    "R5",
+    "R7",
+    "R9"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "label": "2000–2001 · Athlon",
+   "sub": "AMD K7 (Athlon/Duron)",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "AMD Duron 1300",
+       "color_score": 79,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "AMD Duron 1300",
+         "suffix": "",
+         "score": 79,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Duron 700",
+       "color_score": 59,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "AMD Duron 700",
+         "suffix": "",
+         "score": 59,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     [
+      {
+       "family": "AMD Athlon 1400",
+       "color_score": 82,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon 1400",
+         "suffix": "",
+         "score": 82,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Athlon 1000",
+       "color_score": 70,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon 1000",
+         "suffix": "",
+         "score": 70,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2002–2003 · Athlon XP",
+   "sub": "AMD K7 (Barton)",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "AMD Athlon XP 3200+",
+       "color_score": 110,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon XP 3200+",
+         "suffix": "+",
+         "score": 110,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Athlon XP 2600+",
+       "color_score": 108,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon XP 2600+",
+         "suffix": "+",
+         "score": 108,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Athlon XP 1800+",
+       "color_score": 93,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon XP 1800+",
+         "suffix": "+",
+         "score": 93,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2004–2005 · Athlon 64",
+   "sub": "AMD K8",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "AMD Athlon 64 3800+",
+       "color_score": 190,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon 64 3800+",
+         "suffix": "+",
+         "score": 190,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Athlon 64 4000+",
+       "color_score": 190,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon 64 4000+",
+         "suffix": "+",
+         "score": 190,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Athlon 64 3200+",
+       "color_score": 175,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon 64 3200+",
+         "suffix": "+",
+         "score": 175,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Athlon 64 FX-55",
+       "color_score": 197,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Athlon 64 FX-55",
+         "suffix": "",
+         "score": 197,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2006 · Athlon 64 X2",
+   "sub": "AMD K8 双核",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "AMD Athlon 64 X2 6400+",
+       "color_score": 342,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon 64 X2 6400+",
+         "suffix": "+",
+         "score": 342,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Athlon 64 X2 6000+",
+       "color_score": 332,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon 64 X2 6000+",
+         "suffix": "+",
+         "score": 332,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Athlon 64 X2 5000+",
+       "color_score": 311,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon 64 X2 5000+",
+         "suffix": "+",
+         "score": 311,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Athlon 64 FX-62",
+       "color_score": 322,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Athlon 64 FX-62",
+         "suffix": "",
+         "score": 322,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Athlon 64 FX-60",
+       "color_score": 311,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Athlon 64 FX-60",
+         "suffix": "",
+         "score": 311,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2007 · Phenom X4",
+   "sub": "AMD K10 (Phenom)",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "AMD Phenom X4 9950 BE",
+       "color_score": 560,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Phenom X4 9950 BE",
+         "suffix": "BE",
+         "score": 560,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Phenom X4 9850 BE",
+       "color_score": 550,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Phenom X4 9850 BE",
+         "suffix": "BE",
+         "score": 550,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Phenom X4 9750",
+       "color_score": 540,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Phenom X4 9750",
+         "suffix": "",
+         "score": 540,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2008–2009 · Phenom II X4",
+   "sub": "AMD Phenom II X4",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "AMD Phenom II X4 965 BE",
+       "color_score": 1100,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Phenom II X4 965 BE",
+         "suffix": "BE",
+         "score": 1100,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Phenom II X4 955",
+       "color_score": 1070,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Phenom II X4 955",
+         "suffix": "",
+         "score": 1070,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Phenom II X4 940",
+       "color_score": 1039,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Phenom II X4 940",
+         "suffix": "",
+         "score": 1039,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2010 · Phenom II X6 / Athlon II",
+   "sub": "AMD Phenom II X6 / Athlon II",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [
+      {
+       "family": "AMD Athlon II X4 645",
+       "color_score": 949,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Athlon II X4 645",
+         "suffix": "",
+         "score": 949,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Athlon II X4 640",
+       "color_score": 935,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Athlon II X4 640",
+         "suffix": "",
+         "score": 935,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Athlon II X4 620",
+       "color_score": 875,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Athlon II X4 620",
+         "suffix": "",
+         "score": 875,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Phenom II X6 1100T",
+       "color_score": 1826,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Phenom II X6 1100T",
+         "suffix": "T",
+         "score": 1826,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Phenom II X6 1090T",
+       "color_score": 1800,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Phenom II X6 1090T",
+         "suffix": "T",
+         "score": 1800,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2011 · FX",
+   "sub": "AMD Bulldozer + Llano",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD FX-4100",
+       "color_score": 1105,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD FX-4100",
+         "suffix": "",
+         "score": 1105,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD A8-3850",
+       "color_score": 900,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD A8-3850",
+         "suffix": "",
+         "score": 900,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD FX-6100",
+       "color_score": 1751,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD FX-6100",
+         "suffix": "",
+         "score": 1751,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD FX-8150",
+       "color_score": 2600,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD FX-8150",
+         "suffix": "",
+         "score": 2600,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2012 · Vishera",
+   "sub": "AMD Piledriver + Trinity",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD FX-4300",
+       "color_score": 1307,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD FX-4300",
+         "suffix": "",
+         "score": 1307,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD A10-5800K",
+       "color_score": 1242,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD A10-5800K",
+         "suffix": "K",
+         "score": 1242,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD FX-6300",
+       "color_score": 2077,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD FX-6300",
+         "suffix": "",
+         "score": 2077,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD FX-8350",
+       "color_score": 3150,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD FX-8350",
+         "suffix": "",
+         "score": 3150,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD FX-8320",
+       "color_score": 2963,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD FX-8320",
+         "suffix": "",
+         "score": 2963,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD FX-9590",
+       "color_score": 3392,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD FX-9590",
+         "suffix": "",
+         "score": 3392,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2013 · FX-9590",
+   "sub": "AMD Richland",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD A10-6800K",
+       "color_score": 1326,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD A10-6800K",
+         "suffix": "K",
+         "score": 1326,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Athlon X4 760K",
+       "color_score": 1281,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Athlon X4 760K",
+         "suffix": "K",
+         "score": 1281,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2014–2015 · Kaveri",
+   "sub": "AMD Kaveri（FX 停在 2013）",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD A10-7850K",
+       "color_score": 1227,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD A10-7850K",
+         "suffix": "K",
+         "score": 1227,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2017 · Zen",
+   "sub": "AMD Zen (Ryzen 1000)",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD Ryzen 3 1300X",
+       "color_score": 3464,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 1300X",
+         "suffix": "X",
+         "score": 3464,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 3 1200",
+       "color_score": 3010,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 1200",
+         "suffix": "",
+         "score": 3010,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 5 1600X",
+       "color_score": 6409,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 1600X",
+         "suffix": "X",
+         "score": 6409,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 1600",
+         "suffix": "",
+         "score": 6233,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 1500X",
+       "color_score": 4641,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 1500X",
+         "suffix": "X",
+         "score": 4641,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 1400",
+       "color_score": 4017,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 1400",
+         "suffix": "",
+         "score": 4017,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 1800X",
+       "color_score": 9232,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 1800X",
+         "suffix": "X",
+         "score": 9232,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 1700X",
+       "color_score": 8737,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 1700X",
+         "suffix": "X",
+         "score": 8737,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 1700",
+         "suffix": "",
+         "score": 8046,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2018 · Zen+",
+   "sub": "AMD Zen+ (Ryzen 2000)",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD Ryzen 3 2200G",
+       "color_score": 3586,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 2200G",
+         "suffix": "G",
+         "score": 3586,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 5 2600X",
+       "color_score": 7506,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 2600X",
+         "suffix": "X",
+         "score": 7506,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 2600",
+         "suffix": "",
+         "score": 7101,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 2400G",
+       "color_score": 4801,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 2400G",
+         "suffix": "G",
+         "score": 4801,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 2700X",
+       "color_score": 10106,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 2700X",
+         "suffix": "X",
+         "score": 10106,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 2700",
+         "suffix": "",
+         "score": 8871,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 2700E",
+         "suffix": "E",
+         "score": 7973,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2019 · Zen 2",
+   "sub": "AMD Zen 2 (Ryzen 3000)",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD Ryzen 3 3300X",
+       "color_score": 6787,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 3300X",
+         "suffix": "X",
+         "score": 6787,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 3 4100",
+       "color_score": 6064,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 4100",
+         "suffix": "",
+         "score": 6064,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 3 4300GE",
+       "color_score": 5730,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 4300GE",
+         "suffix": "GE",
+         "score": 5730,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 5 4600G",
+       "color_score": 9332,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 4600G",
+         "suffix": "G",
+         "score": 9332,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 4500",
+       "color_score": 9298,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 4500",
+         "suffix": "",
+         "score": 9298,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 3600XT",
+       "color_score": 9812,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 3600XT",
+         "suffix": "XT",
+         "score": 9812,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 3600X",
+         "suffix": "X",
+         "score": 9493,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 3600",
+         "suffix": "",
+         "score": 9245,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 3800X",
+       "color_score": 13812,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 3800X",
+         "suffix": "X",
+         "score": 13812,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 3800XT",
+         "suffix": "XT",
+         "score": 12952,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 4700G",
+       "color_score": 12570,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 4700G",
+         "suffix": "G",
+         "score": 12570,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 4700GE",
+         "suffix": "GE",
+         "score": 11392,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 3700X",
+       "color_score": 12173,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 3700X",
+         "suffix": "X",
+         "score": 12173,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 9 3950X",
+       "color_score": 24396,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 3950X",
+         "suffix": "X",
+         "score": 24396,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 9 3900X",
+       "color_score": 18454,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 3900X",
+         "suffix": "X",
+         "score": 18454,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 3900XT",
+         "suffix": "XT",
+         "score": 18437,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2020 · Zen 3",
+   "sub": "AMD Zen 3 (Ryzen 5000)",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD Ryzen 3 5300G",
+       "color_score": 7399,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 5300G",
+         "suffix": "G",
+         "score": 7399,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 5 5600X",
+       "color_score": 11464,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 5600X",
+         "suffix": "X",
+         "score": 11464,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 5600",
+         "suffix": "",
+         "score": 11040,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 5600G",
+         "suffix": "G",
+         "score": 10850,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 5600F",
+         "suffix": "F",
+         "score": 10505,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 5600X3D",
+         "suffix": "X3D",
+         "score": 10227,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 5500",
+       "color_score": 10550,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 5500",
+         "suffix": "",
+         "score": 10550,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 5500X3D",
+         "suffix": "X3D",
+         "score": 9804,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 5500GT",
+         "suffix": "GT",
+         "score": 6907,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 5700X",
+       "color_score": 14028,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 5700X",
+         "suffix": "X",
+         "score": 14028,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 5700G",
+         "suffix": "G",
+         "score": 13945,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 5700X3D",
+         "suffix": "X3D",
+         "score": 13524,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 5800X",
+       "color_score": 15228,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 5800X",
+         "suffix": "X",
+         "score": 15228,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 5800X3D",
+         "suffix": "X3D",
+         "score": 14514,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 5800",
+         "suffix": "",
+         "score": 14000,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 5600X3D",
+       "color_score": 10231,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 5600X3D",
+         "suffix": "X3D",
+         "score": 10231,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 9 5950X",
+       "color_score": 28782,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 5950X",
+         "suffix": "X",
+         "score": 28782,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 9 5900X",
+       "color_score": 22046,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 5900X",
+         "suffix": "X",
+         "score": 22046,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 5900",
+         "suffix": "",
+         "score": 20887,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2022 · Zen 4",
+   "sub": "AMD Zen 4 (Ryzen 7000)",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD Ryzen 3 8300G",
+       "color_score": 9695,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 8300G",
+         "suffix": "G",
+         "score": 9695,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 5 7600X",
+       "color_score": 15204,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 7600X",
+         "suffix": "X",
+         "score": 15204,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 7600",
+         "suffix": "",
+         "score": 14389,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 7600X3D",
+         "suffix": "X3D",
+         "score": 13469,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 7500F",
+       "color_score": 13809,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 7500F",
+         "suffix": "F",
+         "score": 13809,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 7400F",
+       "color_score": 13500,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 7400F",
+         "suffix": "F",
+         "score": 13500,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 7800X",
+       "color_score": 22550,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 7800X",
+         "suffix": "X",
+         "score": 22550,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 7800X3D",
+         "suffix": "X3D",
+         "score": 17762,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 7700X",
+       "color_score": 20001,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 7700X",
+         "suffix": "X",
+         "score": 20001,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 7700",
+         "suffix": "",
+         "score": 19910,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 8700G",
+       "color_score": 17858,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 8700G",
+         "suffix": "G",
+         "score": 17858,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 8700F",
+         "suffix": "F",
+         "score": 17614,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 9 7950X3D",
+       "color_score": 38581,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 7950X3D",
+         "suffix": "X3D",
+         "score": 38581,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 7950X",
+         "suffix": "X",
+         "score": 38165,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 9 7900",
+       "color_score": 29358,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 7900",
+         "suffix": "",
+         "score": 29358,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 7900X",
+         "suffix": "X",
+         "score": 29242,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 7900X3D",
+         "suffix": "X3D",
+         "score": 27084,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2024 · Zen 5 (Ryzen 9000)",
+   "sub": "AMD Zen 5 (Ryzen 9000)",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [
+      {
+       "family": "AMD Ryzen 5 9600X",
+       "color_score": 16284,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 9600X",
+         "suffix": "X",
+         "score": 16284,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 9800X3D",
+       "color_score": 23349,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 9800X3D",
+         "suffix": "X3D",
+         "score": 23349,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 9700X",
+       "color_score": 19539,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 9700X",
+         "suffix": "X",
+         "score": 19539,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 9 9950X",
+       "color_score": 42074,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 9950X",
+         "suffix": "X",
+         "score": 42074,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 9 9900X",
+       "color_score": 32626,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 9900X",
+         "suffix": "X",
+         "score": 32626,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2025–2026 · Zen 5 刷新",
+   "sub": "AMD Zen 5 刷新",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [
+      {
+       "family": "AMD Ryzen 5 9500F",
+       "color_score": 12810,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 9500F",
+         "suffix": "F",
+         "score": 12810,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 9850X3D",
+       "color_score": 23192,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 9850X3D",
+         "suffix": "X3D",
+         "score": 23192,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 9700F",
+       "color_score": 20598,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 9700F",
+         "suffix": "F",
+         "score": 20598,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 9 9950X3D",
+       "color_score": 44500,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 9950X3D",
+         "suffix": "X3D",
+         "score": 42369,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 9950X3D2",
+         "suffix": "X3D2",
+         "score": 44500,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 9 9900X3D",
+       "color_score": 34524,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 9900X3D",
+         "suffix": "X3D",
+         "score": 34524,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

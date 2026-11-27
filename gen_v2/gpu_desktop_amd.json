@@ -1,0 +1,1363 @@
+{
+ "sheet_name": "桌面GPU·AMD",
+ "title": "桌面 GPU · AMD · 代际 × 档位",
+ "subtitle": "3DMark Time Spy · 2002–2026",
+ "footnote": "布局：一张表只放一家（NVIDIA / AMD 分开），行=架构代际，列=该代产品档位；SUPER / Ti / XT / GRE 等刷新波次并入家族单元格，不单独占行。\n跑分口径：3DMark Time Spy Graphics。2003–2012 段为按频率/流处理器/理论算力拟合的硬估算（带 ~，误差约 ±30%~±80%），2013 年起为站点实测/基准分。\n着色：全表统一的绝对色标（<1000 / 2000 / 4000 / 8000 / 16000 / 32000，二倍递增，深蓝=低、深红=高），格内取家族最高分；所以本表最强格不一定是红色。列自左向右由强到弱、行自上而下由新到旧（左上角=最新+最强）。同格最多列 3 个家族，由弱到强排列。",
+ "vendors": [
+  {
+   "name": "AMD",
+   "cols": [
+    "500 · 400",
+    "600",
+    "700",
+    "800",
+    "900"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "label": "2003 · Radeon 9000/9800",
+   "sub": "R200/R300",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "ATI Radeon 9550",
+       "color_score": 48.0,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "ATI Radeon 9550",
+         "suffix": "",
+         "score": 48.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     [
+      {
+       "family": "ATI Radeon 9800 XT",
+       "color_score": 80.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "ATI Radeon 9800 XT",
+         "suffix": "XT",
+         "score": 97.0,
+         "est": true
+        },
+        {
+         "name": "ATI Radeon 9800",
+         "suffix": "",
+         "score": 80.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2004–2006 · Radeon X800/X1900",
+   "sub": "",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "ATI Radeon X1600",
+       "color_score": 142.0,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "ATI Radeon X1600",
+         "suffix": "",
+         "score": 142.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "ATI Radeon X1650",
+       "color_score": 103.0,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "ATI Radeon X1650",
+         "suffix": "",
+         "score": 103.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [
+      {
+       "family": "ATI Radeon X800 GTO",
+       "color_score": 106.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "ATI Radeon X800 GTO",
+         "suffix": "GTO",
+         "score": 106.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2006–2007 · Radeon HD 2000/3000",
+   "sub": "",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "ATI Radeon HD 3650",
+       "color_score": 115.0,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "ATI Radeon HD 3650",
+         "suffix": "",
+         "score": 115.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "ATI Radeon HD 2400",
+       "color_score": 39.0,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "ATI Radeon HD 2400",
+         "suffix": "",
+         "score": 39.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     [
+      {
+       "family": "ATI Radeon HD 3870",
+       "color_score": 245.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "ATI Radeon HD 3870",
+         "suffix": "",
+         "score": 245.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "ATI Radeon HD 3850",
+       "color_score": 222.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "ATI Radeon HD 3850",
+         "suffix": "",
+         "score": 222.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2008 · Radeon HD 4000",
+   "sub": "",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "ATI Radeon HD 4650",
+       "color_score": 190.0,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "ATI Radeon HD 4650",
+         "suffix": "",
+         "score": 190.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Radeon HD 4350",
+       "color_score": 130,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "Radeon HD 4350",
+         "suffix": "",
+         "score": 130,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon HD 4670",
+       "color_score": 300,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon HD 4670",
+         "suffix": "",
+         "score": 300,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "ATI Radeon HD 4830",
+       "color_score": 310,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "ATI Radeon HD 4830",
+         "suffix": "",
+         "score": 310,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "ATI Radeon HD 4870",
+       "color_score": 430,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "ATI Radeon HD 4870",
+         "suffix": "",
+         "score": 430,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "ATI Radeon HD 4850",
+       "color_score": 360,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "ATI Radeon HD 4850",
+         "suffix": "",
+         "score": 360,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "ATI Radeon HD 4890",
+       "color_score": 480,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "ATI Radeon HD 4890",
+         "suffix": "",
+         "score": 480,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2010–2011 · Radeon HD 5000/6000",
+   "sub": "",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "Radeon HD 6670",
+       "color_score": 260,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon HD 6670",
+         "suffix": "",
+         "score": 260,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Radeon HD 6570",
+       "color_score": 210,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "AMD Radeon HD 6570",
+         "suffix": "",
+         "score": 210,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Radeon HD 5570",
+       "color_score": 160,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon HD 5570",
+         "suffix": "",
+         "score": 160,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Radeon HD 6770",
+       "color_score": 340,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Radeon HD 6770",
+         "suffix": "",
+         "score": 340,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Radeon HD 6750",
+       "color_score": 320,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Radeon HD 6750",
+         "suffix": "",
+         "score": 320,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "ATI Radeon HD 5750",
+       "color_score": 300,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "ATI Radeon HD 5750",
+         "suffix": "",
+         "score": 300,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon HD 6850",
+       "color_score": 620.0,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon HD 6850",
+         "suffix": "",
+         "score": 620.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Radeon HD 6790",
+       "color_score": 520,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Radeon HD 6790",
+         "suffix": "",
+         "score": 520,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Radeon HD 5830",
+       "color_score": 470,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon HD 5830",
+         "suffix": "",
+         "score": 470,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Radeon HD 6950",
+       "color_score": 913.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Radeon HD 6950",
+         "suffix": "",
+         "score": 913.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Radeon HD 6870",
+       "color_score": 752.0,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Radeon HD 6870",
+         "suffix": "",
+         "score": 752.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Radeon HD 5850",
+       "color_score": 544,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon HD 5850",
+         "suffix": "",
+         "score": 544,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Radeon HD 6970",
+       "color_score": 1025.0,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Radeon HD 6970",
+         "suffix": "",
+         "score": 1025.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Radeon HD 6990",
+       "color_score": 1024.0,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Radeon HD 6990",
+         "suffix": "",
+         "score": 1024.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "ATI Radeon HD 5870",
+       "color_score": 877.0,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "ATI Radeon HD 5870",
+         "suffix": "",
+         "score": 877.0,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2012–2013 · GCN 1.0/2.0",
+   "sub": "HD 7000 / R9 200",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "Radeon HD 7750",
+       "color_score": 513,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon HD 7750",
+         "suffix": "",
+         "score": 513,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     [
+      {
+       "family": "Radeon R9 270X",
+       "color_score": 1603,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon R9 270X",
+         "suffix": "X",
+         "score": 1769,
+         "est": false
+        },
+        {
+         "name": "Radeon R9 270",
+         "suffix": "",
+         "score": 1603,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon HD 7850",
+       "color_score": 1334,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon HD 7850",
+         "suffix": "",
+         "score": 1334,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon HD 7790",
+       "color_score": 1307,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon HD 7790",
+         "suffix": "",
+         "score": 1307,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon R9 280X",
+       "color_score": 2009,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon R9 280X",
+         "suffix": "X",
+         "score": 2348,
+         "est": false
+        },
+        {
+         "name": "Radeon R9 280",
+         "suffix": "",
+         "score": 2009,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon HD 7950",
+       "color_score": 1969,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon HD 7950",
+         "suffix": "",
+         "score": 1969,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon HD 7870 XT",
+       "color_score": 1773,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon HD 7870 XT",
+         "suffix": "XT",
+         "score": 1773,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Radeon R9 290X",
+       "color_score": 3694,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Radeon R9 290X",
+         "suffix": "X",
+         "score": 3900,
+         "est": true
+        },
+        {
+         "name": "Radeon R9 290",
+         "suffix": "",
+         "score": 3694,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon HD 7970",
+       "color_score": 2310,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon HD 7970",
+         "suffix": "",
+         "score": 2310,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon HD 7990",
+       "color_score": 2246,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon HD 7990",
+         "suffix": "",
+         "score": 2246,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2014–2015 · GCN 3.0",
+   "sub": "R9 300/Fury",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "Radeon R9 380X",
+       "color_score": 2757,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon R9 380X",
+         "suffix": "X",
+         "score": 3011,
+         "est": false
+        },
+        {
+         "name": "Radeon R9 380",
+         "suffix": "",
+         "score": 2757,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon R9 FURY X",
+       "color_score": 5227,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon R9 FURY X",
+         "suffix": "",
+         "score": 5227,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon R9 FURY",
+       "color_score": 4858,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon R9 FURY",
+         "suffix": "",
+         "score": 4858,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon R9 Nano",
+       "color_score": 4677,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon R9 Nano",
+         "suffix": "",
+         "score": 4677,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2016–2017 · Polaris",
+   "sub": "RX 400/500",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "Radeon RX 460",
+       "color_score": 1754,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon RX 460",
+         "suffix": "",
+         "score": 1754,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 550",
+       "color_score": 1194,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon RX 550",
+         "suffix": "",
+         "score": 1194,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 560 XT",
+       "color_score": 1855,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 560 XT",
+         "suffix": "XT",
+         "score": 3561,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 560",
+         "suffix": "",
+         "score": 1855,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 570",
+       "color_score": 3851,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon RX 570",
+         "suffix": "",
+         "score": 3851,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 470",
+       "color_score": 3679,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon RX 470",
+         "suffix": "",
+         "score": 3679,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 590",
+       "color_score": 4775,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon RX 590",
+         "suffix": "",
+         "score": 4775,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 590 GME",
+         "suffix": "GME",
+         "score": 4432,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 580",
+       "color_score": 4347,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon RX 580",
+         "suffix": "",
+         "score": 4347,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 580 2048SP",
+         "suffix": "2048SP",
+         "score": 3826,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 480",
+       "color_score": 4137,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon RX 480",
+         "suffix": "",
+         "score": 4137,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2018–2019 · Vega",
+   "sub": "RX Vega / Radeon VII",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "Radeon RX Vega 56",
+       "color_score": 6783,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon RX Vega 56",
+         "suffix": "",
+         "score": 6783,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon VII",
+       "color_score": 8923,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon VII",
+         "suffix": "",
+         "score": 8923,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX Vega 64",
+       "color_score": 7373,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon RX Vega 64",
+         "suffix": "",
+         "score": 7373,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2019 · RDNA 1",
+   "sub": "RX 5000",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "Radeon RX 5500 XT",
+       "color_score": 4858,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon RX 5500 XT",
+         "suffix": "XT",
+         "score": 4858,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 5300",
+       "color_score": 3653,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon RX 5300",
+         "suffix": "",
+         "score": 3653,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 5600 XT",
+       "color_score": 7633,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 5600 XT",
+         "suffix": "XT",
+         "score": 7633,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 5700 XT",
+       "color_score": 8374,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon RX 5700 XT",
+         "suffix": "XT",
+         "score": 9425,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 5700 XT 50th Anniversary",
+         "suffix": "XT 50th Anniversary",
+         "score": 9199,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 5700",
+         "suffix": "",
+         "score": 8374,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2020–2022 · RDNA 2",
+   "sub": "RX 6000",
+   "cells": {
+    "AMD": [
+     [
+      {
+       "family": "Radeon RX 6500 XT",
+       "color_score": 4953,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Radeon RX 6500 XT",
+         "suffix": "XT",
+         "score": 4953,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 6400",
+       "color_score": 3585,
+       "cls": 5,
+       "variants": [
+        {
+         "name": "Radeon RX 6400",
+         "suffix": "",
+         "score": 3585,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 6650 XT",
+       "color_score": 9926,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 6650 XT",
+         "suffix": "XT",
+         "score": 9926,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 6600 XT",
+       "color_score": 8115,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 6600 XT",
+         "suffix": "XT",
+         "score": 9656,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 6600",
+         "suffix": "",
+         "score": 8115,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 6600 LE",
+         "suffix": "LE",
+         "score": 7720,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 6750 XT",
+       "color_score": 13542,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon RX 6750 XT",
+         "suffix": "XT",
+         "score": 13542,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 6750 GRE 12 GB",
+         "suffix": "GRE 12 GB",
+         "score": 12611,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 6750 GRE",
+         "suffix": "GRE",
+         "score": 12611,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 6750 GRE 10 GB",
+         "suffix": "GRE 10 GB",
+         "score": 11171,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 6700 XT",
+       "color_score": 11195,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon RX 6700 XT",
+         "suffix": "XT",
+         "score": 12804,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 6700",
+         "suffix": "",
+         "score": 11195,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 6800 XT",
+       "color_score": 16182,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon RX 6800 XT",
+         "suffix": "XT",
+         "score": 19329,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 6800",
+         "suffix": "",
+         "score": 16182,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 6950 XT",
+       "color_score": 21537,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon RX 6950 XT",
+         "suffix": "XT",
+         "score": 21537,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 6900 XT",
+       "color_score": 20764,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon RX 6900 XT",
+         "suffix": "XT",
+         "score": 20764,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2022–2024 · RDNA 3",
+   "sub": "RX 7000",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "Radeon RX 7600 XT",
+       "color_score": 10990,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 7600 XT",
+         "suffix": "XT",
+         "score": 11241,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 7600",
+         "suffix": "",
+         "score": 10990,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Radeon RX 7650 GRE",
+       "color_score": 10906,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 7650 GRE",
+         "suffix": "GRE",
+         "score": 10906,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 7700 XT",
+       "color_score": 17075,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon RX 7700 XT",
+         "suffix": "XT",
+         "score": 17075,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 7800 XT",
+       "color_score": 20086,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Radeon RX 7800 XT",
+         "suffix": "XT",
+         "score": 20086,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 7900 XTX",
+       "color_score": 30512,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Radeon RX 7900 XTX",
+         "suffix": "XTX",
+         "score": 30512,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 7900 XT",
+         "suffix": "XT",
+         "score": 26829,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 7900 GRE",
+         "suffix": "GRE",
+         "score": 22476,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2025–2026 · RDNA 4",
+   "sub": "RX 9000",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "Radeon RX 9060 XT 8 GB",
+       "color_score": 14259,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Radeon RX 9060 XT 8 GB",
+         "suffix": "XT 8 GB",
+         "score": 16565,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 9060 XT 16 GB",
+         "suffix": "XT 16 GB",
+         "score": 16494,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 9060",
+         "suffix": "",
+         "score": 14259,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Radeon RX 9070 XT",
+       "color_score": 26876,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Radeon RX 9070 XT",
+         "suffix": "XT",
+         "score": 30445,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 9070",
+         "suffix": "",
+         "score": 26876,
+         "est": false
+        },
+        {
+         "name": "Radeon RX 9070 GRE",
+         "suffix": "GRE",
+         "score": 22072,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+# 抓取过程的草稿、探针脚本与原始页面（本地保留，不入库）
+_scratch/
+_crop.png
+posters/_probe/
+
+# Python
+__pycache__/
+*.pyc
+
+# Office 临时/锁文件
+~$*
+*.tmp
+
+# Node
+node_modules/
+npm-debug.log*
+.npm/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

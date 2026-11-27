@@ -1,0 +1,1630 @@
+{
+ "id": "soc",
+ "sheet_name": "手机SoC·旗舰到入门",
+ "title": "手机 SoC · 芯片代 × 档位",
+ "subtitle": "折算 R23 多核 · 同 PC 色标 · 2014–2026",
+ "axis_label": "芯片代",
+ "brand": "高通",
+ "vendors": [
+  {
+   "name": "SoC",
+   "title": "手机 / 平板 SoC（同代跨厂商并排）",
+   "cols": [
+    "旗舰",
+    "次旗舰",
+    "中端",
+    "入门"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "label": "骁龙 801",
+   "sub": "2014 · 1 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "骁龙 801",
+       "color_score": 663.1,
+       "variants": [
+        {
+         "name": "骁龙 801",
+         "suffix": "",
+         "score": 663.1,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "A9 · 骁龙 430",
+   "sub": "2015 · 3 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "A9",
+       "color_score": 963.3,
+       "variants": [
+        {
+         "name": "A9",
+         "suffix": "",
+         "score": 963.3,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 430",
+       "color_score": 785.65,
+       "variants": [
+        {
+         "name": "骁龙 430",
+         "suffix": "",
+         "score": 785.65,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "骁龙 820",
+       "color_score": 584.25,
+       "variants": [
+        {
+         "name": "骁龙 820",
+         "suffix": "",
+         "score": 584.25,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "A10 · 麒麟 960 · Exynos 8890",
+   "sub": "2016 · 9 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "A10",
+       "color_score": 1409.8,
+       "variants": [
+        {
+         "name": "A10",
+         "suffix": "",
+         "score": 1409.8,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "麒麟 960",
+       "color_score": 1089.6499999999999,
+       "variants": [
+        {
+         "name": "麒麟 960",
+         "suffix": "",
+         "score": 1089.6499999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Exynos 8890",
+       "color_score": 1046.8999999999999,
+       "variants": [
+        {
+         "name": "Exynos 8890",
+         "suffix": "",
+         "score": 1046.8999999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 625",
+       "color_score": 818.9,
+       "variants": [
+        {
+         "name": "骁龙 625",
+         "suffix": "",
+         "score": 818.9,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "骁龙 821",
+       "color_score": 752.4,
+       "variants": [
+        {
+         "name": "骁龙 821",
+         "suffix": "",
+         "score": 752.4,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 435",
+       "color_score": 587.1,
+       "variants": [
+        {
+         "name": "骁龙 435",
+         "suffix": "",
+         "score": 587.1,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "MT6737",
+       "color_score": 564.3,
+       "variants": [
+        {
+         "name": "MT6737",
+         "suffix": "",
+         "score": 564.3,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "骁龙 425",
+       "color_score": 463.59999999999997,
+       "variants": [
+        {
+         "name": "骁龙 425",
+         "suffix": "",
+         "score": 463.59999999999997,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "A10X · 麒麟 970 · 骁龙 835",
+   "sub": "2017 · 8 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "A10X",
+       "color_score": 2238.2,
+       "variants": [
+        {
+         "name": "A10X",
+         "suffix": "",
+         "score": 2238.2,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "A11",
+       "color_score": 1736.6,
+       "variants": [
+        {
+         "name": "A11",
+         "suffix": "",
+         "score": 1736.6,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "麒麟 970",
+       "color_score": 1536.1499999999999,
+       "variants": [
+        {
+         "name": "麒麟 970",
+         "suffix": "",
+         "score": 1536.1499999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 835",
+       "color_score": 1379.3999999999999,
+       "variants": [
+        {
+         "name": "骁龙 835",
+         "suffix": "",
+         "score": 1379.3999999999999,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "骁龙 660",
+       "color_score": 1059.25,
+       "variants": [
+        {
+         "name": "骁龙 660",
+         "suffix": "",
+         "score": 1059.25,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 630",
+       "color_score": 912.0,
+       "variants": [
+        {
+         "name": "骁龙 630",
+         "suffix": "",
+         "score": 912.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "骁龙 450",
+       "color_score": 723.9,
+       "variants": [
+        {
+         "name": "骁龙 450",
+         "suffix": "",
+         "score": 723.9,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "A12 · 麒麟 980 · Exynos 9820",
+   "sub": "2018 · 22 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "A12 (iPad)",
+       "color_score": 2760.7,
+       "variants": [
+        {
+         "name": "A12 (iPad)",
+         "suffix": "",
+         "score": 2760.7,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "麒麟 980",
+       "color_score": 2705.6,
+       "variants": [
+        {
+         "name": "麒麟 980",
+         "suffix": "",
+         "score": 2705.6,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Exynos 9820",
+       "color_score": 2574.5,
+       "variants": [
+        {
+         "name": "Exynos 9820",
+         "suffix": "",
+         "score": 2574.5,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "骁龙 845",
+       "color_score": 2046.3,
+       "variants": [
+        {
+         "name": "骁龙 845",
+         "suffix": "",
+         "score": 2046.3,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Exynos 9810",
+       "color_score": 1769.85,
+       "variants": [
+        {
+         "name": "Exynos 9810",
+         "suffix": "",
+         "score": 1769.85,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 675",
+       "color_score": 1610.25,
+       "variants": [
+        {
+         "name": "骁龙 675",
+         "suffix": "",
+         "score": 1610.25,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "曦力 P90",
+       "color_score": 1304.35,
+       "variants": [
+        {
+         "name": "曦力 P90",
+         "suffix": "",
+         "score": 1304.35,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 710",
+       "color_score": 1254.0,
+       "variants": [
+        {
+         "name": "骁龙 710",
+         "suffix": "",
+         "score": 1254.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 670",
+       "color_score": 1177.05,
+       "variants": [
+        {
+         "name": "骁龙 670",
+         "suffix": "",
+         "score": 1177.05,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Exynos 7885",
+       "color_score": 818.9,
+       "variants": [
+        {
+         "name": "Exynos 7885",
+         "suffix": "",
+         "score": 818.9,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "展锐 SC9863A",
+       "color_score": 803.6999999999999,
+       "variants": [
+        {
+         "name": "展锐 SC9863A",
+         "suffix": "",
+         "score": 803.6999999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "曦力 P35",
+       "color_score": 786.5999999999999,
+       "variants": [
+        {
+         "name": "曦力 P35",
+         "suffix": "",
+         "score": 786.5999999999999,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "A13 · 麒麟 990 5G · Exynos 990",
+   "sub": "2019 · 23 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "A13",
+       "color_score": 3885.5,
+       "variants": [
+        {
+         "name": "A13",
+         "suffix": "",
+         "score": 3885.5,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "麒麟 990 5G",
+       "color_score": 3217.6499999999996,
+       "variants": [
+        {
+         "name": "麒麟 990 5G",
+         "suffix": "",
+         "score": 3217.6499999999996,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "麒麟 990",
+       "color_score": 3163.5,
+       "variants": [
+        {
+         "name": "麒麟 990",
+         "suffix": "",
+         "score": 3163.5,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Exynos 990",
+       "color_score": 2907.0,
+       "variants": [
+        {
+         "name": "Exynos 990",
+         "suffix": "",
+         "score": 2907.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 855",
+       "color_score": 2851.9,
+       "variants": [
+        {
+         "name": "骁龙 855",
+         "suffix": "",
+         "score": 2851.9,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 855+",
+       "color_score": 2720.7999999999997,
+       "variants": [
+        {
+         "name": "骁龙 855+",
+         "suffix": "",
+         "score": 2720.7999999999997,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "麒麟 810",
+       "color_score": 2014.0,
+       "variants": [
+        {
+         "name": "麒麟 810",
+         "suffix": "",
+         "score": 2014.0,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Exynos 980",
+       "color_score": 1765.1,
+       "variants": [
+        {
+         "name": "Exynos 980",
+         "suffix": "",
+         "score": 1765.1,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 730",
+       "color_score": 1744.1999999999998,
+       "variants": [
+        {
+         "name": "骁龙 730",
+         "suffix": "",
+         "score": 1744.1999999999998,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "展锐 T610",
+       "color_score": 1239.75,
+       "variants": [
+        {
+         "name": "展锐 T610",
+         "suffix": "",
+         "score": 1239.75,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "麒麟 710F",
+       "color_score": 1181.8,
+       "variants": [
+        {
+         "name": "麒麟 710F",
+         "suffix": "",
+         "score": 1181.8,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "曦力 P65",
+       "color_score": 1123.85,
+       "variants": [
+        {
+         "name": "曦力 P65",
+         "suffix": "",
+         "score": 1123.85,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "M1 · 麒麟 9000 · 骁龙 865",
+   "sub": "2020 · 32 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "M1",
+       "color_score": 8363.8,
+       "variants": [
+        {
+         "name": "M1",
+         "suffix": "",
+         "score": 8363.8,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "A14 (iPad)",
+       "color_score": 4845.0,
+       "variants": [
+        {
+         "name": "A14 (iPad)",
+         "suffix": "",
+         "score": 4845.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "A12Z",
+       "color_score": 4540.05,
+       "variants": [
+        {
+         "name": "A12Z",
+         "suffix": "",
+         "score": 4540.05,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "麒麟 9000",
+       "color_score": 3658.45,
+       "variants": [
+        {
+         "name": "麒麟 9000",
+         "suffix": "",
+         "score": 3658.45,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "麒麟 9000E",
+       "color_score": 3612.85,
+       "variants": [
+        {
+         "name": "麒麟 9000E",
+         "suffix": "",
+         "score": 3612.85,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "天玑 820",
+       "color_score": 2445.2999999999997,
+       "variants": [
+        {
+         "name": "天玑 820",
+         "suffix": "",
+         "score": 2445.2999999999997,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "麒麟 820",
+       "color_score": 2335.1,
+       "variants": [
+        {
+         "name": "麒麟 820",
+         "suffix": "",
+         "score": 2335.1,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 800",
+       "color_score": 2109.95,
+       "variants": [
+        {
+         "name": "天玑 800",
+         "suffix": "",
+         "score": 2109.95,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "A15 (4核GPU) · 天玑 9000 · 骁龙 8 Gen1",
+   "sub": "2021 · 29 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "A15 (4核GPU/5核GPU)",
+       "color_score": 6131.299999999999,
+       "variants": [
+        {
+         "name": "A15 (4核GPU/5核GPU)",
+         "suffix": "",
+         "score": 6131.299999999999,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "天玑 9000",
+       "color_score": 4424.15,
+       "variants": [
+        {
+         "name": "天玑 9000",
+         "suffix": "",
+         "score": 4424.15,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 8 Gen1",
+       "color_score": 3857.95,
+       "variants": [
+        {
+         "name": "骁龙 8 Gen1",
+         "suffix": "",
+         "score": 3857.95,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 888+",
+       "color_score": 3796.2,
+       "variants": [
+        {
+         "name": "骁龙 888+",
+         "suffix": "",
+         "score": 3796.2,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "骁龙 870",
+       "color_score": 3265.1499999999996,
+       "variants": [
+        {
+         "name": "骁龙 870",
+         "suffix": "",
+         "score": 3265.1499999999996,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 1100",
+       "color_score": 3154.95,
+       "variants": [
+        {
+         "name": "天玑 1100",
+         "suffix": "",
+         "score": 3154.95,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 1200",
+       "color_score": 3089.3999999999996,
+       "variants": [
+        {
+         "name": "天玑 1200",
+         "suffix": "",
+         "score": 3089.3999999999996,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "天玑 810",
+       "color_score": 1845.85,
+       "variants": [
+        {
+         "name": "天玑 810",
+         "suffix": "",
+         "score": 1845.85,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 480+",
+       "color_score": 1725.1999999999998,
+       "variants": [
+        {
+         "name": "骁龙 480+",
+         "suffix": "",
+         "score": 1725.1999999999998,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "曦力 G96",
+       "color_score": 1703.35,
+       "variants": [
+        {
+         "name": "曦力 G96",
+         "suffix": "",
+         "score": 1703.35,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "M2 · 骁龙 8 Gen2 · 天玑 9200",
+   "sub": "2022 · 22 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "M2",
+       "color_score": 9716.6,
+       "variants": [
+        {
+         "name": "M2",
+         "suffix": "",
+         "score": 9716.6,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "A16",
+       "color_score": 6907.45,
+       "variants": [
+        {
+         "name": "A16",
+         "suffix": "",
+         "score": 6907.45,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 8 Gen2",
+       "color_score": 5412.15,
+       "variants": [
+        {
+         "name": "骁龙 8 Gen2",
+         "suffix": "",
+         "score": 5412.15,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "天玑 9200",
+       "color_score": 4863.05,
+       "variants": [
+        {
+         "name": "天玑 9200",
+         "suffix": "",
+         "score": 4863.05,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 9000+",
+       "color_score": 4583.75,
+       "variants": [
+        {
+         "name": "天玑 9000+",
+         "suffix": "",
+         "score": 4583.75,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 8+ Gen1",
+       "color_score": 4474.5,
+       "variants": [
+        {
+         "name": "骁龙 8+ Gen1",
+         "suffix": "",
+         "score": 4474.5,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "天玑 8000",
+       "color_score": 3143.5499999999997,
+       "variants": [
+        {
+         "name": "天玑 8000",
+         "suffix": "",
+         "score": 3143.5499999999997,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 1300",
+       "color_score": 3116.95,
+       "variants": [
+        {
+         "name": "天玑 1300",
+         "suffix": "",
+         "score": 3116.95,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 782G",
+       "color_score": 2760.7,
+       "variants": [
+        {
+         "name": "骁龙 782G",
+         "suffix": "",
+         "score": 2760.7,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "A17 Pro · 天玑 9300 · 骁龙 8 Gen3",
+   "sub": "2023 · 28 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "A17 Pro",
+       "color_score": 7507.849999999999,
+       "variants": [
+        {
+         "name": "A17 Pro",
+         "suffix": "",
+         "score": 7507.849999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 9300",
+       "color_score": 7464.15,
+       "variants": [
+        {
+         "name": "天玑 9300",
+         "suffix": "",
+         "score": 7464.15,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 8 Gen3",
+       "color_score": 7092.7,
+       "variants": [
+        {
+         "name": "骁龙 8 Gen3",
+         "suffix": "",
+         "score": 7092.7,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "天玑 9200+",
+       "color_score": 4825.05,
+       "variants": [
+        {
+         "name": "天玑 9200+",
+         "suffix": "",
+         "score": 4825.05,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Tensor G3",
+       "color_score": 4434.599999999999,
+       "variants": [
+        {
+         "name": "Tensor G3",
+         "suffix": "",
+         "score": 4434.599999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 7+ Gen2",
+       "color_score": 4252.2,
+       "variants": [
+        {
+         "name": "骁龙 7+ Gen2",
+         "suffix": "",
+         "score": 4252.2,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "天玑 8300",
+       "color_score": 4006.1499999999996,
+       "variants": [
+        {
+         "name": "天玑 8300",
+         "suffix": "",
+         "score": 4006.1499999999996,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "麒麟 9000S",
+       "color_score": 3914.95,
+       "variants": [
+        {
+         "name": "麒麟 9000S",
+         "suffix": "",
+         "score": 3914.95,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 8020",
+       "color_score": 3481.75,
+       "variants": [
+        {
+         "name": "天玑 8020",
+         "suffix": "",
+         "score": 3481.75,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "天玑 7200",
+       "color_score": 2448.15,
+       "variants": [
+        {
+         "name": "天玑 7200",
+         "suffix": "",
+         "score": 2448.15,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 7030",
+       "color_score": 2348.4,
+       "variants": [
+        {
+         "name": "天玑 7030",
+         "suffix": "",
+         "score": 2348.4,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 7050",
+       "color_score": 2278.1,
+       "variants": [
+        {
+         "name": "天玑 7050",
+         "suffix": "",
+         "score": 2278.1,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "M4 (4+6) · 骁龙 8 Elite · 天玑 9400",
+   "sub": "2024 · 36 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "M4 (4+6)",
+       "color_score": 14159.75,
+       "variants": [
+        {
+         "name": "M4 (4+6)",
+         "suffix": "",
+         "score": 14159.75,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "M4 (3+6)",
+       "color_score": 12915.25,
+       "variants": [
+        {
+         "name": "M4 (3+6)",
+         "suffix": "",
+         "score": 12915.25,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "骁龙 8 Elite",
+       "color_score": 9731.8,
+       "variants": [
+        {
+         "name": "骁龙 8 Elite",
+         "suffix": "",
+         "score": 9731.8,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "A18 Pro",
+       "color_score": 8907.199999999999,
+       "variants": [
+        {
+         "name": "A18 Pro",
+         "suffix": "",
+         "score": 8907.199999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 9400",
+       "color_score": 8851.15,
+       "variants": [
+        {
+         "name": "天玑 9400",
+         "suffix": "",
+         "score": 8851.15,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "天玑 9300+",
+       "color_score": 6984.4,
+       "variants": [
+        {
+         "name": "天玑 9300+",
+         "suffix": "",
+         "score": 6984.4,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 8400-MAX",
+       "color_score": 6560.7,
+       "variants": [
+        {
+         "name": "天玑 8400-MAX",
+         "suffix": "",
+         "score": 6560.7,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Exynos 2400e",
+       "color_score": 6077.15,
+       "variants": [
+        {
+         "name": "Exynos 2400e",
+         "suffix": "",
+         "score": 6077.15,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "麒麟 9010",
+       "color_score": 4464.05,
+       "variants": [
+        {
+         "name": "麒麟 9010",
+         "suffix": "",
+         "score": 4464.05,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Tensor G4",
+       "color_score": 4406.099999999999,
+       "variants": [
+        {
+         "name": "Tensor G4",
+         "suffix": "",
+         "score": 4406.099999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 8350",
+       "color_score": 4097.349999999999,
+       "variants": [
+        {
+         "name": "天玑 8350",
+         "suffix": "",
+         "score": 4097.349999999999,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "骁龙 8 Elite Gen5 · A19 Pro",
+   "sub": "2025 · 30 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "骁龙 8 Elite Gen5",
+       "color_score": 11734.4,
+       "variants": [
+        {
+         "name": "骁龙 8 Elite Gen5",
+         "suffix": "",
+         "score": 11734.4,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "A19 Pro",
+       "color_score": 10539.3,
+       "variants": [
+        {
+         "name": "A19 Pro",
+         "suffix": "",
+         "score": 10539.3,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Exynos 2600",
+       "color_score": 10358.8,
+       "variants": [
+        {
+         "name": "Exynos 2600",
+         "suffix": "",
+         "score": 10358.8,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "玄戒 O1",
+       "color_score": 9187.449999999999,
+       "variants": [
+        {
+         "name": "玄戒 O1",
+         "suffix": "",
+         "score": 9187.449999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 9400+",
+       "color_score": 8008.5,
+       "variants": [
+        {
+         "name": "天玑 9400+",
+         "suffix": "",
+         "score": 8008.5,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Exynos 2500",
+       "color_score": 7480.299999999999,
+       "variants": [
+        {
+         "name": "Exynos 2500",
+         "suffix": "",
+         "score": 7480.299999999999,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "骁龙 8s Gen 4",
+       "color_score": 6316.549999999999,
+       "variants": [
+        {
+         "name": "骁龙 8s Gen 4",
+         "suffix": "",
+         "score": 6316.549999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 8450",
+       "color_score": 5899.5,
+       "variants": [
+        {
+         "name": "天玑 8450",
+         "suffix": "",
+         "score": 5899.5,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Tensor G5",
+       "color_score": 5751.3,
+       "variants": [
+        {
+         "name": "Tensor G5",
+         "suffix": "",
+         "score": 5751.3,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "天玑 7400",
+       "color_score": 3025.75,
+       "variants": [
+        {
+         "name": "天玑 7400",
+         "suffix": "",
+         "score": 3025.75,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 7s Gen 4",
+       "color_score": 3009.6,
+       "variants": [
+        {
+         "name": "骁龙 7s Gen 4",
+         "suffix": "",
+         "score": 3009.6,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 6 Gen 4",
+       "color_score": 2990.6,
+       "variants": [
+        {
+         "name": "骁龙 6 Gen 4",
+         "suffix": "",
+         "score": 2990.6,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "玄戒 O3 · 天玑 9600 Pro",
+   "sub": "2026 · 28 颗",
+   "cells": {
+    "SoC": [
+     [
+      {
+       "family": "玄戒 O3",
+       "color_score": 13502.349999999999,
+       "variants": [
+        {
+         "name": "玄戒 O3",
+         "suffix": "",
+         "score": 13502.349999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 9600 Pro",
+       "color_score": 12487.75,
+       "variants": [
+        {
+         "name": "天玑 9600 Pro",
+         "suffix": "",
+         "score": 12487.75,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 8 Elite Extreme Gen 6",
+       "color_score": 12229.349999999999,
+       "variants": [
+        {
+         "name": "骁龙 8 Elite Extreme Gen 6",
+         "suffix": "",
+         "score": 12229.349999999999,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "天玑 9500M",
+       "color_score": 10483.25,
+       "variants": [
+        {
+         "name": "天玑 9500M",
+         "suffix": "",
+         "score": 10483.25,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "骁龙 8 Elite Gen 5 V Series",
+       "color_score": 10064.3,
+       "variants": [
+        {
+         "name": "骁龙 8 Elite Gen 5 V Series",
+         "suffix": "",
+         "score": 10064.3,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 9600M",
+       "color_score": 9728.0,
+       "variants": [
+        {
+         "name": "天玑 9600M",
+         "suffix": "",
+         "score": 9728.0,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Tensor G6",
+       "color_score": 7184.849999999999,
+       "variants": [
+        {
+         "name": "Tensor G6",
+         "suffix": "",
+         "score": 7184.849999999999,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 8500",
+       "color_score": 6084.75,
+       "variants": [
+        {
+         "name": "天玑 8500",
+         "suffix": "",
+         "score": 6084.75,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "天玑 8550",
+       "color_score": 5968.849999999999,
+       "variants": [
+        {
+         "name": "天玑 8550",
+         "suffix": "",
+         "score": 5968.849999999999,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Exynos 1680",
+       "color_score": 4253.15,
+       "variants": [
+        {
+         "name": "Exynos 1680",
+         "suffix": "",
+         "score": 4253.15,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "麒麟 9025",
+       "color_score": 3989.0499999999997,
+       "variants": [
+        {
+         "name": "麒麟 9025",
+         "suffix": "",
+         "score": 3989.0499999999997,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "麒麟 9030S",
+       "color_score": 3699.2999999999997,
+       "variants": [
+        {
+         "name": "麒麟 9030S",
+         "suffix": "",
+         "score": 3699.2999999999997,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "footnote": "分数：Geekbench 6 多核实测值 × 0.95 折算成「R23 多核等效」（M4 14987→13833、M1 8035→7782 等双基准样本标定），目的是让手机与桌面 CPU 落在同一张绝对色标上——所以本表最高档只到 8000–16000（黄），红色档（≥32000）留给 9950X3D 那一档桌面 CPU，手机再快也进不去。原始 GB6 分见「手机SoC·全量」。行 = 芯片代（每行一组同代旗舰，行首标出该代代表芯片；苹果 A 系 9 月、骁龙/天玑 Q4 发布，跨厂商按上市年对齐），列 = 该代内相对档位（以当年最高分为基准：≥80% 旗舰、55–80% 次旗舰、33–55% 中端、<33% 入门）。2014–2015 年 GB6 收录极少（1–3 颗），这两代的档位没有参考价值，只作起点。GPU 侧极客湾用 3DMark Steel Nomad Light / Wild Life Extreme，与桌面 Time Spy 不可换算，不并进 GPU 表。"
+}

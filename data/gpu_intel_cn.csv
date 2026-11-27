@@ -1,0 +1,44 @@
+﻿name,vendor,arch,launch_year,ts_graphics,ts_total,vram_gb,tdp_w,notes,source_url
+Intel Arc A310,Intel,Alchemist (DG2-128),2022,3061,,4,30,Time Spy 显卡分；6 Xe 核 4GB 64bit，TBP 30W,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc A380,Intel,Alchemist (DG2-128),2022,4235,,6,75,Time Spy 显卡分；8 Xe 核 6GB 96bit，TBP 75W,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc A580,Intel,Alchemist (DG2-256),2023,10855,,8,185,Time Spy 显卡分；24 Xe 核 8GB 256bit，TBP 185W,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc A750,Intel,Alchemist (DG2-512),2022,12453,,8,225,Time Spy 显卡分；28 Xe 核 8GB 256bit，TBP 225W,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc A770,Intel,Alchemist (DG2-512),2022,13560,,16,225,Time Spy 显卡分；32 Xe 核，16GB 版（另有 8GB 版同芯片，分略低）；TBP 225W,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc B570,Intel,Battlemage (BMG-G21),2025,12600,,10,150,Time Spy 显卡分；10GB 160bit，TBP 150W,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc B580,Intel,Battlemage (BMG-G21),2024,14701,,12,190,Time Spy 显卡分；12GB 192bit，TBP 190W；第三方泄露分 14719 与此一致,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc Pro A40,Intel,Alchemist (DG2-128),2022,3328,,6,50,Time Spy 显卡分；8 Xe 核 6GB 96bit，TBP 50W；A40/A50 榜单同为 3328，疑同一组样本,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc Pro A50,Intel,Alchemist (DG2-128),2022,3328,,6,75,Time Spy 显卡分；同 A40 但 TBP 75W，榜单分值相同，谨慎引用,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc Pro A60,Intel,Alchemist (DG2-256),2023,7434,,12,130,Time Spy 显卡分；16 Xe 核 12GB 192bit，TBP 130W,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc Pro B50,Intel,Battlemage (BMG-G21),2025,7796,,16,,清单外补充（2025 工作站卡）；Time Spy 显卡分；功耗未核实故留空,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc Pro B60,Intel,Battlemage (BMG-G21),2025,13100,,24,,清单外补充（2025 工作站卡）；Time Spy 显卡分；功耗未核实故留空,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+Intel Arc Pro B70,Intel,Battlemage (BMG-G21),2026,18294,,32,,清单外补充（2026 工作站卡，32GB）；分值明显高于 B580，仅单一榜单来源，待交叉验证,https://www.topcpu.net/gpu-r/3dmark-time-spy-desktop
+"Intel Iris Xe MAX (DG1, 移动独显)",Intel,Xe-LP (DG1),2020,1743,,4,,Notebookcheck 收录的 Time Spy 显卡分 1743；topcpu 同代 'Xe DG1' 桌面 SDV 记 1484；XFastest 报 1826（疑为综合分）；96EU/4GB LPDDR4X,https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html
+Intel Arc A770M (移动独显),Intel,Alchemist (DG2-512),2022,10649,,16,120,Time Spy 显卡分；移动版 32 Xe 核 16GB，TGP 120W；与桌面 A770 不可混用,https://www.topcpu.net/gpu-r/3dmark-time-spy
+Intel Arc A730M (移动独显),Intel,Alchemist (DG2-256),2022,7485,,12,80,Time Spy 显卡分；移动版 24 Xe 核 12GB，TGP 80W,https://www.topcpu.net/gpu-r/3dmark-time-spy
+Intel Arc A550M (移动独显),Intel,Alchemist (DG2-128),2022,5235,,8,60,Time Spy 显卡分；移动版 16 Xe 核 8GB，TGP 60W,https://www.topcpu.net/gpu-r/3dmark-time-spy
+Intel Arc A370M (移动独显),Intel,Alchemist (DG2-128),2022,3440,,4,,Time Spy 显卡分；移动版 8 Xe 核 4GB；TGP 随整机设定浮动，未取固定值,https://www.topcpu.net/gpu-r/3dmark-time-spy
+Intel Arc A350M (移动独显),Intel,Alchemist (DG2-128),2022,2749,,4,,Time Spy 显卡分；移动版 6 Xe 核 4GB；TGP 随整机设定浮动，未取固定值,https://www.topcpu.net/gpu-r/3dmark-time-spy
+"Intel Arc 140V (Lunar Lake 核显, 8 Xe2)",Intel,Xe2-LPG (Battlemage),2024,4222,,,,核显，共享系统内存（无独立显存）；ZOL 实测 4010、Notebookcheck 4044–4317，此处取榜单 4222,https://www.topcpu.net/gpu-r/3dmark-time-spy
+"Intel Arc 130V (Lunar Lake 核显, 7 Xe2)",Intel,Xe2-LPG (Battlemage),2024,3545,,,,核显，共享系统内存；7 Xe2 核,https://www.topcpu.net/gpu-r/3dmark-time-spy
+"Intel Arc 140T (Arrow Lake-H 核显, 8 Xe)",Intel,Xe-LPG+ (Alchemist+),2025,3790,,,,核显，共享系统内存；8 Xe 核,https://www.topcpu.net/gpu-r/3dmark-time-spy
+"Intel Arc 130T (Arrow Lake-H 核显, 7 Xe)",Intel,Xe-LPG+ (Alchemist+),2025,3448,,,,核显，共享系统内存；7 Xe 核,https://www.topcpu.net/gpu-r/3dmark-time-spy
+"Intel Arc B390 (Panther Lake 核显, 12 Xe3)",Intel,Xe3 (Celestial),2026,6656,,,,核显，共享系统内存；媒体/爆料区间 6740–7865，Notebookcheck 6554，榜单 6656；亦用于 Arc G3 Extreme 掌机,https://www.topcpu.net/gpu-r/3dmark-time-spy
+"Intel Arc B370 (Panther Lake 核显, 10 Xe3)",Intel,Xe3 (Celestial),2026,6030,,,,核显，共享系统内存；10 Xe3 核,https://www.topcpu.net/gpu-r/3dmark-time-spy
+摩尔线程 MTT S80,摩尔线程,MUSA 1.0 (春晓),2022,3452,3783,16,255,Time Spy 显卡分 3452 / 总分 3783（CPU 8315）；需 PES 270.90+ alpha 驱动才支持 DX12（2024-10）；4096 核 1.8GHz 16GB 256bit 448GB/s,https://www.geeks3d.com/20241017/moore-threads-mtt-s80-graphics-card-tested-graphics-benchmarks/
+摩尔线程 MTT S70,摩尔线程,MUSA 1.0 (春晓),2023,,3011,7,,论坛 DX12 首日实测「Time Spy 3011」，原文未区分显卡分/总分，保守记入 ts_total（按 S80 显卡分/总分比值估算更接近显卡分 3020，无确证）；7GB 224bit，功耗未核实,https://bbs.luobotou.org/thread-55967-1-1.html
+摩尔线程 MTT S60,摩尔线程,MUSA 1.0 (春晓),,,,,,官网已无该型号页面（/product/S60 落到首页），检索无任何 3DMark 公开成绩：无公开 Time Spy,https://www.mthreads.com/
+摩尔线程 MTT S30,摩尔线程,MUSA 1.0 (春晓),2023,,,4,40,入门办公卡 1024 核 1.3GHz 2.6TF 128bit；有 DX12 驱动但无公开 Time Spy,https://www.mthreads.com/product/S30
+摩尔线程 MTT S4000,摩尔线程,MUSA 2.0 (春晓),2023,,,48,450,计算/推理卡 48GB 768GB/s PCIe5 450W；实测只有 Steel Nomad 2567、Fire Strike Ultra 5210（差评），无可靠 Time Spy；网传「Time Spy 超 RTX4090 15%」不采信,https://t.cj.sina.com.cn/articles/view/5772303575/1580e5cd702701ajt8
+摩尔线程 MTT X300,摩尔线程,MUSA 2.0 (春晓),2024,,,16,255,专业图形卡（4096 核 14.7TF 16GB 256bit）；官网页只给 GLMark2/Glx-Gears/Unigine Heaven 相对值，无 Time Spy,https://www.mthreads.com/product/X300
+摩尔线程 MTT S5000,摩尔线程,MUSA 2.0 (春晓),2025,,,,,OAM 计算模组（MGX 8-GPU 服务器），无图形输出，物理上无法跑 Time Spy,https://www.mthreads.com/product/S5000
+摩尔线程 MTT S90（传闻型号）,摩尔线程,MUSA,,,,,,官方未确认的型号；网上流传「Time Spy 11800」出自 AI 生成的问答内容，无一手来源，不予采用：无公开可信 Time Spy,https://www.ixbt.com/news/2025/07/27/geforce-rtx-4060-moore-threads-s90-moore-threads-s80.html
+景嘉微 JH920,景嘉微,JM9 (第三代),2021,,,8,30,API 仅 OpenGL 4.0 / Vulkan 1.1 / OpenCL 3.0，无 DirectX 12，无法运行 Time Spy；14nm 1.2GHz FP32 1.5TF 8GB 128GB/s 或 4GB 96GB/s,https://baike.baidu.com/item/JH920/59453001
+景嘉微 JH920M（移动版）,景嘉微,JM9 (第三代),2021,,,,,JH920 移动版本；检索无任何 3DMark 公开成绩，且同样缺 DX12 支持：无公开 Time Spy,https://baike.baidu.com/item/JH920/59453001
+景嘉微 JM9231 / JM9271（JM9 系列桌面）,景嘉微,JM9 (第一/二代),2021,,,8,,JM9 系列早期桌面型号；公开资料无 3DMark 成绩，DX 支持最高 DirectX 11 级别：无公开 Time Spy,https://baike.baidu.com/item/JH920/59453001
+景嘉微 JM11 系列,景嘉微,JM11,2025,,,64,150,官方 API 为 OpenGL 4.6 / OpenCL 3.0 / Vulkan 1.3 / DirectX 11（仍非 DX12），无法跑 Time Spy；64GB DDR4 1024bit，FP32 6TF，<150W；网传 Fire Strike 32000 分无一手来源不采信,https://caifuhao.eastmoney.com/news/20250120024219020151760
+砺算 LX 7G100,其他,"TrueGPU (天图, 6nm)",2026,7582,8406,12,225,2026-11 媒体实测：Time Spy 总分 8406 / 显卡分 7582；2026-05 首发评测显卡分 7301，驱动优化后提升；12GB GDDR6 192bit 456GB/s，DX12/Vulkan/WHQL,https://post.smzdm.com/p/a6z4lnvg/
+格兰菲 Glenfly Arise 1020 (Arise-GT10C0),其他,Arise,2022,,,2,,仅支持 DirectX 11，无法运行 Time Spy；公开成绩只有 3DMark 11 P965 / E245；28nm 2GB,https://www.nichepcgamer.com/archives/glenfly-arise-1020-benchmark.html
+芯动科技 风华 1 号 (Fantasy One),其他,Fantasy,2021,,,,,数据中心 GPU（BXT 系列 IP），无 DX12 驱动与 3DMark 公开成绩：无公开 Time Spy,https://www.innosilicon.com/
+芯动科技 风华 2 号,其他,Fantasy,2022,,,,,仅公布 GLmark2 > 6500、Unigine Heaven 结果，4–15W 档；无公开 Time Spy,https://mirrorfrog.com/docs/cards/others/innosilicon-fenghua-2/
+天数智芯 BI-V100,其他,Iluvatar CoreX,2021,,,,,纯 GPGPU 计算卡，无图形输出：无公开 Time Spy,https://www.iluvatar.com/
+兆芯 C960 核显,其他,Arise (S3 授权图形),2019,,,,,兆芯处理器集成核显（DX11 级），无公开 Time Spy；独立显卡请见格兰菲 Arise 1020,https://www.zhaoxin.com/

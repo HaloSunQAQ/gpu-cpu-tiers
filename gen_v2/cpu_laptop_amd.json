@@ -1,0 +1,1368 @@
+{
+ "sheet_name": "移动CPU·AMD",
+ "title": "移动 CPU · AMD · 代际 × 档位",
+ "subtitle": "Cinebench R23 多核 · 笔记本处理器 · 2001–2026",
+ "footnote": "布局：一张表只放一家；行=代际（2001 Pentium III-M 起），列=笔记本 CPU 档位。跑分口径 Cinebench R23 多核，2001–2014 段为估算（带 ~）。\n同格最多 3 个家族，按家族内最高分排序；着色分档与桌面 CPU 表一致。",
+ "vendors": [
+  {
+   "name": "AMD",
+   "cols": [
+    "入门",
+    "R3",
+    "R5",
+    "R7",
+    "R9"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "label": "2003–2005 · Turion 64",
+   "sub": "AMD K8 移动版",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "AMD Athlon 64 3000+ Mobile",
+       "color_score": 127,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Athlon 64 3000+ Mobile",
+         "suffix": "+ Mobile",
+         "score": 127,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD Turion 64 ML-37",
+       "color_score": 126,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Turion 64 ML-37",
+         "suffix": "",
+         "score": 126,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2006 · Turion X2",
+   "sub": "AMD 双核移动版",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [
+      {
+       "family": "AMD Turion 64 X2 RM-70",
+       "color_score": 199,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Turion 64 X2 RM-70",
+         "suffix": "",
+         "score": 199,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Turion 64 X2 TL-60",
+       "color_score": 199,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Turion 64 X2 TL-60",
+         "suffix": "",
+         "score": 199,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2007–2008 · Athlon X2 移动版",
+   "sub": "AMD Athlon X2 移动版",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [
+      {
+       "family": "AMD Athlon X2 QL-65",
+       "color_score": 146,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Athlon X2 QL-65",
+         "suffix": "",
+         "score": 146,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2011 · Llano",
+   "sub": "AMD Llano APU",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [
+      {
+       "family": "AMD A8-3500M",
+       "color_score": 479,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD A8-3500M",
+         "suffix": "M",
+         "score": 479,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2012 · Trinity",
+   "sub": "AMD Trinity APU",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [
+      {
+       "family": "AMD A10-4600M",
+       "color_score": 794,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD A10-4600M",
+         "suffix": "M",
+         "score": 794,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2013–2014 · Richland",
+   "sub": "AMD Richland/Kaveri APU",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [
+      {
+       "family": "AMD FX-7600P",
+       "color_score": 905,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD FX-7600P",
+         "suffix": "P",
+         "score": 905,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD A10-5750M",
+       "color_score": 825,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD A10-5750M",
+         "suffix": "M",
+         "score": 825,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2018 · Zen 移动版",
+   "sub": "AMD Zen (Raven Ridge)",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD Ryzen 3 2300U",
+       "color_score": 2637,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 2300U",
+         "suffix": "U",
+         "score": 2637,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 3 2200U",
+       "color_score": 1424,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 2200U",
+         "suffix": "U",
+         "score": 1424,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 5 2500U",
+       "color_score": 2861,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 2500U",
+         "suffix": "U",
+         "score": 2861,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 2700U",
+       "color_score": 2565,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 2700U",
+         "suffix": "U",
+         "score": 2565,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2019 · Zen+",
+   "sub": "AMD Zen+ (Picasso)",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD Ryzen 3 3300U",
+       "color_score": 2394,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 3300U",
+         "suffix": "U",
+         "score": 2394,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 3 3250U",
+       "color_score": 1972,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 3250U",
+         "suffix": "U",
+         "score": 1972,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 3 3200U",
+       "color_score": 1784,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 3200U",
+         "suffix": "U",
+         "score": 1784,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 5 3550H",
+       "color_score": 4108,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 3550H",
+         "suffix": "H",
+         "score": 4108,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 3450U",
+       "color_score": 3181,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 3450U",
+         "suffix": "U",
+         "score": 3181,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 3500U",
+       "color_score": 2752,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 3500U",
+         "suffix": "U",
+         "score": 2752,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 3750H",
+       "color_score": 4070,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 3750H",
+         "suffix": "H",
+         "score": 4070,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 3700U",
+       "color_score": 3792,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 3700U",
+         "suffix": "U",
+         "score": 3792,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2020 · Zen 2",
+   "sub": "AMD Zen 2 (Renoir)",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD Ryzen 3 4300U",
+       "color_score": 3447,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 4300U",
+         "suffix": "U",
+         "score": 3447,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 5 4600HS",
+       "color_score": 8931,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 4600HS",
+         "suffix": "HS",
+         "score": 8931,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 4600U",
+         "suffix": "U",
+         "score": 8004,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 4600H",
+         "suffix": "H",
+         "score": 7885,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 4500U",
+       "color_score": 5872,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 4500U",
+         "suffix": "U",
+         "score": 5872,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 4800H",
+       "color_score": 11056,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 4800H",
+         "suffix": "H",
+         "score": 11056,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 4800HS",
+         "suffix": "HS",
+         "score": 10546,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 4800U",
+         "suffix": "U",
+         "score": 8610,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 4700U",
+       "color_score": 7341,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 4700U",
+         "suffix": "U",
+         "score": 7341,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 9 4900H",
+       "color_score": 11230,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 4900H",
+         "suffix": "H",
+         "score": 11230,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 4900HS",
+         "suffix": "HS",
+         "score": 9693,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2021 · Zen 3",
+   "sub": "AMD Zen 3 (Cezanne)",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "Ryzen 3 5425U",
+       "color_score": 6022,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Ryzen 3 5425U",
+         "suffix": "U",
+         "score": 6022,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 3 5300U",
+       "color_score": 4601,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 5300U",
+         "suffix": "U",
+         "score": 4601,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 5 5600H",
+       "color_score": 9655,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 5600H",
+         "suffix": "H",
+         "score": 9655,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 5600HS",
+         "suffix": "HS",
+         "score": 9439,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 5600U",
+         "suffix": "U",
+         "score": 7510,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Ryzen 5 5625U",
+       "color_score": 8061,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Ryzen 5 5625U",
+         "suffix": "U",
+         "score": 8061,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 5500U",
+       "color_score": 7059,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 5500U",
+         "suffix": "U",
+         "score": 7059,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 5800H",
+       "color_score": 12229,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 5800H",
+         "suffix": "H",
+         "score": 12229,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 5800HS",
+         "suffix": "HS",
+         "score": 10457,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 5800U",
+         "suffix": "U",
+         "score": 8141,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 5825U",
+       "color_score": 9749,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 5825U",
+         "suffix": "U",
+         "score": 9749,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 5700U",
+       "color_score": 8959,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 5700U",
+         "suffix": "U",
+         "score": 8959,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 9 5980HS",
+       "color_score": 12844,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 5980HS",
+         "suffix": "HS",
+         "score": 12844,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 5980HX",
+         "suffix": "HX",
+         "score": 11891,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 9 5900H",
+       "color_score": 12815,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 5900H",
+         "suffix": "H",
+         "score": 12815,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 5900HX",
+         "suffix": "HX",
+         "score": 12793,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 5900HS",
+         "suffix": "HS",
+         "score": 12738,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2022 · Zen 3+",
+   "sub": "AMD Zen 3+ (Rembrandt)",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [
+      {
+       "family": "AMD Ryzen 5 6600H",
+       "color_score": 10215,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 6600H",
+         "suffix": "H",
+         "score": 10215,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 6600U",
+         "suffix": "U",
+         "score": 9816,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 6600HS",
+         "suffix": "HS",
+         "score": 9045,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 6800H",
+       "color_score": 14586,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 6800H",
+         "suffix": "H",
+         "score": 14586,
+         "est": false
+        },
+        {
+         "name": "Ryzen 7 6800HS",
+         "suffix": "HS",
+         "score": 12624,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 6800U",
+         "suffix": "U",
+         "score": 10400,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 9 6980HS",
+       "color_score": 14736,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 6980HS",
+         "suffix": "HS",
+         "score": 14736,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 6980HX",
+         "suffix": "HX",
+         "score": 14711,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 9 6900HX",
+       "color_score": 14096,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 6900HX",
+         "suffix": "HX",
+         "score": 14096,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 6900HS",
+         "suffix": "HS",
+         "score": 12922,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2023 · Zen 4",
+   "sub": "AMD Zen 4 (Phoenix/Dragon Range)",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD Ryzen 3 7440U",
+       "color_score": 8966,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 7440U",
+         "suffix": "U",
+         "score": 8966,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 3 7330U",
+       "color_score": 5066,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 7330U",
+         "suffix": "U",
+         "score": 5066,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 3 7320U",
+       "color_score": 4433,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 7320U",
+         "suffix": "U",
+         "score": 4433,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 5 7645HX",
+       "color_score": 13954,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 7645HX",
+         "suffix": "HX",
+         "score": 13954,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 7640HS",
+       "color_score": 12986,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 7640HS",
+         "suffix": "HS",
+         "score": 12986,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 7640U",
+         "suffix": "U",
+         "score": 11000,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 7535HS",
+       "color_score": 10856,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 7535HS",
+         "suffix": "HS",
+         "score": 10856,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 7535U",
+         "suffix": "U",
+         "score": 9705,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 7745HX",
+       "color_score": 18015,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 7745HX",
+         "suffix": "HX",
+         "score": 18015,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 7840HS",
+       "color_score": 16477,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 7840HS",
+         "suffix": "HS",
+         "score": 16477,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 7840H",
+         "suffix": "H",
+         "score": 15930,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 7840U",
+         "suffix": "U",
+         "score": 12789,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 7435HS",
+       "color_score": 13804,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 7435HS",
+         "suffix": "HS",
+         "score": 13804,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 9 7945HX",
+       "color_score": 33542,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 7945HX",
+         "suffix": "HX",
+         "score": 33542,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 7945HX3D",
+         "suffix": "HX3D",
+         "score": 33539,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 9 7940HX",
+       "color_score": 33370,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 7940HX",
+         "suffix": "HX",
+         "score": 33370,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 7940HS",
+         "suffix": "HS",
+         "score": 15820,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 9 7845HX",
+       "color_score": 26641,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 7845HX",
+         "suffix": "HX",
+         "score": 26641,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2024 · Zen 4 刷新",
+   "sub": "AMD Hawk Point",
+   "cells": {
+    "AMD": [
+     [],
+     [
+      {
+       "family": "AMD Ryzen 3 8440U",
+       "color_score": 9084,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "AMD Ryzen 3 8440U",
+         "suffix": "U",
+         "score": 9084,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 5 8645HS",
+       "color_score": 13058,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 8645HS",
+         "suffix": "HS",
+         "score": 13058,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 8640HS",
+       "color_score": 12969,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 8640HS",
+         "suffix": "HS",
+         "score": 12969,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 5 8640U",
+         "suffix": "U",
+         "score": 11267,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 5 8540U",
+       "color_score": 10405,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen 5 8540U",
+         "suffix": "U",
+         "score": 10405,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 7 8845HS",
+       "color_score": 16078,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 8845HS",
+         "suffix": "HS",
+         "score": 16078,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 8840HS",
+       "color_score": 16034,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 8840HS",
+         "suffix": "HS",
+         "score": 16034,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 7 8840U",
+         "suffix": "U",
+         "score": 12815,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 7 8745HS",
+       "color_score": 15909,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen 7 8745HS",
+         "suffix": "HS",
+         "score": 15909,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen 9 8945HX",
+       "color_score": 34973,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 8945HX",
+         "suffix": "HX",
+         "score": 34973,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 8945HS",
+         "suffix": "HS",
+         "score": 17035,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 9 8940HX",
+       "color_score": 29610,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 8940HX",
+         "suffix": "HX",
+         "score": 29610,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2024–2025 · Zen 5 (Strix/Fire Range)",
+   "sub": "AMD Zen 5 (Strix/Fire Range)",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [
+      {
+       "family": "AMD Ryzen AI 5 440",
+       "color_score": 11907,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen AI 5 440",
+         "suffix": "",
+         "score": 11907,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen AI 5 340",
+       "color_score": 11727,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen AI 5 340",
+         "suffix": "",
+         "score": 11727,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen AI 5 435",
+       "color_score": 10994,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD Ryzen AI 5 435",
+         "suffix": "",
+         "score": 10994,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen AI 7 450",
+       "color_score": 16700,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen AI 7 450",
+         "suffix": "",
+         "score": 16700,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen AI 7 350",
+       "color_score": 13088,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen AI 7 350",
+         "suffix": "",
+         "score": 13088,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen AI 7 445",
+       "color_score": 12346,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "AMD Ryzen AI 7 445",
+         "suffix": "",
+         "score": 12346,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "AMD Ryzen AI 9 HX 370",
+       "color_score": 23783,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen AI 9 HX 370",
+         "suffix": "",
+         "score": 23783,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen AI 9 HX 475",
+       "color_score": 22180,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen AI 9 HX 475",
+         "suffix": "",
+         "score": 22180,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen AI 9 HX 470",
+       "color_score": 22140,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen AI 9 HX 470",
+         "suffix": "",
+         "score": 22140,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2025–2026 · Zen 5 刷新",
+   "sub": "AMD Zen 5 刷新",
+   "cells": {
+    "AMD": [
+     [],
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "AMD Ryzen 9 9955HX3D",
+       "color_score": 37246,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 9955HX3D",
+         "suffix": "HX3D",
+         "score": 37246,
+         "est": false
+        },
+        {
+         "name": "AMD Ryzen 9 9955HX",
+         "suffix": "HX",
+         "score": 35887,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "AMD Ryzen 9 9850HX",
+       "color_score": 26711,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "AMD Ryzen 9 9850HX",
+         "suffix": "HX",
+         "score": 26711,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,584 @@
+{
+ "sheet_name": "桌面CPU·特邀嘉宾",
+ "title": "桌面 CPU · 特邀嘉宾",
+ "subtitle": "Cinebench R23 · Xeon / EPYC",
+ "footnote": "特邀嘉宾：Xeon E3 / E5、Opteron、EPYC 等服务器/二手洋垃圾，跑分同为 Cinebench R23 多核，与消费级同尺子可直接比较。\n每格最多 2 个家族；带 ~ 为估算。",
+ "vendors": [
+  {
+   "name": "彩蛋",
+   "cols": [
+    "E3 至强",
+    "E5 至强",
+    "其他洋垃圾"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "label": "2010 · Core i7 (Westmere)",
+   "sub": "Intel Gulftown 6 核",
+   "cells": {
+    "彩蛋": [
+     [],
+     [],
+     [
+      {
+       "family": "Xeon X5690",
+       "color_score": 4495,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Xeon X5690",
+         "suffix": "",
+         "score": 4495,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Xeon X5680",
+       "color_score": 4212,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Xeon X5680",
+         "suffix": "",
+         "score": 4212,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2011 · Sandy Bridge",
+   "sub": "Intel Sandy Bridge",
+   "cells": {
+    "彩蛋": [
+     [
+      {
+       "family": "Xeon E3-1280",
+       "color_score": 4533,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Xeon E3-1280",
+         "suffix": "",
+         "score": 4533,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Xeon E3-1275",
+       "color_score": 4527,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Xeon E3-1275",
+         "suffix": "",
+         "score": 4527,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Xeon E5-2690",
+       "color_score": 9549,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Xeon E5-2690",
+         "suffix": "",
+         "score": 9549,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Xeon E5-2667",
+       "color_score": 5866,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Xeon E5-2667",
+         "suffix": "",
+         "score": 5866,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Opteron 6180 SE",
+       "color_score": 2944,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Opteron 6180 SE",
+         "suffix": "SE",
+         "score": 2944,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Opteron 6238",
+       "color_score": 2704,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Opteron 6238",
+         "suffix": "",
+         "score": 2704,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2012 · Ivy Bridge",
+   "sub": "Intel Ivy Bridge",
+   "cells": {
+    "彩蛋": [
+     [
+      {
+       "family": "Xeon E3-1230 v2",
+       "color_score": 4005,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Xeon E3-1230 v2",
+         "suffix": "v2",
+         "score": 4005,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Xeon E3-1290 v2",
+       "color_score": 2870,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Xeon E3-1290 v2",
+         "suffix": "v2",
+         "score": 2870,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Xeon E5-2697 v2",
+       "color_score": 5194,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Xeon E5-2697 v2",
+         "suffix": "v2",
+         "score": 5194,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Xeon E5-2650 v2",
+       "color_score": 4542,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Xeon E5-2650 v2",
+         "suffix": "v2",
+         "score": 4542,
+         "est": false
+        },
+        {
+         "name": "Xeon E5-2650L v2",
+         "suffix": "L v2",
+         "score": 3038,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Opteron 6386 SE",
+       "color_score": 3945,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Opteron 6386 SE",
+         "suffix": "SE",
+         "score": 3945,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Opteron 6380",
+       "color_score": 3566,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Opteron 6380",
+         "suffix": "",
+         "score": 3566,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2013 · Haswell",
+   "sub": "Intel Haswell",
+   "cells": {
+    "彩蛋": [
+     [
+      {
+       "family": "Xeon E3-1285 v6",
+       "color_score": 5854,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Xeon E3-1285 v6",
+         "suffix": "v6",
+         "score": 5854,
+         "est": false
+        },
+        {
+         "name": "Xeon E3-1285 v3",
+         "suffix": "v3",
+         "score": 3306,
+         "est": false
+        },
+        {
+         "name": "Xeon E3-1285L v3",
+         "suffix": "L v3",
+         "score": 3243,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Xeon E3-1231 v3",
+       "color_score": 4198,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Xeon E3-1231 v3",
+         "suffix": "v3",
+         "score": 4198,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Xeon E5-1660 v3",
+       "color_score": 8915,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Xeon E5-1660 v3",
+         "suffix": "v3",
+         "score": 8915,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Xeon E5-2686 v3",
+       "color_score": 8649,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Xeon E5-2686 v3",
+         "suffix": "v3",
+         "score": 8649,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2015–2016 · Skylake",
+   "sub": "Intel Skylake",
+   "cells": {
+    "彩蛋": [
+     [
+      {
+       "family": "Intel Xeon E3-1230 v4",
+       "color_score": 5393,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Xeon E3-1230 v4",
+         "suffix": "v4",
+         "score": 5393,
+         "est": true
+        },
+        {
+         "name": "Xeon E3-1230 v5",
+         "suffix": "v5",
+         "score": 3842,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Xeon E3-1260L v5",
+       "color_score": 4745,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Xeon E3-1260L v5",
+         "suffix": "L v5",
+         "score": 4745,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Xeon E5-2679 v4",
+       "color_score": 34178,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Xeon E5-2679 v4",
+         "suffix": "v4",
+         "score": 34178,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Intel Xeon E5-2680 v4",
+       "color_score": 21592,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Xeon E5-2680 v4",
+         "suffix": "v4",
+         "score": 21592,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2017 · Kaby Lake",
+   "sub": "Intel Kaby Lake",
+   "cells": {
+    "彩蛋": [
+     [],
+     [],
+     [
+      {
+       "family": "Intel Xeon Platinum 8173M",
+       "color_score": 46739,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Xeon Platinum 8173M",
+         "suffix": "M",
+         "score": 46739,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Intel Xeon Gold 6148",
+       "color_score": 33543,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Xeon Gold 6148",
+         "suffix": "",
+         "score": 33543,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2019 · Coffee Lake Refresh",
+   "sub": "Intel 9 代",
+   "cells": {
+    "彩蛋": [
+     [],
+     [],
+     [
+      {
+       "family": "AMD EPYC 7B12",
+       "color_score": 129660,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD EPYC 7B12",
+         "suffix": "",
+         "score": 129660,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "AMD EPYC 7R32",
+       "color_score": 100496,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "AMD EPYC 7R32",
+         "suffix": "",
+         "score": 100496,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2021 · Rocket Lake",
+   "sub": "Intel 11 代",
+   "cells": {
+    "彩蛋": [
+     [],
+     [],
+     [
+      {
+       "family": "EPYC 75F3",
+       "color_score": 16249,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "EPYC 75F3",
+         "suffix": "",
+         "score": 16249,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "EPYC 7J13",
+       "color_score": 13812,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "EPYC 7J13",
+         "suffix": "",
+         "score": 13812,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2022 · Raptor Lake",
+   "sub": "Intel 13 代",
+   "cells": {
+    "彩蛋": [
+     [],
+     [],
+     [
+      {
+       "family": "EPYC 9474F",
+       "color_score": 23699,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "EPYC 9474F",
+         "suffix": "F",
+         "score": 23699,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "EPYC 9274F",
+       "color_score": 23051,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "EPYC 9274F",
+         "suffix": "F",
+         "score": 23051,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2024 · Ultra 200S (Arrow Lake)",
+   "sub": "Intel Core Ultra 200S",
+   "cells": {
+    "彩蛋": [
+     [],
+     [],
+     [
+      {
+       "family": "EPYC 9375F",
+       "color_score": 25593,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "EPYC 9375F",
+         "suffix": "F",
+         "score": 25593,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "EPYC 9335",
+       "color_score": 23858,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "EPYC 9335",
+         "suffix": "",
+         "score": 23858,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

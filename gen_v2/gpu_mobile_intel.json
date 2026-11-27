@@ -1,0 +1,243 @@
+{
+ "id": "gpu_mobile_intel",
+ "sheet_name": "移动GPU·Intel",
+ "title": "移动 GPU · Intel · 代际 × 档位",
+ "subtitle": "3DMark Time Spy 显卡分 · 2020–2026",
+ "axis_label": "代际 / 架构",
+ "brand": "Intel",
+ "vendors": [
+  {
+   "name": "Intel",
+   "title": "INTEL",
+   "cols": [
+    "独显 旗舰",
+    "独显 主流",
+    "独显 入门",
+    "核显 高",
+    "核显 中"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "label": "Xe-LP (DG1)",
+   "sub": "2020 · Iris Xe MAX 移动独显",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "Iris Xe MAX",
+       "color_score": 3790.0,
+       "variants": [
+        {
+         "name": "Iris Xe MAX (DG1, 移动独显)",
+         "suffix": "",
+         "score": 1743.0,
+         "est": false
+        },
+        {
+         "name": "Arc 140T (Arrow Lake-H 核显, 8 Xe)",
+         "suffix": "",
+         "score": 3790.0,
+         "est": false
+        },
+        {
+         "name": "Arc 130T (Arrow Lake-H 核显, 7 Xe)",
+         "suffix": "",
+         "score": 3448.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "Alchemist (DG2)",
+   "sub": "2022 · Arc A770M / A730M / A550M / A370M / A350M",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "A770M",
+       "color_score": 10649.0,
+       "variants": [
+        {
+         "name": "Arc A770M (移动独显)",
+         "suffix": "",
+         "score": 10649.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "A730M/A550M",
+       "color_score": 7485.0,
+       "variants": [
+        {
+         "name": "Arc A730M (移动独显)",
+         "suffix": "",
+         "score": 7485.0,
+         "est": false
+        },
+        {
+         "name": "Arc A550M (移动独显)",
+         "suffix": "",
+         "score": 5235.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "A370M/A350M",
+       "color_score": 3440.0,
+       "variants": [
+        {
+         "name": "Arc A370M (移动独显)",
+         "suffix": "",
+         "score": 3440.0,
+         "est": false
+        },
+        {
+         "name": "Arc A350M (移动独显)",
+         "suffix": "",
+         "score": 2749.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "Xe2-LPG (Lunar Lake)",
+   "sub": "2024 · Arc 140V / 130V 核显",
+   "cells": {
+    "Intel": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "140V",
+       "color_score": 4222.0,
+       "variants": [
+        {
+         "name": "Arc 140V (Lunar Lake 核显, 8 Xe2)",
+         "suffix": "",
+         "score": 4222.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "130V",
+       "color_score": 3545.0,
+       "variants": [
+        {
+         "name": "Arc 130V (Lunar Lake 核显, 7 Xe2)",
+         "suffix": "",
+         "score": 3545.0,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "Xe-LPG+ (Arrow Lake-H)",
+   "sub": "2025 · Arc 140T / 130T 核显",
+   "cells": {
+    "Intel": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "140T",
+       "color_score": 3790.0,
+       "variants": [
+        {
+         "name": "Arc 140T (Arrow Lake-H 核显, 8 Xe)",
+         "suffix": "",
+         "score": 3790.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "130T",
+       "color_score": 3448.0,
+       "variants": [
+        {
+         "name": "Arc 130T (Arrow Lake-H 核显, 7 Xe)",
+         "suffix": "",
+         "score": 3448.0,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "Xe3 (Panther Lake)",
+   "sub": "2026 · Arc B390 / B370 核显（B390 亦用于掌机）",
+   "cells": {
+    "Intel": [
+     [],
+     [],
+     [],
+     [
+      {
+       "family": "B390",
+       "color_score": 6656.0,
+       "variants": [
+        {
+         "name": "Arc B390 (Panther Lake 核显, 12 Xe3)",
+         "suffix": "",
+         "score": 6656.0,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "B370",
+       "color_score": 6030.0,
+       "variants": [
+        {
+         "name": "Arc B370 (Panther Lake 核显, 10 Xe3)",
+         "suffix": "",
+         "score": 6030.0,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "footnote": "口径：3DMark Time Spy 显卡分。核显共享系统内存、分数随整机功耗释放浮动（Notebookcheck 与 topcpu 差 3–5%）。独显行只列 2020–2022 的 DG1/DG2 移动独显；2023 年起 Intel 笔记本已无新独显，只有核显迭代。"
+}

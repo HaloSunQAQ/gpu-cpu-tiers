@@ -1,0 +1,1926 @@
+{
+ "sheet_name": "移动CPU·Intel",
+ "title": "移动 CPU · Intel · 代际 × 档位",
+ "subtitle": "Cinebench R23 多核 · 笔记本处理器 · 2001–2026",
+ "footnote": "布局：一张表只放一家；行=代际（2001 Pentium III-M 起），列=笔记本 CPU 档位。跑分口径 Cinebench R23 多核，2001–2014 段为估算（带 ~）。\n同格最多 3 个家族，按家族内最高分排序；着色分档与桌面 CPU 表一致。",
+ "vendors": [
+  {
+   "name": "Intel",
+   "cols": [
+    "9 系",
+    "7 系",
+    "5 系",
+    "3 系",
+    "入门"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "label": "2001–2002 · Pentium III-M",
+   "sub": "移动端 P6",
+   "cells": {
+    "Intel": [
+     [],
+     [
+      {
+       "family": "Intel Pentium III-M 1000",
+       "color_score": 57,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Pentium III-M 1000",
+         "suffix": "",
+         "score": 57,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2003–2005 · Pentium M",
+   "sub": "Intel Banias/Dothan",
+   "cells": {
+    "Intel": [
+     [],
+     [
+      {
+       "family": "Intel Pentium M 2000",
+       "color_score": 64,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Pentium M 2000",
+         "suffix": "",
+         "score": 64,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Intel Pentium M 1600",
+       "color_score": 58,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Pentium M 1600",
+         "suffix": "",
+         "score": 58,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     [
+      {
+       "family": "Intel Celeron M 1400",
+       "color_score": 55,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Intel Celeron M 1400",
+         "suffix": "",
+         "score": 55,
+         "est": true
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "label": "2006 · Core Duo",
+   "sub": "Intel Yonah",
+   "cells": {
+    "Intel": [
+     [],
+     [
+      {
+       "family": "Intel Core Duo T2600",
+       "color_score": 226,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core Duo T2600",
+         "suffix": "",
+         "score": 226,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Duo T2400",
+       "color_score": 210,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core Duo T2400",
+         "suffix": "",
+         "score": 210,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2007–2008 · Core 2 Duo 移动版",
+   "sub": "Intel Merom/Penryn",
+   "cells": {
+    "Intel": [
+     [],
+     [
+      {
+       "family": "Intel Core 2 Duo T9300",
+       "color_score": 227,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core 2 Duo T9300",
+         "suffix": "",
+         "score": 227,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Intel Core 2 Duo P8400",
+       "color_score": 217,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core 2 Duo P8400",
+         "suffix": "",
+         "score": 217,
+         "est": true
+        }
+       ]
+      },
+      {
+       "family": "Intel Core 2 Duo T7200",
+       "color_score": 205,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core 2 Duo T7200",
+         "suffix": "",
+         "score": 205,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core 2 Duo T6600",
+       "color_score": 214,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core 2 Duo T6600",
+         "suffix": "",
+         "score": 214,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2010 · 32nm 移动端",
+   "sub": "Intel 32nm 移动端",
+   "cells": {
+    "Intel": [
+     [],
+     [
+      {
+       "family": "Intel Core i7-620M",
+       "color_score": 430,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7-620M",
+         "suffix": "M",
+         "score": 430,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5-520M",
+       "color_score": 410,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5-520M",
+         "suffix": "M",
+         "score": 410,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i3-330M",
+       "color_score": 388,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Intel Core i3-330M",
+         "suffix": "M",
+         "score": 388,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2011 · Sandy Bridge 移动版",
+   "sub": "Intel Sandy",
+   "cells": {
+    "Intel": [
+     [],
+     [
+      {
+       "family": "Intel Core i7-2720QM",
+       "color_score": 2476,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7-2720QM",
+         "suffix": "QM",
+         "score": 2476,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5-2520M",
+       "color_score": 1115,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5-2520M",
+         "suffix": "M",
+         "score": 1115,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i3-2310M",
+       "color_score": 1030,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Intel Core i3-2310M",
+         "suffix": "M",
+         "score": 1030,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2012 · Ivy Bridge 移动版",
+   "sub": "Intel Ivy",
+   "cells": {
+    "Intel": [
+     [],
+     [
+      {
+       "family": "Intel Core i7-3610QM",
+       "color_score": 2968,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7-3610QM",
+         "suffix": "QM",
+         "score": 2968,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5-3210M",
+       "color_score": 1310,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5-3210M",
+         "suffix": "M",
+         "score": 1310,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i3-3110M",
+       "color_score": 1286,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Intel Core i3-3110M",
+         "suffix": "M",
+         "score": 1286,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2013–2014 · Haswell 移动版",
+   "sub": "Intel Haswell",
+   "cells": {
+    "Intel": [
+     [],
+     [
+      {
+       "family": "Intel Core i7-4700MQ",
+       "color_score": 3330,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7-4700MQ",
+         "suffix": "MQ",
+         "score": 3330,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5-4200M",
+       "color_score": 1441,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5-4200M",
+         "suffix": "M",
+         "score": 1441,
+         "est": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i3-4000M",
+       "color_score": 1415,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Intel Core i3-4000M",
+         "suffix": "M",
+         "score": 1415,
+         "est": true
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2015 · Broadwell 移动版",
+   "sub": "Intel 5 代移动端",
+   "cells": {
+    "Intel": [
+     [],
+     [],
+     [
+      {
+       "family": "Intel Core i5 5200U",
+       "color_score": 1176,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 5200U",
+         "suffix": "U",
+         "score": 1176,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i3 5010U",
+       "color_score": 833,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Intel Core i3 5010U",
+         "suffix": "U",
+         "score": 833,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2016 · Skylake 移动版",
+   "sub": "Intel 6 代移动端",
+   "cells": {
+    "Intel": [
+     [],
+     [
+      {
+       "family": "Intel Core i7 6700HQ",
+       "color_score": 4239,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 6700HQ",
+         "suffix": "HQ",
+         "score": 4239,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 6500U",
+       "color_score": 2072,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 6500U",
+         "suffix": "U",
+         "score": 2072,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5 6200U",
+       "color_score": 1694,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 6200U",
+         "suffix": "U",
+         "score": 1694,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2017 · Kaby Lake 移动版",
+   "sub": "Intel 7 代移动端",
+   "cells": {
+    "Intel": [
+     [],
+     [
+      {
+       "family": "Intel Core i7 7700HQ",
+       "color_score": 3958,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 7700HQ",
+         "suffix": "HQ",
+         "score": 3958,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 7500U",
+       "color_score": 1952,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 7500U",
+         "suffix": "U",
+         "score": 1952,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5 7300HQ",
+       "color_score": 3125,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 7300HQ",
+         "suffix": "HQ",
+         "score": 3125,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 7200U",
+       "color_score": 2040,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 7200U",
+         "suffix": "U",
+         "score": 2040,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i3 7100U",
+       "color_score": 1173,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Intel Core i3 7100U",
+         "suffix": "U",
+         "score": 1173,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2018 · Coffee Lake 移动版",
+   "sub": "Intel 8 代",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "Intel Core i9 8950HK",
+       "color_score": 6912,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 8950HK",
+         "suffix": "HK",
+         "score": 6912,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i7 8750H",
+       "color_score": 6297,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 8750H",
+         "suffix": "H",
+         "score": 6297,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 8850H",
+       "color_score": 4984,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 8850H",
+         "suffix": "H",
+         "score": 4984,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 8569U",
+       "color_score": 4727,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 8569U",
+         "suffix": "U",
+         "score": 4727,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5 8279U",
+       "color_score": 4440,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 8279U",
+         "suffix": "U",
+         "score": 4440,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 8300H",
+       "color_score": 4417,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 8300H",
+         "suffix": "H",
+         "score": 4417,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 8400H",
+       "color_score": 4035,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 8400H",
+         "suffix": "H",
+         "score": 4035,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i3 8130U",
+       "color_score": 2124,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Intel Core i3 8130U",
+         "suffix": "U",
+         "score": 2124,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i3 8145U",
+       "color_score": 1720,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Intel Core i3 8145U",
+         "suffix": "U",
+         "score": 1720,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2019 · Coffee Lake Refresh 移动版",
+   "sub": "Intel 9 代",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "Intel Core i9 9880H",
+       "color_score": 8673,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 9880H",
+         "suffix": "H",
+         "score": 8673,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i9 9980HK",
+       "color_score": 8333,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 9980HK",
+         "suffix": "HK",
+         "score": 8333,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i7 9850H",
+       "color_score": 6912,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 9850H",
+         "suffix": "H",
+         "score": 6912,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 9750H",
+       "color_score": 6866,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 9750H",
+         "suffix": "H",
+         "score": 6866,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5 9300H",
+       "color_score": 4732,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 9300H",
+         "suffix": "H",
+         "score": 4732,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2020 · Comet Lake 移动版",
+   "sub": "Intel 10 代",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "Intel Core i9 10980HK",
+       "color_score": 10535,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 10980HK",
+         "suffix": "HK",
+         "score": 10535,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i9 10885H",
+       "color_score": 9395,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 10885H",
+         "suffix": "H",
+         "score": 9395,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i7 10870H",
+       "color_score": 9824,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 10870H",
+         "suffix": "H",
+         "score": 9824,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 10875H",
+       "color_score": 8877,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 10875H",
+         "suffix": "H",
+         "score": 8877,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 10850H",
+       "color_score": 7392,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 10850H",
+         "suffix": "H",
+         "score": 7392,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5 10500H",
+       "color_score": 6772,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 10500H",
+         "suffix": "H",
+         "score": 6772,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 10200H",
+       "color_score": 5320,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 10200H",
+         "suffix": "H",
+         "score": 5320,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 10400H",
+       "color_score": 5031,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 10400H",
+         "suffix": "H",
+         "score": 5031,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i3 10110U",
+       "color_score": 2373,
+       "cls": 3,
+       "variants": [
+        {
+         "name": "Intel Core i3 10110U",
+         "suffix": "U",
+         "score": 2373,
+         "est": false
+        }
+       ]
+      }
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2021 · Tiger Lake",
+   "sub": "Intel 11 代",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "Intel Core i9 11980HK",
+       "color_score": 13967,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 11980HK",
+         "suffix": "HK",
+         "score": 13967,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i9 11950H",
+       "color_score": 12649,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 11950H",
+         "suffix": "H",
+         "score": 12649,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i9 11900H",
+       "color_score": 12038,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 11900H",
+         "suffix": "H",
+         "score": 12038,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i7 11850H",
+       "color_score": 12233,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 11850H",
+         "suffix": "H",
+         "score": 12233,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 11800H",
+       "color_score": 12069,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 11800H",
+         "suffix": "H",
+         "score": 12069,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 11600H",
+       "color_score": 10540,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 11600H",
+         "suffix": "H",
+         "score": 10540,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5 11500H",
+       "color_score": 9505,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 11500H",
+         "suffix": "H",
+         "score": 9505,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 11400H",
+       "color_score": 9315,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 11400H",
+         "suffix": "H",
+         "score": 9315,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 11260H",
+       "color_score": 8943,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 11260H",
+         "suffix": "H",
+         "score": 8943,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2022 · Alder Lake 移动版",
+   "sub": "Intel 12 代",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "Intel Core i9 12950HX",
+       "color_score": 21471,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 12950HX",
+         "suffix": "HX",
+         "score": 21471,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i9 12900HX",
+       "color_score": 20977,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 12900HX",
+         "suffix": "HX",
+         "score": 20977,
+         "est": false
+        },
+        {
+         "name": "Intel Core i9 12900HK",
+         "suffix": "HK",
+         "score": 18257,
+         "est": false
+        },
+        {
+         "name": "Intel Core i9 12900H",
+         "suffix": "H",
+         "score": 16503,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i7 12800HX",
+       "color_score": 19921,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 12800HX",
+         "suffix": "HX",
+         "score": 19921,
+         "est": false
+        },
+        {
+         "name": "Intel Core i7 12800H",
+         "suffix": "H",
+         "score": 15712,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 12650HX",
+       "color_score": 18291,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 12650HX",
+         "suffix": "HX",
+         "score": 18291,
+         "est": false
+        },
+        {
+         "name": "Intel Core i7 12650H",
+         "suffix": "H",
+         "score": 14100,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 12850HX",
+       "color_score": 16286,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 12850HX",
+         "suffix": "HX",
+         "score": 16286,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5 12600H",
+       "color_score": 13634,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 12600H",
+         "suffix": "H",
+         "score": 13634,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 12500H",
+       "color_score": 13201,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 12500H",
+         "suffix": "H",
+         "score": 13201,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 12450HX",
+       "color_score": 10026,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 12450HX",
+         "suffix": "HX",
+         "score": 10026,
+         "est": false
+        },
+        {
+         "name": "Intel Core i5 12450H",
+         "suffix": "H",
+         "score": 9883,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2023 · Raptor Lake 移动版",
+   "sub": "Intel 13 代",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "Intel Core i9 13980HX",
+       "color_score": 31314,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 13980HX",
+         "suffix": "HX",
+         "score": 31314,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i9 13950HX",
+       "color_score": 30317,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 13950HX",
+         "suffix": "HX",
+         "score": 30317,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i9 13900HX",
+       "color_score": 29473,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 13900HX",
+         "suffix": "HX",
+         "score": 29473,
+         "est": false
+        },
+        {
+         "name": "Intel Core i9 13900HK",
+         "suffix": "HK",
+         "score": 20855,
+         "est": false
+        },
+        {
+         "name": "Intel Core i9 13900H",
+         "suffix": "H",
+         "score": 18260,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i7 13850HX",
+       "color_score": 25815,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 13850HX",
+         "suffix": "HX",
+         "score": 25815,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 13650HX",
+       "color_score": 20973,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 13650HX",
+         "suffix": "HX",
+         "score": 20973,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 13700HX",
+       "color_score": 20227,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 13700HX",
+         "suffix": "HX",
+         "score": 20227,
+         "est": false
+        },
+        {
+         "name": "Intel Core i7 13700H",
+         "suffix": "H",
+         "score": 17612,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5 13600HX",
+       "color_score": 20233,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 13600HX",
+         "suffix": "HX",
+         "score": 20233,
+         "est": false
+        },
+        {
+         "name": "Intel Core i5 13600H",
+         "suffix": "H",
+         "score": 14949,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 13500HX",
+       "color_score": 18345,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 13500HX",
+         "suffix": "HX",
+         "score": 18345,
+         "est": false
+        },
+        {
+         "name": "Intel Core i5 13500H",
+         "suffix": "H",
+         "score": 14722,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 13450HX",
+       "color_score": 14791,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 13450HX",
+         "suffix": "HX",
+         "score": 14791,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2024 · Raptor Lake Refresh 移动版",
+   "sub": "Intel 14 代",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "Intel Core i9 14900HX",
+       "color_score": 31592,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core i9 14900HX",
+         "suffix": "HX",
+         "score": 31592,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i7 14650HX",
+       "color_score": 23782,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 14650HX",
+         "suffix": "HX",
+         "score": 23782,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i7 14700HX",
+       "color_score": 22166,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core i7 14700HX",
+         "suffix": "HX",
+         "score": 22166,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core i5 14500HX",
+       "color_score": 19041,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 14500HX",
+         "suffix": "HX",
+         "score": 19041,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core i5 14450HX",
+       "color_score": 16374,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core i5 14450HX",
+         "suffix": "HX",
+         "score": 16374,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2024 · Ultra 100 (Meteor Lake)",
+   "sub": "Intel Meteor Lake",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "Intel Core Ultra 9 185H",
+       "color_score": 18426,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 9 185H",
+         "suffix": "H",
+         "score": 18426,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core Ultra 7 155H",
+       "color_score": 15052,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 7 155H",
+         "suffix": "H",
+         "score": 15052,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 7 155U",
+         "suffix": "U",
+         "score": 9875,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra 7 165H",
+       "color_score": 14554,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 7 165H",
+         "suffix": "H",
+         "score": 14554,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 7 165U",
+         "suffix": "U",
+         "score": 10103,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core Ultra 5 135H",
+       "color_score": 13888,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 5 135H",
+         "suffix": "H",
+         "score": 13888,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 5 135U",
+         "suffix": "U",
+         "score": 8654,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra 5 125H",
+       "color_score": 12621,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 5 125H",
+         "suffix": "H",
+         "score": 12621,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 5 125U",
+         "suffix": "U",
+         "score": 9808,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2024–2025 · Ultra 200 (Arrow/Lunar Lake)",
+   "sub": "Intel Arrow/Lunar Lake",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "Intel Core Ultra 9 285HX",
+       "color_score": 38999,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 9 285HX",
+         "suffix": "HX",
+         "score": 38999,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 9 285H",
+         "suffix": "H",
+         "score": 22192,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra 9 275HX",
+       "color_score": 31244,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 9 275HX",
+         "suffix": "HX",
+         "score": 31244,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra 9 288V",
+       "color_score": 10529,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 9 288V",
+         "suffix": "V",
+         "score": 10529,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core Ultra 7 265HX",
+       "color_score": 27881,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 7 265HX",
+         "suffix": "HX",
+         "score": 27881,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 7 265H",
+         "suffix": "H",
+         "score": 19013,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 7 265U",
+         "suffix": "U",
+         "score": 12311,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra 7 255HX",
+       "color_score": 25611,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 7 255HX",
+         "suffix": "HX",
+         "score": 25611,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 7 255H",
+         "suffix": "H",
+         "score": 20521,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 7 255U",
+         "suffix": "U",
+         "score": 11888,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra 7 268V",
+       "color_score": 12984,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 7 268V",
+         "suffix": "V",
+         "score": 12984,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core Ultra 5 245HX",
+       "color_score": 20937,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 5 245HX",
+         "suffix": "HX",
+         "score": 20937,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra 5 235HX",
+       "color_score": 19857,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 5 235HX",
+         "suffix": "HX",
+         "score": 19857,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 5 235H",
+         "suffix": "H",
+         "score": 16281,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 5 235U",
+         "suffix": "U",
+         "score": 11331,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra 5 225H",
+       "color_score": 16026,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 5 225H",
+         "suffix": "H",
+         "score": 16026,
+         "est": false
+        },
+        {
+         "name": "Intel Core Ultra 5 225U",
+         "suffix": "U",
+         "score": 12454,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "label": "2025–2026 · Ultra 200 Plus / Ultra 300",
+   "sub": "Intel 刷新/Panther Lake",
+   "cells": {
+    "Intel": [
+     [
+      {
+       "family": "Intel Core Ultra 9 290HX Plus",
+       "color_score": 38581,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 9 290HX Plus",
+         "suffix": "HX Plus",
+         "score": 38581,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra 9 386H",
+       "color_score": 17506,
+       "cls": 0,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 9 386H",
+         "suffix": "H",
+         "score": 17506,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core Ultra 7 270HX Plus",
+       "color_score": 28042,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 7 270HX Plus",
+         "suffix": "HX Plus",
+         "score": 28042,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra X7 368H",
+       "color_score": 23725,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core Ultra X7 368H",
+         "suffix": "H",
+         "score": 23725,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra X7 358H",
+       "color_score": 21056,
+       "cls": 1,
+       "variants": [
+        {
+         "name": "Intel Core Ultra X7 358H",
+         "suffix": "H",
+         "score": 21056,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "family": "Intel Core Ultra 5 338H",
+       "color_score": 16565,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 5 338H",
+         "suffix": "H",
+         "score": 16565,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core Ultra 5 336H",
+       "color_score": 15986,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Intel Core Ultra 5 336H",
+         "suffix": "H",
+         "score": 15986,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Core Ultra 5 335",
+       "color_score": 8775,
+       "cls": 2,
+       "variants": [
+        {
+         "name": "Core Ultra 5 335",
+         "suffix": "",
+         "score": 8775,
+         "est": false
+        }
+       ]
+      }
+     ],
+     [],
+     [
+      {
+       "family": "Intel Core 7 250H",
+       "color_score": 16815,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Intel Core 7 250H",
+         "suffix": "H",
+         "score": 16815,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core 7 240H",
+       "color_score": 16631,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Intel Core 7 240H",
+         "suffix": "H",
+         "score": 16631,
+         "est": false
+        }
+       ]
+      },
+      {
+       "family": "Intel Core 5 210H",
+       "color_score": 12891,
+       "cls": 4,
+       "variants": [
+        {
+         "name": "Intel Core 5 210H",
+         "suffix": "H",
+         "score": 12891,
+         "est": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

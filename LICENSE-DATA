@@ -1,0 +1,13 @@
+数据部分（表格排版、分档整理、折算结果、lib/data.json 与 xlsx 内容）
+采用 Creative Commons Attribution 4.0 International（CC BY 4.0）许可。
+
+你可以自由复制、转载、修改、商用这些整理结果，只需注明来源：
+
+  处理器档位表 · https://github.com/HaloSunQAQ/gpu-cpu-tiers
+
+许可全文：https://creativecommons.org/licenses/by/4.0/legalcode
+
+注意：原始跑分与厂商信息来自公开实测与第三方站点（TopCPU.net、极客湾 SOCPK、
+NanoReview、Digital Foundry 等），其版权归原站与各权利人所有，不在本许可的
+授权范围内；引用时请同时遵守来源站的使用条款。代码部分（scripts/、lib/、
+docs/*.js 等）采用 MIT 许可，见 LICENSE。
