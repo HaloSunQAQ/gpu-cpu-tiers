@@ -39,13 +39,13 @@ COLOR_TO_TIER = {t["color"].lower(): i for i, t in enumerate(TIERS)}
 
 # ruler 决定「谁能和谁比」：cpu 用 R23 多核，gpu 用 Time Spy
 SHEETS = {
-    "桌面GPU·NVIDIA": ("gpu", "桌面 GPU", "NVIDIA", "3DMark Time Spy Graphics"),
-    "桌面GPU·AMD": ("gpu", "桌面 GPU", "AMD", "3DMark Time Spy Graphics"),
-    "桌面GPU·Intel": ("gpu", "桌面 GPU", "Intel", "3DMark Time Spy Graphics"),
-    "桌面GPU·国产": ("gpu", "桌面 GPU", "国产厂商", "3DMark Time Spy Graphics"),
-    "移动GPU·NVIDIA": ("gpu", "移动 GPU", "NVIDIA", "3DMark Time Spy Graphics"),
-    "移动GPU·AMD": ("gpu", "移动 GPU", "AMD", "3DMark Time Spy Graphics"),
-    "移动GPU·Intel": ("gpu", "移动 GPU", "Intel", "3DMark Time Spy Graphics"),
+    "桌面GPU·NVIDIA": ("gpu", "桌面显卡", "NVIDIA", "3DMark Time Spy Graphics"),
+    "桌面GPU·AMD": ("gpu", "桌面显卡", "AMD", "3DMark Time Spy Graphics"),
+    "桌面GPU·Intel": ("gpu", "桌面显卡", "Intel", "3DMark Time Spy Graphics"),
+    "桌面GPU·国产": ("gpu", "桌面显卡", "国产厂商", "3DMark Time Spy Graphics"),
+    "移动GPU·NVIDIA": ("gpu", "移动显卡", "NVIDIA", "3DMark Time Spy Graphics"),
+    "移动GPU·AMD": ("gpu", "移动显卡", "AMD", "3DMark Time Spy Graphics"),
+    "移动GPU·Intel": ("gpu", "移动显卡", "Intel", "3DMark Time Spy Graphics"),
     "桌面CPU·Intel": ("cpu", "桌面 CPU", "Intel", "Cinebench R23 多核"),
     "桌面CPU·AMD": ("cpu", "桌面 CPU", "AMD", "Cinebench R23 多核"),
     "桌面CPU·特邀嘉宾": ("cpu", "桌面 CPU", "特邀嘉宾", "Cinebench R23 多核"),
@@ -77,6 +77,30 @@ def rgb(cell) -> str:
 
 def clean(line: str) -> str:
     return line.replace(ZWSP, "").strip()
+
+
+def cn_label(text: str) -> str:
+    """显示层统一用「显卡」：GPU 三个字母和 CPU 太像，读起来容易串。
+
+    文件名（CPU-GPU-SoC_... / CPU-GPU_...）保留原样，不做替换。
+    """
+    s = str(text)
+    s = s.replace("CPU-GPU", "CPU-\x00")
+    for src, dst in (
+        ("桌面 GPU", "桌面显卡"),
+        ("移动 GPU", "移动显卡"),
+        ("国产 GPU", "国产显卡"),
+        ("桌面GPU", "桌面显卡"),
+        ("移动GPU", "移动显卡"),
+        ("GPU 侧", "显卡侧"),
+        ("GPU 单卡", "显卡单卡"),
+        ("GPU 榜", "显卡榜"),
+        ("CPU / GPU", "CPU / 显卡"),
+        ("GPU / CPU", "显卡 / CPU"),
+    ):
+        s = s.replace(src, dst)
+    s = s.replace("GPU", "显卡")
+    return s.replace("\x00", "GPU")
 
 
 SCORE_RE = re.compile(r"^[~≈]?\d[\d,]*(?:\.\d+)?(?:（[^）]*）)?$")
@@ -300,19 +324,33 @@ def read_sheet(ws) -> dict:
 
     return {
         "id": ws.title,
-        "name": ws.title,
+        "name": cn_label(ws.title),
         "ruler": ruler,
         "platform": platform,
         "vendor": vendor,
         "unit": unit,
-        "title": title,
-        "subtitle": subtitle,
-        "axisLabel": axis_label,
+        "title": cn_label(title),
+        "subtitle": cn_label(subtitle),
+        "axisLabel": cn_label(axis_label),
         "legend": legend,
-        "groups": group_cells,
-        "colHeaders": ["\n".join(h) for h in col_headers],
-        "rows": rows,
-        "footnote": footnote,
+        "groups": [{"text": cn_label(g["text"]), "start": g["start"], "end": g["end"]} for g in group_cells],
+        "colHeaders": [cn_label("\n".join(h)) for h in col_headers],
+        "rows": [
+            {
+                "label": cn_label(row["label"]),
+                "sub": cn_label(row["sub"]),
+                "cells": [
+                    {
+                        "text": cn_label(cell["text"]),
+                        "color": cell["color"],
+                        "families": cell["families"],
+                    }
+                    for cell in row["cells"]
+                ],
+            }
+            for row in rows
+        ],
+        "footnote": cn_label(footnote),
     }
 
 
@@ -322,7 +360,7 @@ def read_notes(ws) -> list[dict]:
         k = ws.cell(row=r, column=1).value
         v = ws.cell(row=r, column=2).value
         if isinstance(k, str) and k.strip():
-            notes.append({"key": clean(k), "value": clean(str(v or ""))})
+            notes.append({"key": cn_label(clean(k)), "value": cn_label(clean(str(v or "")))})
     return notes
 
 
@@ -346,7 +384,8 @@ def main() -> None:
                     e = entry_of(fam)
                     e.update(
                         {
-                            "sheet": sheet["id"],
+                            "sheet": sheet["name"],
+                            "sheetId": sheet["id"],
                             "ruler": sheet["ruler"],
                             "platform": sheet["platform"],
                             "vendor": sheet["vendor"],

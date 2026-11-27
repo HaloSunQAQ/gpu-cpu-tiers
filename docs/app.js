@@ -66,7 +66,7 @@
   });
   var refPools = {};
   Object.keys(REF_SHEETS).forEach(function (k) {
-    refPools[k] = pools[k].filter(function (e) { return REF_SHEETS[k].indexOf(e.sheet) >= 0; });
+    refPools[k] = pools[k].filter(function (e) { return REF_SHEETS[k].indexOf(e.sheetId) >= 0; });
   });
   var topRef = {};
   Object.keys(refPools).forEach(function (k) { topRef[k] = refPools[k][0]; });
@@ -90,12 +90,12 @@
       return '无基准分，只列型号：这类卡多为只有 DX11 驱动、跑不了 Time Spy，所以不拿估算分冒充实测。';
     }
     var unit = e.ruler === 'cpu' ? 'R23' : 'TS';
-    var inRef = REF_SHEETS[e.ruler].indexOf(e.sheet) >= 0;
+    var inRef = REF_SHEETS[e.ruler].indexOf(e.sheetId) >= 0;
     if (inRef) {
       var refList = refPools[e.ruler];
       var idx = refList.indexOf(e);
       var top = topRef[e.ruler];
-      var head = e.ruler === 'cpu' ? '桌面 CPU' : '桌面 GPU';
+      var head = e.ruler === 'cpu' ? '桌面 CPU' : '桌面显卡';
       var out = head + ' 第 <b>' + (idx + 1) + '</b> / ' + refList.length;
       if (idx === 0) out += '，当前桌面最强';
       else out += '，约为 ' + esc(top.name) + '（' + fmtScore(top.best) + '）的 <b>' + pctOf(e.best, top.best) + '%</b>';
@@ -118,7 +118,7 @@
   D.entries.forEach(function (e) {
     if (platforms.indexOf(e.platform) < 0) platforms.push(e.platform);
   });
-  var ORDER = ['桌面 CPU', '移动 CPU', '手机 SoC', '桌面 GPU', '移动 GPU', '游戏机 / 掌机'];
+  var ORDER = ['桌面 CPU', '移动 CPU', '手机 SoC', '桌面显卡', '移动显卡', '游戏机 / 掌机'];
   platforms.sort(function (a, b) {
     var ia = ORDER.indexOf(a), ib = ORDER.indexOf(b);
     return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
@@ -242,7 +242,7 @@
       (rank ? '<li><span>同尺子</span><b>第 ' + rank + ' / ' + pools[e.ruler].length + '</b></li>' : '') +
       '</ul>';
 
-    return '<article class="card" data-sheet="' + esc(e.sheet) + '" data-ri="' + e.rowIndex + '" data-ci="' + e.colIndex + '">' +
+    return '<article class="card" data-sheet="' + esc(e.sheetId) + '" data-ri="' + e.rowIndex + '" data-ci="' + e.colIndex + '">' +
       '<div class="card-main" tabindex="0" role="button" aria-expanded="false" title="点击展开变体与上下文">' +
         '<div class="card-top">' +
           '<div class="card-title">' +
@@ -314,7 +314,7 @@
 
     var quickItems = [
       { q: 'i9-14900K', tag: '桌面 CPU', note: 'Intel 14 代' },
-      { q: 'RTX 5070 Ti', tag: '桌面 GPU', note: 'Blackwell' },
+      { q: 'RTX 5070 Ti', tag: '桌面显卡', note: 'Blackwell' },
       { q: '骁龙 8 Elite', tag: '手机 SoC', note: '高通 2024–2026' },
       { q: 'Switch 2', tag: '掌机', note: 'Nintendo 2025' }
     ];
@@ -323,7 +323,7 @@
     }).join('') + '</div></section>';
 
     var stats = '<section class="scale"><h2>这里有什么</h2><p class="scale-note" style="font-size:13.5px;line-height:1.8;margin-top:8px">' +
-      '21 张按厂商拆开的档位矩阵，覆盖 2000 年至今的桌面 CPU、2002 年至今的 GPU、2014 年至今的手机 SoC，以及游戏机 / 掌机。' +
+      '21 张按厂商拆开的档位矩阵，覆盖 2000 年至今的桌面 CPU、2002 年至今的显卡、2014 年至今的手机 SoC，以及游戏机 / 掌机。' +
       '每张表行 = 代际（由上到下由新到旧），列 = 档位（由左到右由强到弱），左上角永远是这家厂商最新 + 最强的一颗。</p></section>';
 
     $('#welcome').innerHTML = scale + quick + stats;
@@ -337,8 +337,8 @@
 
   /* ---------- 档位表 ---------- */
   var GROUPS = [
-    { label: '桌面 GPU', sheets: ['桌面GPU·NVIDIA', '桌面GPU·AMD', '桌面GPU·Intel', '桌面GPU·国产'] },
-    { label: '移动 GPU', sheets: ['移动GPU·NVIDIA', '移动GPU·AMD', '移动GPU·Intel'] },
+    { label: '桌面显卡', sheets: ['桌面GPU·NVIDIA', '桌面GPU·AMD', '桌面GPU·Intel', '桌面GPU·国产'] },
+    { label: '移动显卡', sheets: ['移动GPU·NVIDIA', '移动GPU·AMD', '移动GPU·Intel'] },
     { label: '桌面 CPU', sheets: ['桌面CPU·Intel', '桌面CPU·AMD', '桌面CPU·特邀嘉宾'] },
     { label: '移动 CPU', sheets: ['移动CPU·Intel', '移动CPU·AMD'] },
     { label: '手机 SoC', sheets: ['手机SoC·高通', '手机SoC·联发科', '手机SoC·苹果', '手机SoC·华为', '手机SoC·三星', '手机SoC·紫光展锐', '手机SoC·谷歌', '手机SoC·小米'] },
@@ -350,9 +350,9 @@
     GROUPS.forEach(function (g) {
       html += '<div class="nav-group"><p>' + esc(g.label) + '</p>';
       g.sheets.forEach(function (name) {
-        var sheet = D.sheets.filter(function (s) { return s.name === name; })[0];
+        var sheet = D.sheets.filter(function (s) { return s.id === name; })[0];
         if (!sheet) return;
-        html += '<button type="button" class="nav-item" data-sheet="' + esc(name) + '">' + esc(name) + '<span>' + sheet.rows.length + '</span></button>';
+        html += '<button type="button" class="nav-item" data-sheet="' + esc(name) + '">' + esc(sheet.name) + '<span>' + sheet.rows.length + '</span></button>';
       });
       html += '</div>';
     });
@@ -432,7 +432,7 @@
   function flashCell(sheetId, ri, ci) {
     var td = $('#sheet-view td[data-ri="' + ri + '"][data-ci="' + ci + '"]');
     if (!td) return;
-    td.scrollIntoView({ block: 'center', inline: 'center' });
+    td.scrollIntoView({ block: 'center', inline: 'nearest' });
     td.classList.add('flash');
     setTimeout(function () { td.classList.remove('flash'); }, 1900);
   }
@@ -445,7 +445,7 @@
 
     var rules = [
       '左上角 = 最新 + 最强：行自上而下由新到旧，列自左而右由强到弱，22 张表都适用。',
-      '一张表只放一家厂商（国产 GPU 例外：型号太少，合并成一张按年份排）。',
+      '一张表只放一家厂商（国产显卡例外：型号太少，合并成一张按年份排）。',
       '色标是绝对的，不按本表归一：红色只代表绝对分 ≥32000，手机表永远不该出现橙、红。',
       '手机列的「定位」看厂商对标，不看跑分：麒麟 9 系被制裁后只有 5486 分，仍在旗舰栏。',
       '手机分数 = Geekbench 6 多核 × 0.95 折算成 R23 多核等效；游戏机 = 同规格桌面硬件映射，k ≈ 990 TS/TFLOPS。'
@@ -464,7 +464,7 @@
         return '<div><b>' + (i + 1) + '</b><p>' + esc(r) + '</p></div>';
       }).join('') + '</div>' +
       '<h2>色标</h2><table class="variant-table" style="max-width:420px"><thead><tr><th>档位</th><th>绝对分</th></tr></thead><tbody>' + scaleRows + '</tbody></table>' +
-      '<p style="margin-top:10px;font-size:13.5px;color:var(--muted)">CPU 用 Cinebench R23 多核，GPU 用 3DMark Time Spy；手机 SoC 是 Geekbench 6 多核 ×0.95 的 R23 等效分，游戏机是等效 Time Spy。</p>' +
+      '<p style="margin-top:10px;font-size:13.5px;color:var(--muted)">CPU 用 Cinebench R23 多核，显卡用 3DMark Time Spy；手机 SoC 是 Geekbench 6 多核 ×0.95 的 R23 等效分，游戏机是等效 Time Spy。</p>' +
       '<h2>表格自己的说明页</h2><div class="note-list">' + notes + '</div>' +
       '<h2>数据与文件</h2>' +
       '<ul><li><code>CPU-GPU-SoC_代际档位表_v2.xlsx</code>：成品，22 张工作表。</li>' +
