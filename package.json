@@ -1,7 +1,7 @@
 {
   "name": "gpu-cpu-tiers",
-  "version": "1.0.1",
-  "description": "用同一把尺子查处理器水平：桌面/移动 CPU（Cinebench R23）、显卡（3DMark Time Spy）、手机 SoC（GB6 折算 R23）与游戏机，覆盖 940 个型号。",
+  "version": "1.0.2",
+  "description": "用同一把尺子查处理器水平：桌面/移动 CPU（Cinebench R23）、显卡（3DMark Time Spy）、手机 SoC（GB6 折算 R23）与游戏机，覆盖 961 个条目。",
   "keywords": [
     "cpu",
     "gpu",

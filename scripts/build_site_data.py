@@ -401,10 +401,11 @@ def main() -> None:
                         warnings.append(f'{sheet["id"]} / {row["label"]} / {cell["text"][:30]}')
                     entries.append(e)
 
-    # 同名条目保留分数最高的一条（跨表偶有同名，如 E5 系列）
+    # 同一张表内同名的保留分数最高的一条；不同表同名要都留着
+    # （桌面 RTX 4060 与移动 RTX 4060 是两张表里的两条数据，不能互相覆盖）
     best: dict[str, dict] = {}
     for e in entries:
-        key = e["name"].lower()
+        key = e["name"].lower() + "|" + e["sheetId"]
         cur = best.get(key)
         if cur is None or (e["score"] or -1) > (cur["score"] or -1):
             best[key] = e

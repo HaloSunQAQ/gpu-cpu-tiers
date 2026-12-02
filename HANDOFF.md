@@ -23,7 +23,7 @@
 | npm 包（`gpu-cpu-tiers` + CLI） | 完成，`lib/`，`npm test` 通过 |
 | LICENSE（MIT + 数据 CC BY 4.0） | 完成 |
 | 首次提交 | 完成（提交信息见 §8） |
-| 推 GitHub / 开 Pages / `npm publish` | **已完成**（2026-11-27）：仓库、Pages、npm 1.0.1 均已上线 |
+| 推 GitHub / 开 Pages / `npm publish` | **已完成**：仓库、Pages、npm 1.0.2 均已上线 |
 | 22 张表的完整海报（PNG） | 未做，只有 `posters/_probe` 里 4 张试渲染 |
 
 ## 三、目录地图
@@ -38,7 +38,7 @@ gpu-cpu-tiers/
 ├─ LICENSE / LICENSE-DATA              ← 代码 MIT；整理数据 CC BY 4.0
 ├─ docs/                               ← GitHub Pages 站点（Pages 源：main /docs）
 │   ├─ index.html / styles.css / app.js
-│   ├─ data.js                         ← 脚本生成，勿手改（含 21 张表结构与 940 个条目）
+│   ├─ data.js                         ← 脚本生成，勿手改（含 21 张表结构与 961 个条目）
 │   └─ preview-*.png
 ├─ lib/                                ← npm 包
 │   ├─ index.js                        ← find / level / tierOf / format
@@ -161,6 +161,6 @@ CPU-GPU-SoC_代际档位表_v2.xlsx
 5. 用户纠正三：**手机厂商分开**（一家一张 sheet）。
 6. 用户纠正四：**「定位不从跑分来」** → 手机按厂商标定的产品线分列。
 7. 收尾：国产显卡矩阵、游戏机行序、说明页同步、README 重写。
-8. 2026-11-27：迁到 `项目助手\` 独立仓库；新增 GitHub Pages 查询站（940 型号可搜、给「相当于桌面什么水平」）、npm 包与 CLI、MIT/CC BY 双许可。原「做成 DSH 插件」是用户口误，实际需求是静态查询页。
+8. 2026-11-27：迁到 `项目助手\` 独立仓库；新增 GitHub Pages 查询站（961 条目可搜、给「相当于桌面什么水平」）、npm 包与 CLI、MIT/CC BY 双许可。原「做成 DSH 插件」是用户口误，实际需求是静态查询页。
 
 一句话总结给下一个人：**这张表的价值不在分数多准，而在「同一把尺子 + 同一套版式 + 每张表只看一家」——任何改动都不要破坏这三条。**
