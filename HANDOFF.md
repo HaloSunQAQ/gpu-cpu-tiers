@@ -23,7 +23,7 @@
 | npm 包（`gpu-cpu-tiers` + CLI） | 完成，`lib/`，`npm test` 通过 |
 | LICENSE（MIT + 数据 CC BY 4.0） | 完成 |
 | 首次提交 | 完成（提交信息见 §8） |
-| 推 GitHub / 开 Pages / `npm publish` | **已完成**：仓库、Pages、npm 1.0.2 均已上线 |
+| 推 GitHub / 开 Pages / `npm publish` | 仓库、Pages 已更新；npm 1.0.2 已 staged，待 2FA 批准 |
 | 22 张表的完整海报（PNG） | 未做，只有 `posters/_probe` 里 4 张试渲染 |
 
 ## 三、目录地图
@@ -129,7 +129,7 @@ CPU-GPU-SoC_代际档位表_v2.xlsx
 ### 已上线
 - GitHub：<https://github.com/HaloSunQAQ/gpu-cpu-tiers>（public，`main`）
 - Pages：<https://halosunqaq.github.io/gpu-cpu-tiers/>（源：main 分支 `/docs`）
-- npm：<https://www.npmjs.com/package/gpu-cpu-tiers>（1.0.1）
+- npm：<https://www.npmjs.com/package/gpu-cpu-tiers>（latest 1.0.1；1.0.2 已 staged，待批准）
 
 ### 发新版本
 1. 改完内容、跑 `python scripts/build_site_data.py` + `npm test`。
