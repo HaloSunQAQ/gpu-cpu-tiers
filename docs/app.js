@@ -102,6 +102,13 @@
       if (e.variants && e.variants.length) out += '（按家族最高分算）';
       return out;
     }
+    if (e.platform === '服务器 CPU') {
+      var topCpu = topRef.cpu;
+      var ratio = e.best / topCpu.best;
+      var cmpS = ratio >= 1.5 ? ratio.toFixed(1) + ' 倍' : Math.round(ratio * 100) + '%';
+      return '全站 CPU 第 <b>' + rankMap.get(e) + '</b> / ' + pools.cpu.length +
+        '；约为桌面旗舰 ' + esc(topCpu.name) + '（' + fmtScore(topCpu.best) + '）的 <b>' + cmpS + '</b>';
+    }
     var ref = nearestRef(e.ruler, e.best);
     if (!ref) return '同尺子第 ' + rankMap.get(e) + ' / ' + pools[e.ruler].length;
     var diff = e.best - ref.best;
@@ -121,7 +128,7 @@
   D.entries.forEach(function (e) {
     if (platforms.indexOf(e.platform) < 0) platforms.push(e.platform);
   });
-  var ORDER = ['桌面 CPU', '移动 CPU', '手机 SoC', '桌面显卡', '移动显卡', '游戏机 / 掌机'];
+  var ORDER = ['桌面 CPU', '服务器 CPU', '移动 CPU', '手机 SoC', '桌面显卡', '专业显卡', '移动显卡', '游戏机 / 掌机'];
   platforms.sort(function (a, b) {
     var ia = ORDER.indexOf(a), ib = ORDER.indexOf(b);
     return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
@@ -329,7 +336,7 @@
     }).join('') + '</div></section>';
 
     var stats = '<section class="scale"><h2>这里有什么</h2><p class="scale-note" style="font-size:13.5px;line-height:1.8;margin-top:8px">' +
-      '21 张按厂商拆开的档位矩阵，覆盖 2000 年至今的桌面 CPU、2002 年至今的显卡、2014 年至今的手机 SoC，以及游戏机 / 掌机。' +
+      '25 张按厂商/平台拆开的档位矩阵，覆盖 2000 年至今的桌面 CPU、2002 年至今的显卡、2014 年至今的手机 SoC，以及游戏机 / 掌机。' +
       '每张表行 = 代际（由上到下由新到旧），列 = 档位（由左到右由强到弱），左上角永远是这家厂商最新 + 最强的一颗。</p></section>';
 
     $('#welcome').innerHTML = scale + quick + stats;
@@ -344,8 +351,10 @@
   /* ---------- 档位表 ---------- */
   var GROUPS = [
     { label: '桌面显卡', sheets: ['桌面GPU·NVIDIA', '桌面GPU·AMD', '桌面GPU·Intel', '桌面GPU·国产'] },
+    { label: '专业显卡', sheets: ['专业显卡·NVIDIA', '专业显卡·AMD', '专业显卡·Intel'] },
     { label: '移动显卡', sheets: ['移动GPU·NVIDIA', '移动GPU·AMD', '移动GPU·Intel'] },
-    { label: '桌面 CPU', sheets: ['桌面CPU·Intel', '桌面CPU·AMD', '桌面CPU·特邀嘉宾'] },
+    { label: '桌面 CPU', sheets: ['桌面CPU·Intel', '桌面CPU·AMD'] },
+    { label: '服务器 CPU', sheets: ['服务器CPU·Intel', '服务器CPU·AMD'] },
     { label: '移动端 CPU', sheets: ['移动CPU·Intel', '移动CPU·AMD'] },
     { label: '手机 SoC', sheets: ['手机SoC·高通', '手机SoC·联发科', '手机SoC·苹果', '手机SoC·华为', '手机SoC·三星', '手机SoC·紫光展锐', '手机SoC·谷歌', '手机SoC·小米'] },
     { label: '游戏机 / 掌机', sheets: ['游戏机·掌机'] }
@@ -450,7 +459,7 @@
     about.dataset.built = '1';
 
     var rules = [
-      '左上角 = 最新 + 最强：行自上而下由新到旧，列自左而右由强到弱，22 张表都适用。',
+      '左上角 = 最新 + 最强：行自上而下由新到旧，列自左而右由强到弱，所有表都适用。',
       '一张表只放一家厂商（国产显卡例外：型号太少，合并成一张按年份排）。',
       '色标是绝对的，不按本表归一：红色只代表绝对分 ≥32000，手机表永远不该出现橙、红。',
       '手机列的「定位」看厂商对标，不看跑分：麒麟 9 系被制裁后只有 5486 分，仍在旗舰栏。',
@@ -465,7 +474,7 @@
 
     about.innerHTML =
       '<h1>方法与来源</h1>' +
-      '<p style="margin-top:10px">这个页面不重新发明分数，只是把仓库里那张 xlsx 的 22 张表读出来，让你能按型号直接查。表怎么排、分怎么折算，全部以表格和 <code>README.md</code> 为准。</p>' +
+      '<p style="margin-top:10px">这个页面不重新发明分数，只是把仓库里那张 xlsx 的表读出来，让你能按型号直接查。表怎么排、分怎么折算，全部以表格和 <code>README.md</code> 为准。</p>' +
       '<h2>五条不能破的规则</h2><div class="rules">' + rules.map(function (r, i) {
         return '<div><b>' + (i + 1) + '</b><p>' + esc(r) + '</p></div>';
       }).join('') + '</div>' +
@@ -473,7 +482,7 @@
       '<p style="margin-top:10px;font-size:13.5px;color:var(--muted)">CPU 用 Cinebench R23 多核，显卡用 3DMark Time Spy；手机 SoC 是 Geekbench 6 多核 ×0.95 的 R23 等效分，游戏机是等效 Time Spy。</p>' +
       '<h2>表格自己的说明页</h2><div class="note-list">' + notes + '</div>' +
       '<h2>数据与文件</h2>' +
-      '<ul><li><code>CPU-GPU-SoC_代际档位表_v2.xlsx</code>：成品，22 张工作表。</li>' +
+      '<ul><li><code>CPU-GPU-SoC_代际档位表_v2.xlsx</code>：成品，25 张数据表 + 说明。</li>' +
       '<li><code>data/soc.csv</code>、<code>data/console.csv</code>、<code>data/gpu_intel_cn.csv</code>：原始分与来源。</li>' +
       '<li><code>docs/build_site_data.py</code>（在 <code>scripts/</code> 下）：从 xlsx 生成这个页面的 <code>data.js</code>。</li></ul>' +
       '<div class="callout">分数是公开实测的整理与折算，用来判断「代际 / 档位」，不是精确性能对比。带「估算」标记的值误差可达 ±20–100%，只用于判断落点。</div>' +
@@ -575,6 +584,8 @@
   /* ---------- 启动 ---------- */
   $('#stat-entries').textContent = D.entries.length;
   $('#stat-sheets').textContent = D.sheets.length;
+  var sideTitle = document.querySelector('.sidebar-title');
+  if (sideTitle) sideTitle.textContent = D.sheets.length + ' 张表';
   $('#data-date').textContent = (D.generatedAt || '').slice(0, 10) || '—';
   buildFilters();
   buildWelcome();

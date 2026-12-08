@@ -1,0 +1,739 @@
+{
+  "sheets": [
+    {
+      "name": "专业显卡·NVIDIA",
+      "title": "专业显卡 · NVIDIA",
+      "subtitle": "Time Spy 显卡分 · 2016–2026",
+      "axis": "代际 / 架构",
+      "group": "NVIDIA QUADRO / RTX A",
+      "groupColor": "FF5E8F00",
+      "after": "移动GPU·Intel",
+      "thresholds": [
+        16000,
+        8000,
+        4000
+      ],
+      "columns": [
+        "旗舰",
+        "高端",
+        "主流",
+        "入门"
+      ],
+      "colWidth": 18,
+      "models": [
+        {
+          "arch": "Pascal",
+          "year": "2016–2017",
+          "model": "Quadro P4000",
+          "score": 4600,
+          "est": true
+        },
+        {
+          "arch": "Pascal",
+          "year": "2016–2017",
+          "model": "Quadro P5000",
+          "score": 7700,
+          "est": true
+        },
+        {
+          "arch": "Pascal",
+          "year": "2016–2017",
+          "model": "Quadro P6000",
+          "score": 10800,
+          "est": true
+        },
+        {
+          "arch": "Turing",
+          "year": 2018,
+          "model": "Quadro RTX 4000",
+          "score": 8300,
+          "est": true
+        },
+        {
+          "arch": "Turing",
+          "year": 2018,
+          "model": "Quadro RTX 5000",
+          "score": 11200,
+          "est": true
+        },
+        {
+          "arch": "Turing",
+          "year": 2018,
+          "model": "Quadro RTX 6000",
+          "score": 13758,
+          "est": false
+        },
+        {
+          "arch": "Ampere",
+          "year": "2020–2021",
+          "model": "RTX A2000 12GB",
+          "score": 5995,
+          "est": false
+        },
+        {
+          "arch": "Ampere",
+          "year": "2020–2021",
+          "model": "RTX A4000",
+          "score": 10988,
+          "est": false
+        },
+        {
+          "arch": "Ampere",
+          "year": "2020–2021",
+          "model": "RTX A5000",
+          "score": 14589,
+          "est": false
+        },
+        {
+          "arch": "Ampere",
+          "year": "2020–2021",
+          "model": "RTX A6000",
+          "score": 17848,
+          "est": false
+        },
+        {
+          "arch": "Ada",
+          "year": "2022–2023",
+          "model": "RTX 4000 Ada",
+          "score": 14340,
+          "est": false
+        },
+        {
+          "arch": "Ada",
+          "year": "2022–2023",
+          "model": "RTX 5000 Ada",
+          "score": 20000,
+          "est": true
+        },
+        {
+          "arch": "Ada",
+          "year": "2022–2023",
+          "model": "RTX 6000 Ada",
+          "score": 30711,
+          "est": false
+        }
+      ],
+      "footnote": "口径：3DMark Time Spy 显卡分（Graphics 子项，桌面单卡，不是整机总分）。列按绝对分切：≥16000 旗舰 / 8000–16000 高端 / 4000–8000 主流 / <4000 入门；带 ~ 为按同芯片消费卡或规格折算的估算。RTX PRO 6000 Blackwell（2025）缺干净的单卡 Graphics 子项分，暂不列表。"
+    },
+    {
+      "name": "专业显卡·AMD",
+      "title": "专业显卡 · AMD",
+      "subtitle": "Time Spy 显卡分 · 2016–2026",
+      "axis": "代际 / 架构",
+      "group": "AMD FIREPRO / RADEON PRO",
+      "groupColor": "FFB45309",
+      "after": "专业显卡·NVIDIA",
+      "thresholds": [
+        16000,
+        8000,
+        4000
+      ],
+      "columns": [
+        "旗舰",
+        "高端",
+        "主流",
+        "入门"
+      ],
+      "colWidth": 18,
+      "models": [
+        {
+          "arch": "Polaris",
+          "year": 2016,
+          "model": "Radeon Pro WX 7100",
+          "score": 4600,
+          "est": true
+        },
+        {
+          "arch": "Vega",
+          "year": "2017–2018",
+          "model": "Radeon Pro WX 8200",
+          "score": 6800,
+          "est": true
+        },
+        {
+          "arch": "Vega",
+          "year": "2017–2018",
+          "model": "Radeon Pro WX 9100",
+          "score": 7200,
+          "est": true
+        },
+        {
+          "arch": "Vega20",
+          "year": 2020,
+          "model": "Radeon Pro VII",
+          "score": 8776,
+          "est": false
+        },
+        {
+          "arch": "RDNA1",
+          "year": 2019,
+          "model": "Radeon Pro W5700",
+          "score": 8549,
+          "est": false
+        },
+        {
+          "arch": "RDNA2",
+          "year": 2021,
+          "model": "Radeon Pro W6600",
+          "score": 7993,
+          "est": false
+        },
+        {
+          "arch": "RDNA2",
+          "year": 2021,
+          "model": "Radeon Pro W6800",
+          "score": 15963,
+          "est": false
+        },
+        {
+          "arch": "RDNA3",
+          "year": 2023,
+          "model": "Radeon Pro W7600",
+          "score": 9904,
+          "est": false
+        },
+        {
+          "arch": "RDNA3",
+          "year": 2023,
+          "model": "Radeon Pro W7800",
+          "score": 17000,
+          "est": true
+        },
+        {
+          "arch": "RDNA3",
+          "year": 2023,
+          "model": "Radeon Pro W7900",
+          "score": 23197,
+          "est": false
+        }
+      ],
+      "footnote": "口径：同 NVIDIA 表。Radeon Pro W6800 另有功耗受限样本 12,136，本表取第三方汇总 15,963；W7800 的二手汇总 11,538 明显低于同芯 RX 7800 XT，未采用，按 W7900 的 CU 比例折算。"
+    },
+    {
+      "name": "专业显卡·Intel",
+      "title": "专业显卡 · Intel Arc Pro",
+      "subtitle": "Time Spy 显卡分 · 2022–2026",
+      "axis": "代际 / 架构",
+      "group": "INTEL ARC PRO",
+      "groupColor": "FF0A6CBF",
+      "after": "专业显卡·AMD",
+      "thresholds": [
+        16000,
+        8000,
+        4000
+      ],
+      "columns": [
+        "旗舰",
+        "高端",
+        "主流",
+        "入门"
+      ],
+      "colWidth": 18,
+      "models": [
+        {
+          "arch": "Alchemist",
+          "year": "2022–2023",
+          "model": "Arc Pro A40",
+          "score": 3300,
+          "est": true
+        },
+        {
+          "arch": "Alchemist",
+          "year": "2022–2023",
+          "model": "Arc Pro A50",
+          "score": 3800,
+          "est": true
+        },
+        {
+          "arch": "Alchemist",
+          "year": "2022–2023",
+          "model": "Arc Pro A60",
+          "score": 7434,
+          "est": false
+        },
+        {
+          "arch": "Battlemage",
+          "year": "2025–2026",
+          "model": "Arc Pro B50",
+          "score": 7900,
+          "est": true
+        },
+        {
+          "arch": "Battlemage",
+          "year": "2025–2026",
+          "model": "Arc Pro B60",
+          "score": 13113,
+          "est": false
+        },
+        {
+          "arch": "Battlemage",
+          "year": "2025–2026",
+          "model": "Arc Pro B65",
+          "score": 13400,
+          "est": true
+        },
+        {
+          "arch": "Battlemage",
+          "year": "2025–2026",
+          "model": "Arc Pro B65 Super",
+          "score": 15000,
+          "est": true
+        },
+        {
+          "arch": "Battlemage",
+          "year": "2025–2026",
+          "model": "Arc Pro B70",
+          "score": 19196,
+          "est": false
+        }
+      ],
+      "footnote": "口径：同其他专业显卡表。A40/A50 无权威单卡实测，按 A380 同芯片与功耗墙折算；B50 取多家实测中位；B65 / B65 Super 暂无第三方实测，按 B60 与频率折算；带 ~ 均为估算。"
+    },
+    {
+      "name": "服务器CPU·Intel",
+      "title": "服务器 CPU · Intel Xeon",
+      "subtitle": "Cinebench R23 多核 · 单路 · 2010–2024",
+      "axis": "代际 / 架构",
+      "group": "INTEL XEON",
+      "groupColor": "FF0A6CBF",
+      "after": "移动CPU·AMD",
+      "thresholds": [
+        70000,
+        40000,
+        18000
+      ],
+      "columns": [
+        "旗舰",
+        "高端",
+        "主流",
+        "入门"
+      ],
+      "colWidth": 18,
+      "maxPerCell": 4,
+      "models": [
+        {
+          "arch": "Xeon 6 (Granite Rapids / Sierra Forest)",
+          "year": "2024",
+          "model": "Xeon 6980P",
+          "score": 76617,
+          "est": false
+        },
+        {
+          "arch": "Xeon 6 (Granite Rapids / Sierra Forest)",
+          "year": "2024",
+          "model": "Xeon 6780E",
+          "score": 92516,
+          "est": false
+        },
+        {
+          "arch": "Emerald Rapids",
+          "year": "2023",
+          "model": "Xeon Platinum 8592+",
+          "score": 58000,
+          "est": true
+        },
+        {
+          "arch": "Sapphire Rapids",
+          "year": "2023",
+          "model": "Xeon Platinum 8490H",
+          "score": 55000,
+          "est": true
+        },
+        {
+          "arch": "Sapphire Rapids",
+          "year": "2023",
+          "model": "Xeon Platinum 8480+",
+          "score": 52000,
+          "est": true
+        },
+        {
+          "arch": "Sapphire Rapids",
+          "year": "2023",
+          "model": "Xeon Gold 6430",
+          "score": 36700,
+          "est": true
+        },
+        {
+          "arch": "Ice Lake-SP",
+          "year": "2021",
+          "model": "Xeon Platinum 8380",
+          "score": 45000,
+          "est": true
+        },
+        {
+          "arch": "Ice Lake-SP",
+          "year": "2021",
+          "model": "Xeon Gold 6338",
+          "score": 34000,
+          "est": true
+        },
+        {
+          "arch": "Cascade Lake-SP",
+          "year": "2019",
+          "model": "Xeon Platinum 8280",
+          "score": 30600,
+          "est": true
+        },
+        {
+          "arch": "Skylake-SP",
+          "year": "2017",
+          "model": "Xeon Platinum 8173M",
+          "score": 46739,
+          "est": true
+        },
+        {
+          "arch": "Skylake-SP",
+          "year": "2017",
+          "model": "Xeon Platinum 8180",
+          "score": 29800,
+          "est": true
+        },
+        {
+          "arch": "Skylake-SP",
+          "year": "2017",
+          "model": "Xeon Gold 6148",
+          "score": 20500,
+          "est": true
+        },
+        {
+          "arch": "Broadwell-EP",
+          "year": "2016",
+          "model": "Xeon E5-2699 v4",
+          "score": 18730,
+          "est": false
+        },
+        {
+          "arch": "Broadwell-EP",
+          "year": "2016",
+          "model": "Xeon E5-2680 v4",
+          "score": 11500,
+          "est": true
+        },
+        {
+          "arch": "Haswell-EP",
+          "year": "2014",
+          "model": "Xeon E5-2699 v3",
+          "score": 13800,
+          "est": true
+        },
+        {
+          "arch": "Haswell-EP",
+          "year": "2014",
+          "model": "Xeon E5-2686 v3",
+          "score": 8649,
+          "est": true
+        },
+        {
+          "arch": "Haswell-EP",
+          "year": "2014",
+          "model": "Xeon E5-1660 v3",
+          "score": 8915,
+          "est": true
+        },
+        {
+          "arch": "Ivy Bridge-EP",
+          "year": "2012",
+          "model": "Xeon E5-2697 v2",
+          "score": 5194,
+          "est": true
+        },
+        {
+          "arch": "Ivy Bridge-EP",
+          "year": "2012",
+          "model": "Xeon E5-2650L v2",
+          "score": 3038,
+          "est": true
+        },
+        {
+          "arch": "Sandy Bridge-EP",
+          "year": "2011",
+          "model": "Xeon E5-2690",
+          "score": 9549,
+          "est": true
+        },
+        {
+          "arch": "Sandy Bridge-EP",
+          "year": "2011",
+          "model": "Xeon E5-2667",
+          "score": 5866,
+          "est": true
+        },
+        {
+          "arch": "Xeon E3 (入门服务器)",
+          "year": "2012–2016",
+          "model": "Xeon E3-1230 v2",
+          "score": 4005,
+          "est": true
+        },
+        {
+          "arch": "Xeon E3 (入门服务器)",
+          "year": "2012–2016",
+          "model": "Xeon E3-1231 v3",
+          "score": 4198,
+          "est": true
+        },
+        {
+          "arch": "Xeon E3 (入门服务器)",
+          "year": "2012–2016",
+          "model": "Xeon E3-1285L v3",
+          "score": 3243,
+          "est": true
+        },
+        {
+          "arch": "Xeon E3 (入门服务器)",
+          "year": "2012–2016",
+          "model": "Xeon E3-1260L v5",
+          "score": 4745,
+          "est": true
+        },
+        {
+          "arch": "Xeon E3 (入门服务器)",
+          "year": "2012–2016",
+          "model": "Xeon E3-1230 v5",
+          "score": 3842,
+          "est": true
+        },
+        {
+          "arch": "Xeon E3 (入门服务器)",
+          "year": "2012–2016",
+          "model": "Xeon E3-1290 v2",
+          "score": 2870,
+          "est": true
+        },
+        {
+          "arch": "Westmere-EP",
+          "year": "2010",
+          "model": "Xeon X5680",
+          "score": 4212,
+          "est": true
+        },
+        {
+          "arch": "Westmere-EP",
+          "year": "2010",
+          "model": "Xeon X5690",
+          "score": 4495,
+          "est": true
+        }
+      ],
+      "footnote": "口径：Cinebench R23 多核，单路（1P）。列按绝对分切：≥70000 旗舰 / 40000–70000 高端 / 18000–40000 主流 / <18000 入门；带 ~ 为按同架构外推或双路÷1.9 的估算。E5 v3/v4 的 ES/QS 与魔改 X99 会明显高于官方口径；服务器分数跨实验室差异可达 ±15%，只用于档位排序。"
+    },
+    {
+      "name": "服务器CPU·AMD",
+      "title": "服务器 CPU · AMD EPYC",
+      "subtitle": "Cinebench R23 多核 · 单路 · 2011–2024",
+      "axis": "代际 / 架构",
+      "group": "AMD EPYC / OPTERON",
+      "groupColor": "FFB45309",
+      "after": "服务器CPU·Intel",
+      "thresholds": [
+        70000,
+        40000,
+        18000
+      ],
+      "columns": [
+        "旗舰",
+        "高端",
+        "主流",
+        "入门"
+      ],
+      "colWidth": 18,
+      "maxPerCell": 4,
+      "models": [
+        {
+          "arch": "EPYC Turin (Zen 5)",
+          "year": "2024",
+          "model": "EPYC 9755",
+          "score": 131846,
+          "est": false
+        },
+        {
+          "arch": "EPYC Turin (Zen 5)",
+          "year": "2024",
+          "model": "EPYC 9965",
+          "score": 110000,
+          "est": true
+        },
+        {
+          "arch": "EPYC Genoa-X / Bergamo / Siena",
+          "year": "2023",
+          "model": "EPYC 9684X",
+          "score": 93720,
+          "est": false
+        },
+        {
+          "arch": "EPYC Genoa-X / Bergamo / Siena",
+          "year": "2023",
+          "model": "EPYC 9754",
+          "score": 103876,
+          "est": false
+        },
+        {
+          "arch": "EPYC Genoa-X / Bergamo / Siena",
+          "year": "2023",
+          "model": "EPYC 8534P",
+          "score": 48000,
+          "est": true
+        },
+        {
+          "arch": "EPYC Genoa (Zen 4)",
+          "year": "2022–2023",
+          "model": "EPYC 9354",
+          "score": 37500,
+          "est": true
+        },
+        {
+          "arch": "EPYC Genoa (Zen 4)",
+          "year": "2022–2023",
+          "model": "EPYC 9654",
+          "score": 95000,
+          "est": true
+        },
+        {
+          "arch": "EPYC Genoa (Zen 4)",
+          "year": "2022–2023",
+          "model": "EPYC 9274F",
+          "score": 23051,
+          "est": true
+        },
+        {
+          "arch": "EPYC Genoa (Zen 4)",
+          "year": "2022–2023",
+          "model": "EPYC 9335",
+          "score": 23858,
+          "est": true
+        },
+        {
+          "arch": "EPYC Genoa (Zen 4)",
+          "year": "2022–2023",
+          "model": "EPYC 9474F",
+          "score": 23699,
+          "est": true
+        },
+        {
+          "arch": "EPYC Genoa (Zen 4)",
+          "year": "2022–2023",
+          "model": "EPYC 9375F",
+          "score": 25593,
+          "est": true
+        },
+        {
+          "arch": "EPYC Milan / Milan-X",
+          "year": "2021–2022",
+          "model": "EPYC 7763",
+          "score": 61455,
+          "est": false
+        },
+        {
+          "arch": "EPYC Milan / Milan-X",
+          "year": "2021–2022",
+          "model": "EPYC 7713",
+          "score": 54000,
+          "est": true
+        },
+        {
+          "arch": "EPYC Milan / Milan-X",
+          "year": "2021–2022",
+          "model": "EPYC 7773X",
+          "score": 57000,
+          "est": true
+        },
+        {
+          "arch": "EPYC Milan / Milan-X",
+          "year": "2021–2022",
+          "model": "EPYC 75F3",
+          "score": 16249,
+          "est": true
+        },
+        {
+          "arch": "EPYC Milan / Milan-X",
+          "year": "2021–2022",
+          "model": "EPYC 7J13",
+          "score": 13812,
+          "est": true
+        },
+        {
+          "arch": "EPYC Rome (Zen 2)",
+          "year": "2019",
+          "model": "EPYC 7R32",
+          "score": 100496,
+          "est": true
+        },
+        {
+          "arch": "EPYC Rome (Zen 2)",
+          "year": "2019",
+          "model": "EPYC 7B12",
+          "score": 129660,
+          "est": true
+        },
+        {
+          "arch": "EPYC Rome (Zen 2)",
+          "year": "2019",
+          "model": "EPYC 7742",
+          "score": 54063,
+          "est": false
+        },
+        {
+          "arch": "EPYC Rome (Zen 2)",
+          "year": "2019",
+          "model": "EPYC 7702P",
+          "score": 49035,
+          "est": false
+        },
+        {
+          "arch": "EPYC Naples (Zen)",
+          "year": "2017",
+          "model": "EPYC 7601",
+          "score": 29000,
+          "est": true
+        },
+        {
+          "arch": "EPYC Naples (Zen)",
+          "year": "2017",
+          "model": "EPYC 7551P",
+          "score": 25500,
+          "est": true
+        },
+        {
+          "arch": "Opteron Bulldozer / Piledriver",
+          "year": "2011–2014",
+          "model": "Opteron 6338P",
+          "score": 3800,
+          "est": true
+        },
+        {
+          "arch": "Opteron Bulldozer / Piledriver",
+          "year": "2011–2014",
+          "model": "Opteron 6386 SE",
+          "score": 3945,
+          "est": false
+        },
+        {
+          "arch": "Opteron Bulldozer / Piledriver",
+          "year": "2011–2014",
+          "model": "Opteron 6380",
+          "score": 3566,
+          "est": false
+        },
+        {
+          "arch": "Opteron Bulldozer / Piledriver",
+          "year": "2011–2014",
+          "model": "Opteron 6180 SE",
+          "score": 2944,
+          "est": false
+        },
+        {
+          "arch": "Opteron Bulldozer / Piledriver",
+          "year": "2011–2014",
+          "model": "Opteron 6238",
+          "score": 2704,
+          "est": false
+        }
+      ],
+      "footnote": "口径：Cinebench R23 多核，单路（1P）。列按绝对分切：≥70000 旗舰 / 40000–70000 高端 / 18000–40000 主流 / <18000 入门；带 ~ 为数据库值或按同架构折算的估算。R23 只支持 128 核/256 线程，双路与 192C/384T 会被截断，因此不采用「双路分÷2」。服务器分数跨实验室差异可达 ±15%，只用于档位排序。"
+    }
+  ],
+  "dropSheets": [
+    "桌面CPU·特邀嘉宾"
+  ],
+  "dropIntelPro": true
+}

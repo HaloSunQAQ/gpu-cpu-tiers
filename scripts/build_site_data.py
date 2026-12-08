@@ -13,13 +13,14 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent
-XLSX = ROOT / "CPU-GPU-SoC_代际档位表_v2.xlsx"
+XLSX = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "CPU-GPU-SoC_代际档位表_v2.xlsx"
 OUT = ROOT / "docs" / "data.js"
 PKG_OUT = ROOT / "lib" / "data.json"
 
@@ -48,7 +49,11 @@ SHEETS = {
     "移动GPU·Intel": ("gpu", "移动显卡", "Intel", "3DMark Time Spy Graphics"),
     "桌面CPU·Intel": ("cpu", "桌面 CPU", "Intel", "Cinebench R23 多核"),
     "桌面CPU·AMD": ("cpu", "桌面 CPU", "AMD", "Cinebench R23 多核"),
-    "桌面CPU·特邀嘉宾": ("cpu", "桌面 CPU", "特邀嘉宾", "Cinebench R23 多核"),
+    "服务器CPU·Intel": ("cpu", "服务器 CPU", "Intel", "Cinebench R23 多核（单路）"),
+    "服务器CPU·AMD": ("cpu", "服务器 CPU", "AMD", "Cinebench R23 多核（单路）"),
+    "专业显卡·NVIDIA": ("gpu", "专业显卡", "NVIDIA", "3DMark Time Spy Graphics"),
+    "专业显卡·AMD": ("gpu", "专业显卡", "AMD", "3DMark Time Spy Graphics"),
+    "专业显卡·Intel": ("gpu", "专业显卡", "Intel", "3DMark Time Spy Graphics"),
     "移动CPU·Intel": ("cpu", "移动 CPU", "Intel", "Cinebench R23 多核"),
     "移动CPU·AMD": ("cpu", "移动 CPU", "AMD", "Cinebench R23 多核"),
     "手机SoC·高通": ("cpu", "手机 SoC", "高通", "Geekbench 6 多核 ×0.95 → R23 等效"),
@@ -62,7 +67,7 @@ SHEETS = {
     "游戏机·掌机": ("gpu", "游戏机 / 掌机", "各平台", "同规格桌面硬件的 Time Spy 等效"),
 }
 
-DATA_START = {"游戏机·掌机": 7, "桌面CPU·特邀嘉宾": 7}  # 这两张表多一行组头
+DATA_START = {"游戏机·掌机": 7}  # 这张表多一行组头
 
 
 def rgb(cell) -> str:
