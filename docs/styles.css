@@ -92,6 +92,9 @@ a { color: var(--accent-ink); }
 }
 .lang-btn:hover { border-color: #b9c2d0; color: var(--ink); }
 .lang-icon { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.lang-word { font-weight: 600; letter-spacing: .01em; }
+.lang-caret { width: 10px; height: 10px; fill: none; stroke: currentColor; stroke-width: 2; opacity: .7; transition: transform .15s; }
+.lang-btn[aria-expanded="true"] .lang-caret { transform: rotate(180deg); }
 .lang-btn.is-busy { cursor: progress; opacity: .75; }
 .lang-btn.is-busy .lang-icon { animation: lang-spin 1s linear infinite; }
 @keyframes lang-spin { to { transform: rotate(360deg); } }

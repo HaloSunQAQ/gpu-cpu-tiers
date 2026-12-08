@@ -44,9 +44,8 @@
   var ATTRS = ['placeholder', 'aria-label', 'title', 'alt'];
 
   var btn = document.getElementById('lang-btn');
-  var label = document.getElementById('lang-label');
   var menu = document.getElementById('lang-menu');
-  if (!btn || !label || !menu) return;
+  if (!btn || !menu) return;
 
   function hasHan(s) { return HAN.test(s); }
 
@@ -266,7 +265,11 @@
     run();
   }
 
-  function updateLabel() { label.textContent = LANGS[current] || '中文'; }
+  function updateLabel() {
+    var name = LANGS[current] || '中文';
+    btn.setAttribute('aria-label', '切换语言（当前：' + name + '）');
+    btn.setAttribute('title', '切换语言（当前：' + name + '）');
+  }
 
   function markMenu() {
     var items = menu.querySelectorAll('[data-lang]');
