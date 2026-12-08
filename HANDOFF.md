@@ -38,7 +38,7 @@ gpu-cpu-tiers/
 ├─ LICENSE / LICENSE-DATA              ← 代码 MIT；整理数据 CC BY 4.0
 ├─ docs/                               ← GitHub Pages 站点（Pages 源：main /docs）
 │   ├─ index.html / styles.css / app.js
-│   ├─ data.js                         ← 脚本生成，勿手改（含 21 张表结构与 961 个条目）
+│   ├─ data.js                         ← 脚本生成，勿手改（含 21 张表结构与 963 个条目）
 │   └─ preview-*.png
 ├─ lib/                                ← npm 包
 │   ├─ index.js                        ← find / level / tierOf / format
@@ -81,6 +81,7 @@ CPU-GPU-SoC_代际档位表_v2.xlsx
 ## 六、怎么继续改
 
 ### 改内容（加芯片、修分数、调档位）
+> 2026-12 补 i5-14490F / i5-12490F 时是直接改 xlsx 的：openpyxl 往返已验证样式、合并、行高不变，`.univer` 没有同步。下次若从 `.univer` 导出，这两个型号会丢，记得先在 univer 里补上。
 1. 用 univer 类工具打开 `CPU-GPU-SoC_代际档位表_v2.univer`，别用 openpyxl 直接改 xlsx（版式会掉）。
 2. `univer_export` 到 `_export_tmp.xlsx`，再 `Move-Item -Force` 覆盖成品。
 3. `python scripts/build_site_data.py` → 同步 `docs/data.js` 与 `lib/data.json`。
@@ -162,6 +163,6 @@ CPU-GPU-SoC_代际档位表_v2.xlsx
 5. 用户纠正三：**手机厂商分开**（一家一张 sheet）。
 6. 用户纠正四：**「定位不从跑分来」** → 手机按厂商标定的产品线分列。
 7. 收尾：国产显卡矩阵、游戏机行序、说明页同步、README 重写。
-8. 2026-11-27：迁到 `项目助手\` 独立仓库；新增 GitHub Pages 查询站（961 条目可搜、给「相当于桌面什么水平」）、npm 包与 CLI、MIT/CC BY 双许可。原「做成 DSH 插件」是用户口误，实际需求是静态查询页。
+8. 2026-11-27：迁到 `项目助手\` 独立仓库；新增 GitHub Pages 查询站（963 条目可搜、给「相当于桌面什么水平」）、npm 包与 CLI、MIT/CC BY 双许可。原「做成 DSH 插件」是用户口误，实际需求是静态查询页。
 
 一句话总结给下一个人：**这张表的价值不在分数多准，而在「同一把尺子 + 同一套版式 + 每张表只看一家」——任何改动都不要破坏这三条。**
