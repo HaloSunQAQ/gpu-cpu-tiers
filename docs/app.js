@@ -114,6 +114,9 @@
   /* ---------- 状态 ---------- */
   var state = { view: 'search', q: '', platform: '全部', sheetId: null };
 
+  var PLATFORM_LABELS = { '移动 CPU': '移动端 CPU' };
+  function platformName(p) { return PLATFORM_LABELS[p] || p; }
+
   var platforms = [];
   D.entries.forEach(function (e) {
     if (platforms.indexOf(e.platform) < 0) platforms.push(e.platform);
@@ -140,6 +143,9 @@
 
   function syncURL() {
     var p = new URLSearchParams();
+    // 保留语言参数，站点其他状态变化时不要把它冲掉
+    var lang = new URLSearchParams(location.search).get('lang');
+    if (lang) p.set('lang', lang);
     if (state.view !== 'search') p.set('view', state.view);
     if (state.q) p.set('q', state.q);
     if (state.platform !== '全部') p.set('p', state.platform);
@@ -193,7 +199,7 @@
     var html = '<button type="button" class="chip' + (state.platform === '全部' ? ' is-active' : '') + '" data-p="全部">全部<span class="n">' + total + '</span></button>';
     platforms.forEach(function (p) {
       var n = D.entries.filter(function (e) { return e.platform === p; }).length;
-      html += '<button type="button" class="chip' + (state.platform === p ? ' is-active' : '') + '" data-p="' + esc(p) + '">' + esc(p) + '<span class="n">' + n + '</span></button>';
+      html += '<button type="button" class="chip' + (state.platform === p ? ' is-active' : '') + '" data-p="' + esc(p) + '">' + esc(platformName(p)) + '<span class="n">' + n + '</span></button>';
     });
     box.innerHTML = html;
   }
@@ -203,7 +209,7 @@
     var color = tier != null ? D.tiers[tier].color : '#d0d5dd';
     var pillStyle = 'style="background:' + color + ';color:' + (isLight(color) ? '#101828' : '#fff') + '"';
     var unit = e.ruler === 'cpu' ? 'R23' : 'TS';
-    var badges = '<span class="badge">' + esc(e.platform) + '</span>';
+    var badges = '<span class="badge">' + esc(platformName(e.platform)) + '</span>';
     if (e.est) badges += '<span class="badge est">估算</span>';
     if (e.best == null) badges += '<span class="badge none">无基准分</span>';
 
@@ -235,7 +241,7 @@
 
     var rank = rankMap.get(e);
     var ctx = '<ul class="ctx-list">' +
-      '<li><span>类别</span><b>' + esc(e.platform) + ' · ' + esc(e.vendor) + '</b></li>' +
+      '<li><span>类别</span><b>' + esc(platformName(e.platform)) + ' · ' + esc(e.vendor) + '</b></li>' +
       '<li><span>所属表</span><b>' + esc(e.sheet) + '</b></li>' +
       (e.row ? '<li><span>代际行</span><b>' + esc(e.row) + (e.rowSub ? '（' + esc(e.rowSub) + '）' : '') + '</b></li>' : '') +
       (e.col ? '<li><span>档位列</span><b>' + esc(e.col) + '</b></li>' : '') +
@@ -253,7 +259,7 @@
         '</div>' +
         '<p class="level"><span class="lead">水平</span><span>' + levelHTML(e) + '</span></p>' +
       '</div>' +
-      '<div class="card-foot"><span class="where">' + where + '</span><button type="button" data-act="table">在档位表中查看</button></div>' +
+      '<div class="card-foot"><span class="where">' + where + '</span><button type="button" data-act="table">在分档表中查看</button></div>' +
       '<div class="card-detail"><div class="detail-grid">' + variantBlock + '<div><p class="detail-label">上下文</p>' + ctx + '</div></div></div>' +
       '</article>';
   }
@@ -310,7 +316,7 @@
       '<div class="scale-bars">' + D.tiers.map(function (t) {
         return '<div class="' + (isLight(t.color) ? 'light' : '') + '" style="background:' + t.color + '">' + esc(tierRange(t)) + '</div>';
       }).join('') + '</div>' +
-      '<p class="scale-note">红色只代表绝对分 ≥32000，不表示「本表第一」。手机折算后天花板约 14160，所以手机表不会出现橙、红。</p></section>';
+      '<p class="scale-note">红色只代表绝对分 ≥32000，不表示「本表第一」。手机折算后天花板约 14160，所以手机 SoC 不会出现橙、红。</p></section>';
 
     var quickItems = [
       { q: 'i9-14900K', tag: '桌面 CPU', note: 'Intel 14 代' },
@@ -318,7 +324,7 @@
       { q: '骁龙 8 Elite', tag: '手机 SoC', note: '高通 2024–2026' },
       { q: 'Switch 2', tag: '掌机', note: 'Nintendo 2025' }
     ];
-    var quick = '<section><h2>先看几个</h2><div class="quick">' + quickItems.map(function (it) {
+    var quick = '<section><h2>快速示例</h2><div class="quick">' + quickItems.map(function (it) {
       return '<button type="button" class="quick-card" data-q="' + esc(it.q) + '"><small>' + esc(it.tag) + '</small><strong>' + esc(it.q) + '</strong><em>' + esc(it.note) + '</em></button>';
     }).join('') + '</div></section>';
 
@@ -340,7 +346,7 @@
     { label: '桌面显卡', sheets: ['桌面GPU·NVIDIA', '桌面GPU·AMD', '桌面GPU·Intel', '桌面GPU·国产'] },
     { label: '移动显卡', sheets: ['移动GPU·NVIDIA', '移动GPU·AMD', '移动GPU·Intel'] },
     { label: '桌面 CPU', sheets: ['桌面CPU·Intel', '桌面CPU·AMD', '桌面CPU·特邀嘉宾'] },
-    { label: '移动 CPU', sheets: ['移动CPU·Intel', '移动CPU·AMD'] },
+    { label: '移动端 CPU', sheets: ['移动CPU·Intel', '移动CPU·AMD'] },
     { label: '手机 SoC', sheets: ['手机SoC·高通', '手机SoC·联发科', '手机SoC·苹果', '手机SoC·华为', '手机SoC·三星', '手机SoC·紫光展锐', '手机SoC·谷歌', '手机SoC·小米'] },
     { label: '游戏机 / 掌机', sheets: ['游戏机·掌机'] }
   ];
@@ -458,9 +464,9 @@
     }).join('');
 
     about.innerHTML =
-      '<h1>口径与来源</h1>' +
+      '<h1>方法与来源</h1>' +
       '<p style="margin-top:10px">这个页面不重新发明分数，只是把仓库里那张 xlsx 的 22 张表读出来，让你能按型号直接查。表怎么排、分怎么折算，全部以表格和 <code>README.md</code> 为准。</p>' +
-      '<h2>五条不能破的口径</h2><div class="rules">' + rules.map(function (r, i) {
+      '<h2>五条不能破的规则</h2><div class="rules">' + rules.map(function (r, i) {
         return '<div><b>' + (i + 1) + '</b><p>' + esc(r) + '</p></div>';
       }).join('') + '</div>' +
       '<h2>色标</h2><table class="variant-table" style="max-width:420px"><thead><tr><th>档位</th><th>绝对分</th></tr></thead><tbody>' + scaleRows + '</tbody></table>' +

@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
@@ -19,11 +19,27 @@
       <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
       <span class="brand-text">处理器档位表<small>显卡 · CPU · SoC</small></span>
     </a>
-    <nav class="tabs" aria-label="主导航">
-      <button type="button" class="tab is-active" data-view="search">查询</button>
-      <button type="button" class="tab" data-view="tables">档位表</button>
-      <button type="button" class="tab" data-view="about">口径与来源</button>
-    </nav>
+    <div class="topbar-actions">
+      <nav class="tabs" aria-label="主导航">
+        <button type="button" class="tab is-active" data-view="search">搜索</button>
+        <button type="button" class="tab" data-view="tables">分档表</button>
+        <button type="button" class="tab" data-view="about">方法与来源</button>
+      </nav>
+      <div class="lang" id="lang">
+        <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" title="翻译此页">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="lang-icon"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.6 2.7 4 5.8 4 9s-1.4 6.3-4 9c-2.6-2.7-4-5.8-4-9s1.4-6.3 4-9z"></path></svg>
+          <span id="lang-label">中文</span>
+        </button>
+        <div class="lang-menu" id="lang-menu" role="menu" data-no-i18n hidden>
+          <button type="button" role="menuitemradio" data-lang="zh-Hans" aria-checked="true">中文<span>原文</span></button>
+          <button type="button" role="menuitemradio" data-lang="en" aria-checked="false">English<span>English</span></button>
+          <button type="button" role="menuitemradio" data-lang="ja" aria-checked="false">日本語<span>日本語</span></button>
+          <button type="button" role="menuitemradio" data-lang="ko" aria-checked="false">한국어<span>한국어</span></button>
+          <button type="button" role="menuitemradio" data-lang="zh-Hant" aria-checked="false">繁體中文<span>繁體中文</span></button>
+          <p class="lang-note">由 Microsoft 翻译提供，页面文字会发送至微软。</p>
+        </div>
+      </div>
+    </div>
   </div>
   <div class="tier-strip" aria-hidden="true">
     <i style="background:#1976D2"></i><i style="background:#4FC3F7"></i><i style="background:#4DB6AC"></i><i style="background:#9CCC65"></i><i style="background:#FDD835"></i><i style="background:#EF6C00"></i><i style="background:#C62828"></i>
@@ -42,7 +58,7 @@
         <input id="q" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false"
                placeholder="i9-14900K、RTX 5070 Ti、骁龙 8 Elite、Switch 2…" aria-label="搜索处理器型号">
         <button type="button" class="clear" id="clear" hidden aria-label="清空">×</button>
-        <button type="submit" class="go">查询</button>
+        <button type="submit" class="go">搜索</button>
       </form>
 
       <div class="filters" id="filters" role="group" aria-label="按平台筛选"></div>
@@ -83,5 +99,6 @@
 
 <script src="data.js"></script>
 <script src="app.js"></script>
+<script src="i18n.js"></script>
 </body>
 </html>
