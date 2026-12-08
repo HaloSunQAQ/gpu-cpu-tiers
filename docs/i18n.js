@@ -14,6 +14,14 @@
   var STORE_KEY = 'tiers-lang';
   var current = localStorage.getItem(STORE_KEY) || 'zh-Hans';
   if (!LANGS[current]) current = 'zh-Hans';
+
+  // 默认先走微软；失败后本页切到 Google。?mt=google / ?mt=edge 可强制指定
+  var mtProvider = 'edge';
+  var fallbackNotified = false;
+  try {
+    var mt = new URLSearchParams(location.search).get('mt');
+    if (mt === 'google' || mt === 'edge') mtProvider = mt;
+  } catch (e) { /* ignore */ }
   try {
     var qLang = new URLSearchParams(location.search).get('lang');
     if (qLang && LANGS[qLang]) current = qLang;
@@ -90,19 +98,71 @@
     return out;
   }
 
-  function translateBatch(texts) {
+  function translateEdge(texts) {
     return fetch(ENDPOINT + encodeURIComponent(current) + '&isEnterpriseClient=false', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify(texts)
     }).then(function (res) {
-      if (!res.ok) throw new Error('HTTP ' + res.status);
+      if (!res.ok) throw new Error('edge HTTP ' + res.status);
       return res.json();
     }).then(function (data) {
-      if (!Array.isArray(data) || data.length !== texts.length) throw new Error('bad response');
+      if (!Array.isArray(data) || data.length !== texts.length) throw new Error('edge bad response');
       return data.map(function (item) {
         return item && item.translations && item.translations[0] ? item.translations[0].text : null;
       });
+    });
+  }
+
+  var GOOGLE_LANG = { 'zh-Hans': 'zh-CN', 'zh-Hant': 'zh-TW', en: 'en', ja: 'ja', ko: 'ko' };
+
+  function parseGoogle(data) {
+    if (!Array.isArray(data) || !Array.isArray(data[0])) throw new Error('google bad response');
+    var out = '';
+    for (var i = 0; i < data[0].length; i++) {
+      var seg = data[0][i];
+      if (Array.isArray(seg) && typeof seg[0] === 'string') out += seg[0];
+    }
+    if (!out) throw new Error('google empty response');
+    return out;
+  }
+
+  function translateGoogleOne(text) {
+    var tl = GOOGLE_LANG[current] || current;
+    var url = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=zh-CN' +
+      '&tl=' + encodeURIComponent(tl) + '&dt=t&q=' + encodeURIComponent(text);
+    return fetch(url).then(function (res) {
+      if (!res.ok) throw new Error('google HTTP ' + res.status);
+      return res.json();
+    }).then(parseGoogle);
+  }
+
+  function translateGoogle(texts) {
+    var out = new Array(texts.length);
+    var next = 0;
+    function worker() {
+      if (next >= texts.length) return Promise.resolve();
+      var idx = next++;
+      return translateGoogleOne(texts[idx]).then(function (text) {
+        out[idx] = text;
+        return worker();
+      });
+    }
+    var workers = [];
+    for (var i = 0; i < Math.min(4, texts.length); i++) workers.push(worker());
+    return Promise.all(workers).then(function () { return out; });
+  }
+
+  function translateBatch(texts) {
+    if (mtProvider === 'google') return translateGoogle(texts);
+    return translateEdge(texts).catch(function (err) {
+      // 微软拒绝/限流/网络失败：本页后续全部改走 Google，并提示一次
+      mtProvider = 'google';
+      if (!fallbackNotified) {
+        fallbackNotified = true;
+        toast('微软翻译不可用，已改用 Google 翻译');
+      }
+      return translateGoogle(texts).catch(function () { throw err; });
     });
   }
 

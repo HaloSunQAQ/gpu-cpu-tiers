@@ -95,7 +95,7 @@ CPU-GPU-SoC_代际档位表_v2.xlsx
 
 ### 改站点
 - 只改 `docs/*.html/css/js`，不需要构建；本地预览 `python -m http.server -d docs 8811`。
-- **多语言是运行时翻译**：`docs/i18n.js` 把含中文的文本节点批量发给 Edge 的免 key 翻译接口，切回「中文」即恢复；不生成译文文件。接口属于非官方通道，失效时按钮会提示并回退中文。`?lang=en` 可直接分享英文页，`app.js` 的 `syncURL()` 负责保留这个参数。
+- **多语言是运行时翻译**：`docs/i18n.js` 把含中文的文本节点批量发给 Edge 的免 key 翻译接口，切回「中文」即恢复；不生成译文文件。先走微软，失败自动切 Google（`?mt=google` 可强制走 Google）；两个接口都失效时提示并回退中文。`?lang=en` 可直接分享英文页，`app.js` 的 `syncURL()` 负责保留这个参数。
 - 不要手改 `docs/data.js`，下次生成会覆盖。
 
 ### 改 npm 包
