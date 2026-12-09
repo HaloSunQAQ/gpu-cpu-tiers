@@ -132,7 +132,7 @@
   D.entries.forEach(function (e) {
     if (platforms.indexOf(e.platform) < 0) platforms.push(e.platform);
   });
-  var ORDER = ['桌面 CPU', '服务器 CPU', '移动 CPU', '手机 SoC', '桌面显卡', '专业显卡', '移动显卡', '游戏机 / 掌机'];
+  var ORDER = ['桌面 CPU', '服务器 CPU', '移动 CPU', '手机 SoC', '桌面显卡', '专业显卡', '计算卡', '移动显卡', '游戏机 / 掌机'];
   platforms.sort(function (a, b) {
     var ia = ORDER.indexOf(a), ib = ORDER.indexOf(b);
     return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
@@ -340,7 +340,7 @@
     }).join('') + '</div></section>';
 
     var stats = '<section class="scale"><h2>这里有什么</h2><p class="scale-note" style="font-size:13.5px;line-height:1.8;margin-top:8px">' +
-      '25 张按厂商/平台拆开的档位矩阵，覆盖 2000 年至今的桌面 CPU、2000 年至今的显卡（移动端 2001 起）、2014 年至今的手机 SoC，以及游戏机 / 掌机。' +
+      '29 张按厂商/平台拆开的档位矩阵，覆盖 2000 年至今的桌面 CPU、2000 年至今的显卡（移动端 2001 起）、2014 年至今的手机 SoC，以及游戏机 / 掌机。' +
       '每张表行 = 代际（由上到下由新到旧），列 = 档位（由左到右由强到弱），左上角永远是这家厂商最新 + 最强的一颗。</p></section>';
 
     $('#welcome').innerHTML = scale + quick + stats;
@@ -356,6 +356,7 @@
   var GROUPS = [
     { label: '桌面显卡', sheets: ['桌面GPU·NVIDIA', '桌面GPU·AMD', '桌面GPU·Intel', '桌面GPU·国产'] },
     { label: '专业显卡', sheets: ['专业显卡·NVIDIA', '专业显卡·AMD', '专业显卡·Intel'] },
+    { label: '计算卡', sheets: ['计算卡·NVIDIA', '计算卡·AMD', '计算卡·Intel'] },
     { label: '移动显卡', sheets: ['移动GPU·NVIDIA', '移动GPU·AMD', '移动GPU·Intel'] },
     { label: '桌面 CPU', sheets: ['桌面CPU·Intel', '桌面CPU·AMD'] },
     { label: '服务器 CPU', sheets: ['服务器CPU·Intel', '服务器CPU·AMD'] },
@@ -486,7 +487,7 @@
       '<p style="margin-top:10px;font-size:13.5px;color:var(--muted)">CPU 用 Cinebench R23 多核，显卡用 3DMark Time Spy；手机 SoC 是 Geekbench 6 多核 ×0.95 的 R23 等效分，游戏机是等效 Time Spy。</p>' +
       '<h2>表格自己的说明页</h2><div class="note-list">' + notes + '</div>' +
       '<h2>数据与文件</h2>' +
-      '<ul><li><code>CPU-GPU-SoC_代际档位表_v2.xlsx</code>：成品，25 张数据表 + 说明。</li>' +
+      '<ul><li><code>CPU-GPU-SoC_代际档位表_v2.xlsx</code>：成品，29 张数据表 + 说明。</li>' +
       '<li><code>data/soc.csv</code>、<code>data/console.csv</code>、<code>data/gpu_intel_cn.csv</code>：原始分与来源。</li>' +
       '<li><code>docs/build_site_data.py</code>（在 <code>scripts/</code> 下）：从 xlsx 生成这个页面的 <code>data.js</code>。</li></ul>' +
       '<div class="callout">分数是公开实测的整理与折算，用来判断「代际 / 档位」，不是精确性能对比。带「估算」标记的值误差可达 ±20–100%，只用于判断落点。</div>' +

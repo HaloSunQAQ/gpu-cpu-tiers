@@ -38,7 +38,7 @@ gpu-cpu-tiers/
 ├─ LICENSE / LICENSE-DATA              ← 代码 MIT；整理数据 CC BY 4.0
 ├─ docs/                               ← GitHub Pages 站点（Pages 源：main /docs）
 │   ├─ index.html / styles.css / app.js
-│   ├─ data.js                         ← 脚本生成，勿手改（含 25 张表结构与 1185 个条目）
+│   ├─ data.js                         ← 脚本生成，勿手改（含 29 张表结构与 1249 个条目）
 │   └─ preview-*.png
 ├─ lib/                                ← npm 包
 │   ├─ index.js                        ← find / level / tierOf / format
@@ -166,6 +166,6 @@ CPU-GPU-SoC_代际档位表_v2.xlsx
 5. 用户纠正三：**手机厂商分开**（一家一张 sheet）。
 6. 用户纠正四：**「定位不从跑分来」** → 手机按厂商标定的产品线分列。
 7. 收尾：国产显卡矩阵、游戏机行序、说明页同步、README 重写。
-8. 2026-11-27：迁到 `项目助手\` 独立仓库；新增 GitHub Pages 查询站（1185 条目可搜、给「相当于桌面什么水平」）、npm 包与 CLI、MIT/CC BY 双许可。原「做成 DSH 插件」是用户口误，实际需求是静态查询页。
+8. 2026-11-27：迁到 `项目助手\` 独立仓库；新增 GitHub Pages 查询站（1249 条目可搜、给「相当于桌面什么水平」）、npm 包与 CLI、MIT/CC BY 双许可。原「做成 DSH 插件」是用户口误，实际需求是静态查询页。
 
 一句话总结给下一个人：**这张表的价值不在分数多准，而在「同一把尺子 + 同一套版式 + 每张表只看一家」——任何改动都不要破坏这三条。**

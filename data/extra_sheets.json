@@ -1536,6 +1536,562 @@
       ],
       "footnote": "口径：Cinebench R23 多核，单路（1P）。列按绝对分切：≥70000 旗舰 / 40000–70000 高端 / 18000–40000 主流 / <18000 入门；带 ~ 为按每核·GHz 系数外推的估算。既有 Opteron 行沿用 PassMark÷2 口径，比真实 R23 低约 20–25%，新补型号为保持排序一致沿用同口径；R23 有 128 核/256 线程上限，不采用双路分÷2。列是本表内定位，颜色是绝对档位。",
       "replace": true
+    },
+    {
+      "name": "计算卡·NVIDIA",
+      "title": "计算卡 · NVIDIA Tesla / Data Center",
+      "subtitle": "Time Spy 显卡分 · 2012–2026",
+      "axis": "代际 / 架构",
+      "group": "NVIDIA TESLA / DATA CENTER",
+      "groupColor": "FF5E8F00",
+      "after": "专业显卡·Intel",
+      "thresholds": [
+        16000,
+        8000,
+        4000
+      ],
+      "columns": [
+        "旗舰",
+        "高端",
+        "主流",
+        "入门",
+        "无 Time Spy 成绩"
+      ],
+      "unscored": true,
+      "maxPerCell": 8,
+      "replace": true,
+      "models": [
+        {
+          "arch": "Kepler (Tesla K)",
+          "year": 2012,
+          "model": "Tesla K10",
+          "score": 2700,
+          "est": true
+        },
+        {
+          "arch": "Kepler (Tesla K)",
+          "year": 2012,
+          "model": "Tesla K20",
+          "score": 3500,
+          "est": true
+        },
+        {
+          "arch": "Kepler (Tesla K)",
+          "year": 2012,
+          "model": "Tesla K20X",
+          "score": 4100,
+          "est": true
+        },
+        {
+          "arch": "Kepler (Tesla K)",
+          "year": 2013,
+          "model": "Tesla K40",
+          "score": 4200,
+          "est": true
+        },
+        {
+          "arch": "Kepler (Tesla K)",
+          "year": 2014,
+          "model": "Tesla K80",
+          "score": 4000,
+          "est": true
+        },
+        {
+          "arch": "Maxwell (Tesla M)",
+          "year": 2015,
+          "model": "Tesla M4",
+          "score": 1900,
+          "est": true
+        },
+        {
+          "arch": "Maxwell (Tesla M)",
+          "year": 2015,
+          "model": "Tesla M6",
+          "score": 3008,
+          "est": false
+        },
+        {
+          "arch": "Maxwell (Tesla M)",
+          "year": 2016,
+          "model": "Tesla M10",
+          "score": 1500,
+          "est": true
+        },
+        {
+          "arch": "Maxwell (Tesla M)",
+          "year": 2015,
+          "model": "Tesla M40",
+          "score": 5323,
+          "est": false
+        },
+        {
+          "arch": "Maxwell (Tesla M)",
+          "year": 2015,
+          "model": "Tesla M60",
+          "score": 3661,
+          "est": false
+        },
+        {
+          "arch": "Pascal (Tesla P)",
+          "year": 2016,
+          "model": "Tesla P4",
+          "score": 4527,
+          "est": false
+        },
+        {
+          "arch": "Pascal (Tesla P)",
+          "year": 2017,
+          "model": "Tesla P6",
+          "score": 4600,
+          "est": true
+        },
+        {
+          "arch": "Pascal (Tesla P)",
+          "year": 2016,
+          "model": "Tesla P40",
+          "score": 8079,
+          "est": false
+        },
+        {
+          "arch": "Pascal (Tesla P)",
+          "year": 2016,
+          "model": "Tesla P100 PCIe 16GB",
+          "score": 7085,
+          "est": false
+        },
+        {
+          "arch": "Volta (Tesla V)",
+          "year": 2017,
+          "model": "Tesla V100 16GB",
+          "score": 13866,
+          "est": false
+        },
+        {
+          "arch": "Turing (Tesla T)",
+          "year": 2018,
+          "model": "Tesla T4",
+          "score": 5569,
+          "est": false
+        },
+        {
+          "arch": "Ampere (A-series)",
+          "year": 2021,
+          "model": "A2",
+          "score": 3200,
+          "est": true
+        },
+        {
+          "arch": "Ampere (A-series)",
+          "year": 2021,
+          "model": "A10",
+          "score": 12500,
+          "est": true
+        },
+        {
+          "arch": "Ampere (A-series)",
+          "year": 2021,
+          "model": "A16",
+          "score": 3100,
+          "est": true
+        },
+        {
+          "arch": "Ampere (A-series)",
+          "year": 2021,
+          "model": "A30",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ampere (A-series)",
+          "year": 2020,
+          "model": "A40",
+          "score": 18000,
+          "est": true
+        },
+        {
+          "arch": "Ampere (A-series)",
+          "year": 2020,
+          "model": "A100 PCIe 80GB",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ampere (A-series)",
+          "year": 2021,
+          "model": "A800 80GB",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ada (L-series)",
+          "year": 2023,
+          "model": "L4",
+          "score": 11700,
+          "est": false
+        },
+        {
+          "arch": "Ada (L-series)",
+          "year": 2022,
+          "model": "L40",
+          "score": 30000,
+          "est": true
+        },
+        {
+          "arch": "Ada (L-series)",
+          "year": 2023,
+          "model": "L40S",
+          "score": 31000,
+          "est": true
+        },
+        {
+          "arch": "Hopper",
+          "year": 2022,
+          "model": "H100",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Hopper",
+          "year": 2024,
+          "model": "H200",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Blackwell",
+          "year": 2024,
+          "model": "B200",
+          "score": null,
+          "est": false
+        }
+      ],
+      "footnote": "口径：3DMark Time Spy Graphics。Tesla/Data Center 卡多数没有显示输出，A30/A100/A800/H100/H200/B200 在 TCC 模式下 3DMark 无法识别，统一放「无 Time Spy 成绩」列；带 ~ 为按同芯片/同功耗折算的估算。二手市场常见 P40/P4/P100/V100，显存与功耗比跑分更影响用途。列是本表内定位，颜色是绝对分档。"
+    },
+    {
+      "name": "计算卡·AMD",
+      "title": "计算卡 · AMD Instinct",
+      "subtitle": "Time Spy 显卡分 · 2015–2026",
+      "axis": "代际 / 架构",
+      "group": "AMD INSTINCT",
+      "groupColor": "FFB45309",
+      "after": "计算卡·NVIDIA",
+      "thresholds": [
+        16000,
+        8000,
+        4000
+      ],
+      "columns": [
+        "旗舰",
+        "高端",
+        "主流",
+        "入门",
+        "无 Time Spy 成绩"
+      ],
+      "unscored": true,
+      "maxPerCell": 8,
+      "replace": true,
+      "models": [
+        {
+          "arch": "GCN (FirePro S)",
+          "year": 2012,
+          "model": "FirePro S7000",
+          "score": 1850,
+          "est": true
+        },
+        {
+          "arch": "GCN (FirePro S)",
+          "year": 2012,
+          "model": "FirePro S10000",
+          "score": 2300,
+          "est": true
+        },
+        {
+          "arch": "GCN (FirePro S)",
+          "year": 2014,
+          "model": "FirePro S9150",
+          "score": 3300,
+          "est": true
+        },
+        {
+          "arch": "Vega (MI6–MI60)",
+          "year": 2016,
+          "model": "Radeon Instinct MI6",
+          "score": 3900,
+          "est": true
+        },
+        {
+          "arch": "Vega (MI6–MI60)",
+          "year": 2016,
+          "model": "Radeon Instinct MI8",
+          "score": 4700,
+          "est": true
+        },
+        {
+          "arch": "Vega (MI6–MI60)",
+          "year": 2017,
+          "model": "Radeon Instinct MI25",
+          "score": 7200,
+          "est": true
+        },
+        {
+          "arch": "Vega (MI6–MI60)",
+          "year": 2018,
+          "model": "Radeon Instinct MI50",
+          "score": 8900,
+          "est": true
+        },
+        {
+          "arch": "Vega (MI6–MI60)",
+          "year": 2018,
+          "model": "Radeon Instinct MI60",
+          "score": 9800,
+          "est": true
+        },
+        {
+          "arch": "CDNA1 (MI100)",
+          "year": 2020,
+          "model": "Instinct MI100",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "CDNA2 (MI200)",
+          "year": 2022,
+          "model": "Instinct MI210",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "CDNA2 (MI200)",
+          "year": 2022,
+          "model": "Instinct MI250X",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "CDNA3 (MI300)",
+          "year": 2023,
+          "model": "Instinct MI300A",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "CDNA3 (MI300)",
+          "year": 2023,
+          "model": "Instinct MI300X",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "CDNA3 (MI300)",
+          "year": 2024,
+          "model": "Instinct MI325X",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "CDNA4 (MI350)",
+          "year": 2025,
+          "model": "Instinct MI350X",
+          "score": null,
+          "est": false
+        }
+      ],
+      "footnote": "口径：同 NVIDIA 计算卡表。MI100 及之后的 CDNA 卡没有 Windows 驱动/显示输出，3DMark 跑不了，放「无 Time Spy 成绩」列；MI6/MI8 的 arch 沿用 GCN/Vega 归档，note 已注明真实核心。二手 MI50/MI60 常见于本地 AI。"
+    },
+    {
+      "name": "计算卡·Intel",
+      "title": "计算卡 · Intel Data Center GPU",
+      "subtitle": "Time Spy 显卡分 · 2020–2026",
+      "axis": "代际 / 架构",
+      "group": "INTEL DATA CENTER GPU",
+      "groupColor": "FF0A6CBF",
+      "after": "计算卡·AMD",
+      "thresholds": [
+        16000,
+        8000,
+        4000
+      ],
+      "columns": [
+        "旗舰",
+        "高端",
+        "主流",
+        "入门",
+        "无 Time Spy 成绩"
+      ],
+      "unscored": true,
+      "maxPerCell": 8,
+      "replace": true,
+      "models": [
+        {
+          "arch": "Xe-LP (Server GPU SG1)",
+          "year": 2020,
+          "model": "Server GPU SG1 / H3C XG310",
+          "score": 1400,
+          "est": true
+        },
+        {
+          "arch": "Xe-HPG (Flex)",
+          "year": 2022,
+          "model": "Data Center GPU Flex 140",
+          "score": 3600,
+          "est": true
+        },
+        {
+          "arch": "Xe-HPG (Flex)",
+          "year": 2022,
+          "model": "Data Center GPU Flex 170",
+          "score": 10056,
+          "est": false
+        },
+        {
+          "arch": "Xe-HPC / Ponte Vecchio",
+          "year": 2023,
+          "model": "Data Center GPU Max 1100",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Xe-HPC / Ponte Vecchio",
+          "year": 2023,
+          "model": "Data Center GPU Max 1350",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Xe-HPC / Ponte Vecchio",
+          "year": 2023,
+          "model": "Data Center GPU Max 1550",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Xe-HPG (Flex)",
+          "year": 2024,
+          "model": "Data Center GPU Flex 170V",
+          "score": 10056,
+          "est": true
+        },
+        {
+          "arch": "Xe3P (Crescent Island)",
+          "year": 2026,
+          "model": "D-Series GPU（Crescent Island）",
+          "score": null,
+          "est": false
+        }
+      ],
+      "footnote": "口径：同其他计算卡表。Flex 170 的 10,056 为 Intel 官方实测；Ponte Vecchio（Max 1100/1350/1550）与 D-Series 无光栅/无显示输出，放「无 Time Spy 成绩」列。"
+    },
+    {
+      "name": "计算卡·华为",
+      "title": "计算卡 · 华为昇腾",
+      "subtitle": "Time Spy 显卡分 · 2018–2026",
+      "axis": "代际 / 架构",
+      "group": "HUAWEI ASCEND",
+      "groupColor": "FFC62828",
+      "after": "计算卡·Intel",
+      "thresholds": [
+        16000,
+        8000,
+        4000
+      ],
+      "columns": [
+        "旗舰",
+        "高端",
+        "主流",
+        "入门",
+        "无 Time Spy 成绩"
+      ],
+      "unscored": true,
+      "maxPerCell": 8,
+      "replace": true,
+      "models": [
+        {
+          "arch": "Ascend 310 (2018–2021)",
+          "year": 2018,
+          "model": "Atlas 200 AI 加速模块（型号 3000）",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 310 (2018–2021)",
+          "year": 2018,
+          "model": "Atlas 300 推理卡（型号 3000）",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 310 (2018–2021)",
+          "year": 2019,
+          "model": "Atlas 300I 推理卡（型号 3000/3010）",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 910 (2019–2024)",
+          "year": 2019,
+          "model": "Atlas 300T 训练卡（型号 9000）",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 310P (2021–2023)",
+          "year": 2021,
+          "model": "Atlas 300I Pro 推理卡",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 310P (2021–2023)",
+          "year": 2021,
+          "model": "Atlas 300V 视频解析卡",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 310P (2021–2023)",
+          "year": 2022,
+          "model": "Atlas 300I Duo 推理卡",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 910B (2023–2025)",
+          "year": 2023,
+          "model": "Atlas 300T A2 训练卡（910B4）",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 910B (2023–2025)",
+          "year": 2023,
+          "model": "昇腾 910B3（OAM 模组）",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 910B (2023–2025)",
+          "year": 2025,
+          "model": "Atlas 300I A2 推理卡（910B4）",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 910C (2025–2026)",
+          "year": 2025,
+          "model": "昇腾 910C（双 die 封装）",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 950 (2026–)",
+          "year": 2026,
+          "model": "Atlas 350 加速卡（950PR）",
+          "score": null,
+          "est": false
+        }
+      ],
+      "footnote": "口径：昇腾是 AI 训练/推理加速卡，没有 Windows 显示驱动，3DMark Time Spy 无法运行，全部放「无 Time Spy 成绩」列；表内只列型号、形态与显存/算力档位，不编造跑分。二手/拆机卡多为 Atlas 300I/300V 系列。"
     }
   ]
 }

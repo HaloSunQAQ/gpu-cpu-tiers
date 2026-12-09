@@ -76,7 +76,8 @@ def write_sheet(wb, spec: dict) -> openpyxl.worksheet.worksheet.Worksheet:
         else:
             raise SystemExit(f"sheet already exists: {name}")
 
-    models = [m for m in spec["models"] if m.get("score") is not None]
+    unscored = bool(spec.get("unscored"))
+    models = list(spec["models"]) if unscored else [m for m in spec["models"] if m.get("score") is not None]
     groups: dict[str, list[dict]] = {}
     for m in models:
         groups.setdefault(m["arch"], []).append(m)
@@ -89,6 +90,11 @@ def write_sheet(wb, spec: dict) -> openpyxl.worksheet.worksheet.Worksheet:
     for arch, items in groups.items():
         cells = [[] for _ in range(ncols)]
         for m in items:
+            if m.get("score") is None:
+                if not unscored:
+                    continue
+                cells[ncols - 1].append(m)
+                continue
             s = float(m["score"])
             if s >= thresholds[0]:
                 idx = 0
@@ -99,10 +105,10 @@ def write_sheet(wb, spec: dict) -> openpyxl.worksheet.worksheet.Worksheet:
             else:
                 idx = 3
             cells[idx].append(m)
-        for lst in cells:
-            lst.sort(key=lambda x: float(x["score"]))
+        for ci, lst in enumerate(cells):
+            lst.sort(key=lambda x: (x.get("score") is None, x.get("score") or 0))
             if len(lst) > max_per_cell:
-                cells[cells.index(lst)] = lst[-max_per_cell:]
+                cells[ci] = lst[-max_per_cell:]
         year_min = min(min(years_of(m["year"])) for m in items)
         year_max = max(max(years_of(m["year"])) for m in items)
         span = f"{year_min}" if year_min == year_max else f"{year_min}–{year_max}"
@@ -175,7 +181,7 @@ def write_sheet(wb, spec: dict) -> openpyxl.worksheet.worksheet.Worksheet:
             cell = ws.cell(row=r, column=2 + ci, value=text or None)
             cell.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
             if text:
-                score = max_score_in(text)
+                score = None if (unscored and ci == ncols - 1) else max_score_in(text)
                 color = TIERS[tier_index(score)][1] if score is not None else "FFF2F7F4"
                 cell.fill = PatternFill("solid", fgColor=color)
                 cell.font = Font(name="Times New Roman", size=8, bold=True,
