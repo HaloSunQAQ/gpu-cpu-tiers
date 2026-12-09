@@ -356,7 +356,7 @@
   var GROUPS = [
     { label: '桌面显卡', sheets: ['桌面GPU·NVIDIA', '桌面GPU·AMD', '桌面GPU·Intel', '桌面GPU·国产'] },
     { label: '专业显卡', sheets: ['专业显卡·NVIDIA', '专业显卡·AMD', '专业显卡·Intel'] },
-    { label: '计算卡', sheets: ['计算卡·NVIDIA', '计算卡·AMD', '计算卡·Intel'] },
+    { label: '计算卡', sheets: ['计算卡·NVIDIA', '计算卡·AMD', '计算卡·Intel', '计算卡·华为'] },
     { label: '移动显卡', sheets: ['移动GPU·NVIDIA', '移动GPU·AMD', '移动GPU·Intel'] },
     { label: '桌面 CPU', sheets: ['桌面CPU·Intel', '桌面CPU·AMD'] },
     { label: '服务器 CPU', sheets: ['服务器CPU·Intel', '服务器CPU·AMD'] },
