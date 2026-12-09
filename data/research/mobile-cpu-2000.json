@@ -1,0 +1,112 @@
+[
+  {
+    "vendor": "Intel",
+    "arch": "2000 · Mobile Pentium III / Celeron",
+    "year": 2000,
+    "model": "Intel Mobile Pentium III 1000",
+    "cores": 1,
+    "score": 51,
+    "est": true,
+    "source_url": "https://esports.hwbot.org/benchmarks/cinebench_-_2003/rankings?rankingType=team&page=0&cores=1&processorId=1381&hardwareType=cpu",
+    "note": "微架构 Coppermine-256 (P6, 180nm)，100MHz FSB，仅 SSE。无 R23（R23 需 SSE2）。锚点＝表内 PIII-M 1000=57；Tualatin 同频领先 Coppermine 10–15%（512KB L2 + 133 FSB），57/1.12≈51。CB2003 同族实测 PIII EB 1G@998MHz=109cb 佐证。误差 ±25%。"
+  },
+  {
+    "vendor": "Intel",
+    "arch": "2000 · Mobile Pentium III / Celeron",
+    "year": 2000,
+    "model": "Intel Mobile Pentium III 850",
+    "cores": 1,
+    "score": 43,
+    "est": true,
+    "source_url": "https://esports.hwbot.org/benchmarks/cinebench_-_2003/rankings?rankingType=team&page=0&cores=1&processorId=1381&hardwareType=cpu",
+    "note": "Coppermine-256 (P6, 180nm)，100MHz FSB。同 Mobile PIII 1000 口径按 850/1000 线性折（CB2003 亚线性，留 ±10% 余量）→51×0.85≈43。"
+  },
+  {
+    "vendor": "Intel",
+    "arch": "2000 · Mobile Pentium III / Celeron",
+    "year": 2000,
+    "model": "Intel Mobile Celeron 700",
+    "cores": 1,
+    "score": 31,
+    "est": true,
+    "source_url": "https://hmc-tech.com/cpus/intel-mobile-celeron-700",
+    "note": "Coppermine-128 (180nm)，128KB L2、100MHz FSB、15W，2000-09-25 发布。L2 仅为 PIII 一半（AnandTech 实测同频明显落后于 100FSB PIII），渲染类负载取 0.88 系数：51×0.70×0.88≈31。"
+  },
+  {
+    "vendor": "Intel",
+    "arch": "2001–2002 · Pentium III-M",
+    "year": 2001,
+    "model": "Intel Pentium III-M 1200",
+    "cores": 1,
+    "score": 68,
+    "est": true,
+    "source_url": "https://en.wikipedia.org/wiki/Pentium_III",
+    "note": "⚠ 归入表内【已有】的 2001–2002 · Pentium III-M 行（该行已有 PIII-M 1000=57），不是 2000 新行。Tualatin-512 (130nm)，512KB L2、133MHz FSB、22W。线性外推 57×1.2=68。"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+    "year": 2000,
+    "model": "AMD Mobile K6-III+ 550",
+    "cores": 1,
+    "score": 15,
+    "est": true,
+    "source_url": "https://cpuscorecard.com/cpuprices/ak63p.htm",
+    "note": "K6-III+ (0.18µm, Super7)，256KB 片上 L2 + 主板 L3，无 SSE/SSE2，C4D 渲染只走 x87/3DNow!，折扣最大。锚点：社区实测 K6-III+ 550 ≈ PII 350–400 级（vogons 口径），PII 400 的 CB2003≈40cb，乘无 SSE 惩罚 0.8 → 32cb×0.47≈15。误差可达 ±40%。"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+    "year": 2000,
+    "model": "AMD Mobile K6-2+ 500",
+    "cores": 1,
+    "score": 13,
+    "est": true,
+    "source_url": "https://www.vogons.org/viewtopic.php?t=45354",
+    "note": "K6-2+ (0.18µm, Super7)，128KB 片上 L2（K6-III+ 为 256KB），无 SSE。由 K6-III+ 折算：15×(500/550)×0.93≈13。2000 年移动端最低档。"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+    "year": 2001,
+    "model": "AMD Mobile Duron 800",
+    "cores": 1,
+    "score": 42,
+    "est": true,
+    "source_url": "https://www4.anandtech.com/print/616/",
+    "note": "Morgan (K7, 180nm)，64KB Exclusive L2、200MT/s FSB。同频约为 Thunderbird 的 0.88（缓存更小）；TB 1G≈63/1.07≈59 → 59×0.8×0.88≈42。周期评测口径：Mobile Duron 明显胜 Mobile Celeron、追平 PIII。"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+    "year": 2001,
+    "model": "AMD Mobile Duron 950",
+    "cores": 1,
+    "score": 50,
+    "est": true,
+    "source_url": "https://www.hardware.com.br/artigos/versao-duron/",
+    "note": "Morgan (K7, 180nm)。由 Duron 800 线性外推 42×950/800≈50，正好落在表内 PIII-M 1000=57 下一档；符合“Mobile Duron 达到 PIII 水平”的周期结论。"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+    "year": 2001,
+    "model": "AMD Mobile Athlon 4 1000",
+    "cores": 1,
+    "score": 63,
+    "est": true,
+    "source_url": "https://www.hwupgrade.it/news/cpu/benchmark-athlon-4_3570.html",
+    "note": "Palomino (K7, 180nm, PowerNow!)，256KB L2、200MT/s FSB。最强锚点：Ace's Hardware 用 CineBench 2000 实测 Athlon 4 1GHz 13.9 / TB 1GHz 13.0 / Mobile PIII 11.2 → 相对 Mobile PIII 1G 为 1.24×，51×1.24≈63。Tom's 亦确认同频快于 Mobile PIII 3–16%。"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+    "year": 2001,
+    "model": "AMD Mobile Athlon 4 1200",
+    "cores": 1,
+    "score": 76,
+    "est": true,
+    "source_url": "https://www.tomshardware.com/reviews/palomino,321-11.html",
+    "note": "Palomino (K7, 180nm, PowerNow!)。63×1.2=76。对 PIII-M 1200(68) 领先 12%，与“Palomino 对 Tualatin 略占优”的周期结论一致。"
+  }
+]

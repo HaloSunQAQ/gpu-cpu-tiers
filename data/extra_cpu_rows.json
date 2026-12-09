@@ -1,0 +1,36 @@
+{
+  "sheets": [
+    {
+      "sheet": "移动CPU·Intel",
+      "rows": [
+        {
+          "label": "2000 · Mobile Pentium III / Celeron",
+          "cells": [
+            "",
+            "Intel Mobile Pentium III 1000\n~51\nIntel Mobile Pentium III 850\n~43",
+            "",
+            "",
+            "Intel Mobile Celeron 700\n~31"
+          ]
+        }
+      ],
+      "footnote": "布局：一张表只放一家；行=代际（2000 Mobile Pentium III 起），列=笔记本 CPU 档位。跑分口径 Cinebench R23 多核，2000–2014 段为估算（带 ~）。\n同格最多 3 个家族，按家族内最高分排序；着色分档与桌面 CPU 表一致。"
+    },
+    {
+      "sheet": "移动CPU·AMD",
+      "rows": [
+        {
+          "label": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+          "cells": [
+            "",
+            "AMD Mobile Athlon 4 1200\n~76\nAMD Mobile Athlon 4 1000\n~63",
+            "AMD Mobile Duron 950\n~50\nAMD Mobile Duron 800\n~42",
+            "",
+            "AMD Mobile K6-III+ 550\n~15\nAMD Mobile K6-2+ 500\n~13"
+          ]
+        }
+      ],
+      "footnote": "布局：一张表只放一家；行=代际（2000 Mobile K6 / Duron / Athlon 4 起），列=笔记本 CPU 档位。跑分口径 Cinebench R23 多核，2000–2014 段为估算（带 ~）。\n同格最多 3 个家族，按家族内最高分排序；着色分档与桌面 CPU 表一致。"
+    }
+  ]
+}

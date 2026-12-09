@@ -1,0 +1,211 @@
+[
+  {
+    "vendor": "NVIDIA",
+    "arch": "NV15",
+    "year": 2000,
+    "model": "GeForce 2 GTS",
+    "score": 16,
+    "est": true,
+    "generation": "GeForce 2/3 (2000–2001)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "3DMark2001 4710×k≈16；锚点 GF4 Ti 4600=60（≈FX 5700 67×0.9）；DX8 卡无 TS 实测"
+  },
+  {
+    "vendor": "NVIDIA",
+    "arch": "NV15",
+    "year": 2000,
+    "model": "GeForce 2 Pro",
+    "score": 18,
+    "est": true,
+    "generation": "GeForce 2/3 (2000–2001)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "3DMark2001 5040×k≈18（200/400）；同锚点"
+  },
+  {
+    "vendor": "NVIDIA",
+    "arch": "NV15",
+    "year": 2000,
+    "model": "GeForce 2 Ultra",
+    "score": 20,
+    "est": true,
+    "generation": "GeForce 2/3 (2000–2001)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机缺 Ultra；按 Pro 5040×1.15（250/460÷200/400）≈5800→20"
+  },
+  {
+    "vendor": "NVIDIA",
+    "arch": "NV20",
+    "year": 2001,
+    "model": "GeForce 3",
+    "score": 33,
+    "est": true,
+    "generation": "GeForce 2/3 (2000–2001)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机 9362（'GeForce 3Ti' 条目，与 GF3 200/460 吻合）→33"
+  },
+  {
+    "vendor": "NVIDIA",
+    "arch": "NV20",
+    "year": 2001,
+    "model": "GeForce 3 Ti 200",
+    "score": 28,
+    "est": true,
+    "generation": "GeForce 2/3 (2000–2001)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机 8143→28（175/400）"
+  },
+  {
+    "vendor": "NVIDIA",
+    "arch": "NV20",
+    "year": 2001,
+    "model": "GeForce 3 Ti 500",
+    "score": 38,
+    "est": true,
+    "generation": "GeForce 2/3 (2000–2001)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机 10802→38（240/500），当年与 Radeon 8500 互有胜负"
+  },
+  {
+    "vendor": "NVIDIA",
+    "arch": "NV17",
+    "year": 2002,
+    "model": "GeForce 4 MX 440",
+    "score": 26,
+    "est": true,
+    "generation": "GeForce 4 (2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机 7446（128MB）→26；3DMark01 与 FX 5200 接近，但无 SM2.0，TS 口径下明显更低"
+  },
+  {
+    "vendor": "NVIDIA",
+    "arch": "NV17",
+    "year": 2002,
+    "model": "GeForce 4 MX 460",
+    "score": 28,
+    "est": true,
+    "generation": "GeForce 4 (2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机缺 460；MX440 7446×1.09（300/550÷270/400）≈8100→28"
+  },
+  {
+    "vendor": "NVIDIA",
+    "arch": "NV25",
+    "year": 2002,
+    "model": "GeForce 4 Ti 4200",
+    "score": 50,
+    "est": true,
+    "generation": "GeForce 4 (2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机 14400→50（250/500）；2002 年性价比标杆"
+  },
+  {
+    "vendor": "NVIDIA",
+    "arch": "NV25",
+    "year": 2002,
+    "model": "GeForce 4 Ti 4400",
+    "score": 54,
+    "est": true,
+    "generation": "GeForce 4 (2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机缺；Ti4200 14400×1.08（275/550÷250/500）≈15550→54"
+  },
+  {
+    "vendor": "NVIDIA",
+    "arch": "NV25",
+    "year": 2002,
+    "model": "GeForce 4 Ti 4600",
+    "score": 60,
+    "est": true,
+    "generation": "GeForce 4 (2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "锚点卡：≈FX 5700(67)×0.9=60（300/650，比 Ti4200 快约 19%）"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "R100",
+    "year": 2001,
+    "model": "Radeon 7000",
+    "score": 6,
+    "est": true,
+    "generation": "Radeon 7000/8000 (2000–2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机 1597（32MB SDR，R100 VE）→6，全表最低之一"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "R100",
+    "year": 2001,
+    "model": "Radeon 7200",
+    "score": 14,
+    "est": true,
+    "generation": "Radeon 7000/8000 (2000–2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机 4126（183/366 DDR）→14；硬件即 2000 年 Radeon 64MB DDR"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "RV200",
+    "year": 2001,
+    "model": "Radeon 7500",
+    "score": 20,
+    "est": true,
+    "generation": "Radeon 7000/8000 (2000–2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机 5723（290/460）→20；与 GF2 Ultra 同档"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "RV250",
+    "year": 2002,
+    "model": "Radeon 9000",
+    "score": 25,
+    "est": true,
+    "generation": "Radeon 7000/8000 (2000–2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机缺；8500 12150×0.60（RV250 每管单纹理）≈7300→25"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "RV250",
+    "year": 2002,
+    "model": "Radeon 9000 Pro",
+    "score": 29,
+    "est": true,
+    "generation": "Radeon 7000/8000 (2000–2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机缺；8500×0.68≈8300→29（275/550，比 9000 高约 12%，与 PCPOP 横评一致）"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "R200",
+    "year": 2001,
+    "model": "Radeon 8500 LE",
+    "score": 36,
+    "est": true,
+    "generation": "Radeon 7000/8000 (2000–2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机缺 LE；与 9100 同芯片同频（250/500），取 9100 实测 10242→36"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "R200",
+    "year": 2003,
+    "model": "Radeon 9100",
+    "score": 36,
+    "est": true,
+    "generation": "Radeon 7000/8000 (2000–2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机 10242→36；2003 年以 9100 之名重发（8500 LE 换名），建议放 2003 行"
+  },
+  {
+    "vendor": "AMD",
+    "arch": "R200",
+    "year": 2001,
+    "model": "Radeon 8500",
+    "score": 42,
+    "est": true,
+    "generation": "Radeon 7000/8000 (2000–2002)",
+    "source_url": "https://www.computerbase.de/forum/threads/community-benchmark-leser-testen-gpus-der-letzten-jahrzehnte-in-alten-benchmarks.2110875/page-8",
+    "note": "同机 12150→42（275/550），略强于 GF3 Ti 500(38)，与当年评测一致"
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "sheets": [
+    {
+      "sheet": "移动GPU·NVIDIA",
+      "rows": [
+        {
+          "label": "GeForce 8/9M 中端 (2007)",
+          "cells": [
+            "",
+            "",
+            "",
+            "GeForce 8600M GT\n~43",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "GeForce 6/7 Go (2004–2006)",
+          "cells": [
+            "",
+            "GeForce Go 7950 GTX\n~67\nGeForce Go 7900 GTX\n~58",
+            "GeForce Go 6800 Ultra\n~55",
+            "GeForce Go 7600\n~44",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "GeForce FX Go (2003–2005)",
+          "cells": [
+            "",
+            "",
+            "",
+            "GeForce FX Go 5700\n~25",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "GeForce2/4 Go (2001–2002)",
+          "cells": [
+            "",
+            "",
+            "",
+            "GeForce4 4200 Go\n~31",
+            "",
+            ""
+          ]
+        }
+      ],
+      "footnote": "布局：一张表只放一家；行=架构代际，列=笔记本独显档位。跑分口径 3DMark Time Spy Graphics；2001–2014 段为按旧版 3DMark / 同芯片桌面卡折算的估算（带 ~）。\n同格最多 3 个家族，由弱到强；着色分档与桌面表一致。"
+    },
+    {
+      "sheet": "移动GPU·AMD",
+      "rows": [
+        {
+          "label": "HD 6000M (2010–2011)",
+          "cells": [
+            "Radeon HD 6990M\n~648",
+            "Radeon HD 6970M\n~564",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "HD 4000/5000 (2009–2010)",
+          "cells": [
+            "",
+            "Mobility Radeon HD 4870\n~251",
+            "Mobility Radeon HD 5870\n~406",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "HD 2000/3000 (2007–2008)",
+          "cells": [
+            "",
+            "",
+            "Mobility Radeon HD 3870\n~151",
+            "",
+            "Mobility Radeon HD 2600 XT\n~47"
+          ]
+        },
+        {
+          "label": "Mobility Radeon X (2004–2006)",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            "Mobility Radeon X1800\n~44\nMobility Radeon X800\n~44"
+          ]
+        },
+        {
+          "label": "Mobility Radeon (2001–2004)",
+          "cells": [
+            "",
+            "",
+            "",
+            "Mobility Radeon 9800\n~41",
+            "Mobility Radeon 9700\n~33\nMobility Radeon 9000\n~18\nMobility Radeon 7500\n~14"
+          ]
+        }
+      ],
+      "footnote": "布局：一张表只放一家；行=架构代际，列=笔记本独显档位。跑分口径 3DMark Time Spy Graphics；2001–2014 段为按旧版 3DMark / 同芯片桌面卡折算的估算（带 ~）。\n同格最多 3 个家族，由弱到强；着色分档与桌面表一致。"
+    }
+  ]
+}

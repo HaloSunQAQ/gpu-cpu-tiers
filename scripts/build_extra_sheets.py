@@ -64,14 +64,17 @@ def cell_text(model: dict) -> str:
 
 
 def max_score_in(text: str) -> float | None:
-    nums = [float(x.replace(",", "")) for x in re.findall(r"[~≈]?([\d,]+)", text)]
+    nums = [float(x.replace(",", "")) for x in re.findall(r"[~≈]?(\d[\d,]*)", text)]
     return max(nums) if nums else None
 
 
 def write_sheet(wb, spec: dict) -> openpyxl.worksheet.worksheet.Worksheet:
     name = spec["name"]
     if name in wb.sheetnames:
-        raise SystemExit(f"sheet already exists: {name}")
+        if spec.get("replace"):
+            del wb[name]
+        else:
+            raise SystemExit(f"sheet already exists: {name}")
 
     models = [m for m in spec["models"] if m.get("score") is not None]
     groups: dict[str, list[dict]] = {}

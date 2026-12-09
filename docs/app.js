@@ -31,7 +31,11 @@
     if (n >= 1000) return Math.round(n).toLocaleString('en-US');
     return (Math.round(n * 10) / 10).toString();
   }
-  function pctOf(a, b) { return Math.round((a / b) * 100); }
+  function pctOf(a, b) {
+    var p = (a / b) * 100;
+    if (p < 1) return '<1';
+    return p < 10 ? p.toFixed(1) : Math.round(p);
+  }
   function isLight(hex) {
     var m = /^#?([0-9a-f]{6})$/i.exec(hex || '');
     if (!m) return false;
@@ -336,7 +340,7 @@
     }).join('') + '</div></section>';
 
     var stats = '<section class="scale"><h2>这里有什么</h2><p class="scale-note" style="font-size:13.5px;line-height:1.8;margin-top:8px">' +
-      '25 张按厂商/平台拆开的档位矩阵，覆盖 2000 年至今的桌面 CPU、2002 年至今的显卡、2014 年至今的手机 SoC，以及游戏机 / 掌机。' +
+      '25 张按厂商/平台拆开的档位矩阵，覆盖 2000 年至今的桌面 CPU、2000 年至今的显卡（移动端 2001 起）、2014 年至今的手机 SoC，以及游戏机 / 掌机。' +
       '每张表行 = 代际（由上到下由新到旧），列 = 档位（由左到右由强到弱），左上角永远是这家厂商最新 + 最强的一颗。</p></section>';
 
     $('#welcome').innerHTML = scale + quick + stats;

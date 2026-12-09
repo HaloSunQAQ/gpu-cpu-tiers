@@ -3,7 +3,7 @@
     {
       "name": "专业显卡·NVIDIA",
       "title": "专业显卡 · NVIDIA",
-      "subtitle": "Time Spy 显卡分 · 2016–2026",
+      "subtitle": "Time Spy 显卡分 · 2000–2026",
       "axis": "代际 / 架构",
       "group": "NVIDIA QUADRO / RTX A",
       "groupColor": "FF5E8F00",
@@ -111,14 +111,261 @@
           "model": "RTX 6000 Ada",
           "score": 30711,
           "est": false
+        },
+        {
+          "arch": "Quadro2 (2000–2001)",
+          "year": 2000,
+          "model": "Quadro2 Pro",
+          "score": 20,
+          "est": true
+        },
+        {
+          "arch": "Quadro4 (2002)",
+          "year": 2002,
+          "model": "Quadro4 900 XGL",
+          "score": 40,
+          "est": true
+        },
+        {
+          "arch": "Quadro FX (2003–2007)",
+          "year": 2004,
+          "model": "Quadro FX 1400",
+          "score": 45,
+          "est": true
+        },
+        {
+          "arch": "Quadro FX (2003–2007)",
+          "year": 2005,
+          "model": "Quadro FX 4500",
+          "score": 90,
+          "est": true
+        },
+        {
+          "arch": "Quadro FX (2003–2007)",
+          "year": 2007,
+          "model": "Quadro FX 5600",
+          "score": 330,
+          "est": true
+        },
+        {
+          "arch": "Quadro FX Tesla (2008–2009)",
+          "year": 2009,
+          "model": "Quadro FX 380",
+          "score": 50,
+          "est": true
+        },
+        {
+          "arch": "Quadro FX Tesla (2008–2009)",
+          "year": 2008,
+          "model": "Quadro FX 5800",
+          "score": 800,
+          "est": true
+        },
+        {
+          "arch": "Quadro Fermi (2010–2011)",
+          "year": 2011,
+          "model": "Quadro 400",
+          "score": 120,
+          "est": true
+        },
+        {
+          "arch": "Quadro Fermi (2010–2011)",
+          "year": 2010,
+          "model": "Quadro 2000",
+          "score": 450,
+          "est": true
+        },
+        {
+          "arch": "Quadro Fermi (2010–2011)",
+          "year": 2010,
+          "model": "Quadro 6000",
+          "score": 1100,
+          "est": true
+        },
+        {
+          "arch": "Quadro Kepler (2012–2013)",
+          "year": 2012,
+          "model": "NVS 510",
+          "score": 200,
+          "est": true
+        },
+        {
+          "arch": "Quadro Kepler (2012–2013)",
+          "year": 2014,
+          "model": "Quadro K420",
+          "score": 240,
+          "est": true
+        },
+        {
+          "arch": "Quadro Kepler (2012–2013)",
+          "year": 2013,
+          "model": "Quadro K600",
+          "score": 230,
+          "est": true
+        },
+        {
+          "arch": "Quadro Kepler (2012–2013)",
+          "year": 2013,
+          "model": "Quadro K2000",
+          "score": 500,
+          "est": true
+        },
+        {
+          "arch": "Quadro Kepler (2012–2013)",
+          "year": 2013,
+          "model": "Quadro K6000",
+          "score": 2809,
+          "est": false
+        },
+        {
+          "arch": "Quadro Maxwell (2014–2015)",
+          "year": 2014,
+          "model": "Quadro K620",
+          "score": 450,
+          "est": true
+        },
+        {
+          "arch": "Quadro Maxwell (2014–2015)",
+          "year": 2014,
+          "model": "Quadro K2200",
+          "score": 1100,
+          "est": true
+        },
+        {
+          "arch": "Quadro Maxwell (2014–2015)",
+          "year": 2015,
+          "model": "Quadro M4000",
+          "score": 2305,
+          "est": false
+        },
+        {
+          "arch": "Pascal",
+          "year": 2017,
+          "model": "Quadro P400",
+          "score": 612,
+          "est": false
+        },
+        {
+          "arch": "Pascal",
+          "year": 2017,
+          "model": "Quadro P600",
+          "score": 1105,
+          "est": false
+        },
+        {
+          "arch": "Pascal",
+          "year": 2018,
+          "model": "Quadro P620",
+          "score": 1300,
+          "est": true
+        },
+        {
+          "arch": "Pascal",
+          "year": 2017,
+          "model": "Quadro P1000",
+          "score": 1572,
+          "est": false
+        },
+        {
+          "arch": "Pascal",
+          "year": 2017,
+          "model": "Quadro P2000",
+          "score": 2973,
+          "est": false
+        },
+        {
+          "arch": "Turing",
+          "year": 2021,
+          "model": "T400",
+          "score": 1421,
+          "est": false
+        },
+        {
+          "arch": "Turing",
+          "year": 2021,
+          "model": "T600",
+          "score": 2400,
+          "est": true
+        },
+        {
+          "arch": "Turing",
+          "year": 2019,
+          "model": "T1000",
+          "score": 3700,
+          "est": true
+        },
+        {
+          "arch": "Turing",
+          "year": 2019,
+          "model": "T2000",
+          "score": 4500,
+          "est": true
+        },
+        {
+          "arch": "Ampere",
+          "year": 2021,
+          "model": "RTX A2000 6GB",
+          "score": 5834,
+          "est": false
+        },
+        {
+          "arch": "Ampere",
+          "year": 2024,
+          "model": "RTX A1000",
+          "score": 4900,
+          "est": true
+        },
+        {
+          "arch": "Ampere",
+          "year": 2024,
+          "model": "RTX A400",
+          "score": 2091,
+          "est": false
+        },
+        {
+          "arch": "Ada",
+          "year": 2024,
+          "model": "RTX 2000 Ada",
+          "score": 8147,
+          "est": false
+        },
+        {
+          "arch": "Ada",
+          "year": 2023,
+          "model": "RTX 4500 Ada",
+          "score": 19844,
+          "est": false
+        },
+        {
+          "arch": "Blackwell",
+          "year": 2025,
+          "model": "RTX PRO 2000 Blackwell",
+          "score": 10654,
+          "est": false
+        },
+        {
+          "arch": "Blackwell",
+          "year": 2025,
+          "model": "RTX PRO 5000 Blackwell",
+          "score": 33196,
+          "est": false
+        },
+        {
+          "arch": "Blackwell",
+          "year": 2025,
+          "model": "RTX PRO 6000 Blackwell",
+          "score": 42269,
+          "est": false
         }
       ],
-      "footnote": "口径：3DMark Time Spy 显卡分（Graphics 子项，桌面单卡，不是整机总分）。列按绝对分切：≥16000 旗舰 / 8000–16000 高端 / 4000–8000 主流 / <4000 入门；带 ~ 为按同芯片消费卡或规格折算的估算。RTX PRO 6000 Blackwell（2025）缺干净的单卡 Graphics 子项分，暂不列表。"
+      "footnote": "口径：3DMark Time Spy Graphics 显卡分（桌面单卡，不是整机总分）。列按绝对分切：≥16000 旗舰 / 8000–16000 高端 / 4000–8000 主流 / <4000 入门；带 ~ 为同芯片消费卡/旧版 3DMark/PassMark 折算的估算——2000–2015 的专业卡跑不了 Time Spy，只能作档位参考，二手价格与成色才是主要变量。列是本表内的相对定位，颜色才是全站绝对档位。",
+      "replace": true,
+      "maxPerCell": 8
     },
     {
       "name": "专业显卡·AMD",
       "title": "专业显卡 · AMD",
-      "subtitle": "Time Spy 显卡分 · 2016–2026",
+      "subtitle": "Time Spy 显卡分 · 2000–2026",
       "axis": "代际 / 架构",
       "group": "AMD FIREPRO / RADEON PRO",
       "groupColor": "FFB45309",
@@ -205,9 +452,221 @@
           "model": "Radeon Pro W7900",
           "score": 23197,
           "est": false
+        },
+        {
+          "arch": "FireGL (2000–2005)",
+          "year": 2001,
+          "model": "FireGL 8700",
+          "score": 7,
+          "est": true
+        },
+        {
+          "arch": "FireGL (2000–2005)",
+          "year": 2002,
+          "model": "FireGL X1",
+          "score": 70,
+          "est": true
+        },
+        {
+          "arch": "FireGL (2000–2005)",
+          "year": 2004,
+          "model": "FireGL X3-256",
+          "score": 120,
+          "est": true
+        },
+        {
+          "arch": "FireGL/FirePro (2006–2009)",
+          "year": 2006,
+          "model": "FireGL V7350",
+          "score": 130,
+          "est": true
+        },
+        {
+          "arch": "FireGL/FirePro (2006–2009)",
+          "year": 2007,
+          "model": "FireGL V7600",
+          "score": 620,
+          "est": true
+        },
+        {
+          "arch": "FireGL/FirePro (2006–2009)",
+          "year": 2008,
+          "model": "FirePro V3700",
+          "score": 200,
+          "est": true
+        },
+        {
+          "arch": "FireGL/FirePro (2006–2009)",
+          "year": 2008,
+          "model": "FirePro V5700",
+          "score": 630,
+          "est": true
+        },
+        {
+          "arch": "FireGL/FirePro (2006–2009)",
+          "year": 2008,
+          "model": "FirePro V8700",
+          "score": 1400,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2010–2013)",
+          "year": 2010,
+          "model": "FirePro V5800",
+          "score": 950,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2010–2013)",
+          "year": 2010,
+          "model": "FirePro V8800",
+          "score": 1600,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2010–2013)",
+          "year": 2010,
+          "model": "FirePro V9800",
+          "score": 1700,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2010–2013)",
+          "year": 2012,
+          "model": "FirePro W5000",
+          "score": 1250,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2010–2013)",
+          "year": 2012,
+          "model": "FirePro W7000",
+          "score": 1850,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2010–2013)",
+          "year": 2012,
+          "model": "FirePro W8000",
+          "score": 1950,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2010–2013)",
+          "year": 2012,
+          "model": "FirePro W9000",
+          "score": 2400,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2014–2015)",
+          "year": 2014,
+          "model": "FirePro W2100",
+          "score": 260,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2014–2015)",
+          "year": 2014,
+          "model": "FirePro W4100",
+          "score": 630,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2014–2015)",
+          "year": 2014,
+          "model": "FirePro W5100",
+          "score": 1250,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2014–2015)",
+          "year": 2014,
+          "model": "FirePro W7100",
+          "score": 2200,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2014–2015)",
+          "year": 2014,
+          "model": "FirePro W8100",
+          "score": 2450,
+          "est": true
+        },
+        {
+          "arch": "FirePro (2014–2015)",
+          "year": 2014,
+          "model": "FirePro W9100",
+          "score": 3400,
+          "est": true
+        },
+        {
+          "arch": "Polaris",
+          "year": 2016,
+          "model": "Radeon Pro WX 2100",
+          "score": 1000,
+          "est": true
+        },
+        {
+          "arch": "Polaris",
+          "year": 2017,
+          "model": "Radeon Pro WX 3100",
+          "score": 1200,
+          "est": true
+        },
+        {
+          "arch": "Polaris",
+          "year": 2018,
+          "model": "Radeon Pro WX 3200",
+          "score": 1450,
+          "est": true
+        },
+        {
+          "arch": "Polaris",
+          "year": 2016,
+          "model": "Radeon Pro WX 4100",
+          "score": 1600,
+          "est": true
+        },
+        {
+          "arch": "Polaris",
+          "year": 2016,
+          "model": "Radeon Pro WX 5100",
+          "score": 2700,
+          "est": true
+        },
+        {
+          "arch": "RDNA1",
+          "year": 2020,
+          "model": "Radeon Pro W5500",
+          "score": 4800,
+          "est": true
+        },
+        {
+          "arch": "RDNA2",
+          "year": 2022,
+          "model": "Radeon Pro W6400",
+          "score": 3534,
+          "est": false
+        },
+        {
+          "arch": "RDNA2",
+          "year": 2022,
+          "model": "Radeon Pro W6300",
+          "score": 2300,
+          "est": true
+        },
+        {
+          "arch": "RDNA3",
+          "year": 2023,
+          "model": "Radeon Pro W7500",
+          "score": 6500,
+          "est": true
         }
       ],
-      "footnote": "口径：同 NVIDIA 表。Radeon Pro W6800 另有功耗受限样本 12,136，本表取第三方汇总 15,963；W7800 的二手汇总 11,538 明显低于同芯 RX 7800 XT，未采用，按 W7900 的 CU 比例折算。"
+      "footnote": "口径：同 NVIDIA 专业卡表。2000–2015 的 FireGL/FirePro 跑不了 Time Spy，分数按同芯片消费卡（TS≈FS×0.339）或 PassMark×1.15 折算，带 ~；W6400 为真实值。二手入门卡（W2100/W4100/WX 3100 等）也收进来，方便按预算捡卡。列是本表内定位，颜色是绝对档位。",
+      "replace": true,
+      "maxPerCell": 8
     },
     {
       "name": "专业显卡·Intel",
@@ -287,12 +746,14 @@
           "est": false
         }
       ],
-      "footnote": "口径：同其他专业显卡表。A40/A50 无权威单卡实测，按 A380 同芯片与功耗墙折算；B50 取多家实测中位；B65 / B65 Super 暂无第三方实测，按 B60 与频率折算；带 ~ 均为估算。"
+      "footnote": "口径：同其他专业显卡表。A40/A50 无权威单卡实测，按 A380 同芯片与功耗墙折算；B50 取多家实测中位；B65 / B65 Super 暂无第三方实测，按 B60 与频率折算；带 ~ 均为估算。",
+      "replace": true,
+      "maxPerCell": 8
     },
     {
       "name": "服务器CPU·Intel",
       "title": "服务器 CPU · Intel Xeon",
-      "subtitle": "Cinebench R23 多核 · 单路 · 2010–2024",
+      "subtitle": "Cinebench R23 多核 · 单路 · 2000–2024",
       "axis": "代际 / 架构",
       "group": "INTEL XEON",
       "groupColor": "FF0A6CBF",
@@ -309,7 +770,7 @@
         "入门"
       ],
       "colWidth": 18,
-      "maxPerCell": 4,
+      "maxPerCell": 8,
       "models": [
         {
           "arch": "Xeon 6 (Granite Rapids / Sierra Forest)",
@@ -513,14 +974,190 @@
           "model": "Xeon X5690",
           "score": 4495,
           "est": true
+        },
+        {
+          "arch": "Pentium III Xeon (2000)",
+          "year": 2000,
+          "model": "Pentium III Xeon 700 (Cascades, 2MB L2)",
+          "score": 55,
+          "est": true
+        },
+        {
+          "arch": "Pentium III Xeon (2000)",
+          "year": 2001,
+          "model": "Pentium III Xeon 900 (Cascades, 2MB L2)",
+          "score": 70,
+          "est": true
+        },
+        {
+          "arch": "Xeon NetBurst (2002–2005)",
+          "year": 2002,
+          "model": "Xeon 2.8 (Prestonia, 512KB L2)",
+          "score": 390,
+          "est": true
+        },
+        {
+          "arch": "Xeon NetBurst (2002–2005)",
+          "year": 2002,
+          "model": "Xeon 3.06 (Prestonia, HT)",
+          "score": 420,
+          "est": true
+        },
+        {
+          "arch": "Xeon NetBurst (2002–2005)",
+          "year": 2004,
+          "model": "Xeon 3.6 (Nocona, 1MB L2, EM64T)",
+          "score": 500,
+          "est": true
+        },
+        {
+          "arch": "Xeon NetBurst (2002–2005)",
+          "year": 2005,
+          "model": "Xeon 3.8 (Irwindale, 2MB L2)",
+          "score": 540,
+          "est": true
+        },
+        {
+          "arch": "Xeon NetBurst (2002–2005)",
+          "year": 2006,
+          "model": "Xeon 5080 (Dempsey, 2C/4T, 3.73GHz)",
+          "score": 780,
+          "est": true
+        },
+        {
+          "arch": "Xeon Core (2006–2008)",
+          "year": 2006,
+          "model": "Xeon 5160 (Woodcrest, 2C, 3.0GHz)",
+          "score": 980,
+          "est": true
+        },
+        {
+          "arch": "Xeon Core (2006–2008)",
+          "year": 2006,
+          "model": "Xeon X5355 (Clovertown, 4C, 2.66GHz)",
+          "score": 1750,
+          "est": true
+        },
+        {
+          "arch": "Xeon Core (2006–2008)",
+          "year": 2007,
+          "model": "Xeon X5460 (Harpertown, 4C, 3.16GHz)",
+          "score": 2150,
+          "est": true
+        },
+        {
+          "arch": "Xeon Core (2006–2008)",
+          "year": 2008,
+          "model": "Xeon X5492 (Harpertown, 4C, 3.40GHz)",
+          "score": 2300,
+          "est": true
+        },
+        {
+          "arch": "Xeon Core (2006–2008)",
+          "year": 2008,
+          "model": "Xeon X7460 (Dunnington, 6C, 2.66GHz, 16MB L3)",
+          "score": 2700,
+          "est": true
+        },
+        {
+          "arch": "Xeon Nehalem/Westmere (2009–2011)",
+          "year": 2009,
+          "model": "Xeon E5520 (Nehalem-EP, 4C/8T, 2.26GHz)",
+          "score": 2100,
+          "est": true
+        },
+        {
+          "arch": "Xeon Nehalem/Westmere (2009–2011)",
+          "year": 2009,
+          "model": "Xeon X5550 (Nehalem-EP, 4C/8T, 2.66GHz)",
+          "score": 2450,
+          "est": true
+        },
+        {
+          "arch": "Xeon Nehalem/Westmere (2009–2011)",
+          "year": 2010,
+          "model": "Xeon X5650 (Westmere-EP, 6C/12T, 2.66GHz)",
+          "score": 3750,
+          "est": true
+        },
+        {
+          "arch": "Xeon Nehalem/Westmere (2009–2011)",
+          "year": 2010,
+          "model": "Xeon X5680 (Westmere-EP, 6C/12T, 3.33GHz)",
+          "score": 4650,
+          "est": true
+        },
+        {
+          "arch": "Xeon Nehalem/Westmere (2009–2011)",
+          "year": 2011,
+          "model": "Xeon X5690 (Westmere-EP, 6C/12T, 3.46GHz)",
+          "score": 4850,
+          "est": true
+        },
+        {
+          "arch": "Xeon Nehalem/Westmere (2009–2011)",
+          "year": 2010,
+          "model": "Xeon L5640 (Westmere-EP, 6C/12T, 2.26GHz, 60W)",
+          "score": 3200,
+          "est": true
+        },
+        {
+          "arch": "Sandy/Ivy Bridge-EP (2012–2013)",
+          "year": 2012,
+          "model": "Xeon E5-2603 (Sandy-EP, 4C/4T, 1.80GHz)",
+          "score": 1550,
+          "est": true
+        },
+        {
+          "arch": "Sandy/Ivy Bridge-EP (2012–2013)",
+          "year": 2012,
+          "model": "Xeon E5-2620 (Sandy-EP, 6C/12T, 2.00GHz)",
+          "score": 3100,
+          "est": true
+        },
+        {
+          "arch": "Sandy/Ivy Bridge-EP (2012–2013)",
+          "year": 2012,
+          "model": "Xeon E5-2650 (Sandy-EP, 8C/16T, 2.00GHz)",
+          "score": 4650,
+          "est": true
+        },
+        {
+          "arch": "Sandy/Ivy Bridge-EP (2012–2013)",
+          "year": 2012,
+          "model": "Xeon E5-2670 (Sandy-EP, 8C/16T, 2.60GHz)",
+          "score": 5400,
+          "est": true
+        },
+        {
+          "arch": "Sandy/Ivy Bridge-EP (2012–2013)",
+          "year": 2012,
+          "model": "Xeon E5-2690 (Sandy-EP, 8C/16T, 2.90GHz)",
+          "score": 5900,
+          "est": true
+        },
+        {
+          "arch": "Sandy/Ivy Bridge-EP (2012–2013)",
+          "year": 2013,
+          "model": "Xeon E5-2680 v2 (Ivy-EP, 10C/20T, 2.80GHz)",
+          "score": 7000,
+          "est": true
+        },
+        {
+          "arch": "Sandy/Ivy Bridge-EP (2012–2013)",
+          "year": 2013,
+          "model": "Xeon E5-2697 v2 (Ivy-EP, 12C/24T, 2.70GHz)",
+          "score": 8000,
+          "est": true
         }
       ],
-      "footnote": "口径：Cinebench R23 多核，单路（1P）。列按绝对分切：≥70000 旗舰 / 40000–70000 高端 / 18000–40000 主流 / <18000 入门；带 ~ 为按同架构外推或双路÷1.9 的估算。E5 v3/v4 的 ES/QS 与魔改 X99 会明显高于官方口径；服务器分数跨实验室差异可达 ±15%，只用于档位排序。"
+      "footnote": "口径：Cinebench R23 多核，单路（1P）。列按绝对分切：≥70000 旗舰 / 40000–70000 高端 / 18000–40000 主流 / <18000 入门；带 ~ 为按同架构、R15/R20/PassMark 外推的估算——2000–2013 的 Xeon 没有 R23，只能看档位。E5 v3/v4 的 ES/魔改 X99 会明显偏高；服务器分数跨实验室差异约 ±15%。列是本表内定位，颜色是绝对档位。",
+      "replace": true
     },
     {
       "name": "服务器CPU·AMD",
       "title": "服务器 CPU · AMD EPYC",
-      "subtitle": "Cinebench R23 多核 · 单路 · 2011–2024",
+      "subtitle": "Cinebench R23 多核 · 单路 · 2000–2024",
       "axis": "代际 / 架构",
       "group": "AMD EPYC / OPTERON",
       "groupColor": "FFB45309",
@@ -537,7 +1174,7 @@
         "入门"
       ],
       "colWidth": 18,
-      "maxPerCell": 4,
+      "maxPerCell": 8,
       "models": [
         {
           "arch": "EPYC Turin (Zen 5)",
@@ -694,46 +1331,211 @@
           "est": true
         },
         {
-          "arch": "Opteron Bulldozer / Piledriver",
+          "arch": "Opteron Abu Dhabi (2012–2014)",
           "year": "2011–2014",
           "model": "Opteron 6338P",
           "score": 3800,
           "est": true
         },
         {
-          "arch": "Opteron Bulldozer / Piledriver",
+          "arch": "Opteron Abu Dhabi (2012–2014)",
           "year": "2011–2014",
           "model": "Opteron 6386 SE",
           "score": 3945,
           "est": false
         },
         {
-          "arch": "Opteron Bulldozer / Piledriver",
+          "arch": "Opteron Abu Dhabi (2012–2014)",
           "year": "2011–2014",
           "model": "Opteron 6380",
           "score": 3566,
           "est": false
         },
         {
-          "arch": "Opteron Bulldozer / Piledriver",
+          "arch": "Opteron Interlagos (2011–2012)",
           "year": "2011–2014",
           "model": "Opteron 6180 SE",
           "score": 2944,
           "est": false
         },
         {
-          "arch": "Opteron Bulldozer / Piledriver",
+          "arch": "Opteron Interlagos (2011–2012)",
           "year": "2011–2014",
           "model": "Opteron 6238",
           "score": 2704,
           "est": false
+        },
+        {
+          "arch": "Athlon MP (2001–2002)",
+          "year": 2001,
+          "model": "Athlon MP 1200",
+          "score": 94,
+          "est": true
+        },
+        {
+          "arch": "Athlon MP (2001–2002)",
+          "year": 2002,
+          "model": "Athlon MP 1800+",
+          "score": 120,
+          "est": true
+        },
+        {
+          "arch": "Athlon MP (2001–2002)",
+          "year": 2002,
+          "model": "Athlon MP 2000+",
+          "score": 130,
+          "est": true
+        },
+        {
+          "arch": "Opteron K8 (2003–2006)",
+          "year": 2003,
+          "model": "Opteron 248",
+          "score": 202,
+          "est": true
+        },
+        {
+          "arch": "Opteron K8 (2003–2006)",
+          "year": 2005,
+          "model": "Opteron 254",
+          "score": 276,
+          "est": true
+        },
+        {
+          "arch": "Opteron K8 (2003–2006)",
+          "year": 2005,
+          "model": "Opteron 275",
+          "score": 405,
+          "est": true
+        },
+        {
+          "arch": "Opteron K8 (2003–2006)",
+          "year": 2005,
+          "model": "Opteron 285",
+          "score": 478,
+          "est": true
+        },
+        {
+          "arch": "Opteron Barcelona/Shanghai (2007–2009)",
+          "year": 2007,
+          "model": "Opteron 2354",
+          "score": 854,
+          "est": true
+        },
+        {
+          "arch": "Opteron Barcelona/Shanghai (2007–2009)",
+          "year": 2007,
+          "model": "Opteron 2356",
+          "score": 892,
+          "est": true
+        },
+        {
+          "arch": "Opteron Barcelona/Shanghai (2007–2009)",
+          "year": 2008,
+          "model": "Opteron 2358 SE",
+          "score": 931,
+          "est": true
+        },
+        {
+          "arch": "Opteron Barcelona/Shanghai (2007–2009)",
+          "year": 2009,
+          "model": "Opteron 2384",
+          "score": 1048,
+          "est": true
+        },
+        {
+          "arch": "Opteron Magny-Cours (2010)",
+          "year": 2010,
+          "model": "Opteron 6128",
+          "score": 1552,
+          "est": true
+        },
+        {
+          "arch": "Opteron Magny-Cours (2010)",
+          "year": 2010,
+          "model": "Opteron 6136",
+          "score": 1862,
+          "est": true
+        },
+        {
+          "arch": "Opteron Magny-Cours (2010)",
+          "year": 2010,
+          "model": "Opteron 6168",
+          "score": 2212,
+          "est": true
+        },
+        {
+          "arch": "Opteron Magny-Cours (2010)",
+          "year": 2010,
+          "model": "Opteron 6172",
+          "score": 2444,
+          "est": true
+        },
+        {
+          "arch": "Opteron Magny-Cours (2010)",
+          "year": 2010,
+          "model": "Opteron 6176 SE",
+          "score": 2677,
+          "est": true
+        },
+        {
+          "arch": "Opteron Interlagos (2011–2012)",
+          "year": 2011,
+          "model": "Opteron 6220",
+          "score": 2051,
+          "est": true
+        },
+        {
+          "arch": "Opteron Interlagos (2011–2012)",
+          "year": 2011,
+          "model": "Opteron 6272",
+          "score": 3170,
+          "est": true
+        },
+        {
+          "arch": "Opteron Interlagos (2011–2012)",
+          "year": 2011,
+          "model": "Opteron 6276",
+          "score": 3419,
+          "est": true
+        },
+        {
+          "arch": "Opteron Interlagos (2011–2012)",
+          "year": 2011,
+          "model": "Opteron 6282 SE",
+          "score": 3667,
+          "est": true
+        },
+        {
+          "arch": "Opteron Abu Dhabi (2012–2014)",
+          "year": 2012,
+          "model": "Opteron 6320",
+          "score": 1903,
+          "est": true
+        },
+        {
+          "arch": "Opteron Abu Dhabi (2012–2014)",
+          "year": 2012,
+          "model": "Opteron 6344",
+          "score": 2714,
+          "est": true
+        },
+        {
+          "arch": "Opteron Abu Dhabi (2012–2014)",
+          "year": 2012,
+          "model": "Opteron 6348",
+          "score": 2902,
+          "est": true
+        },
+        {
+          "arch": "Opteron Abu Dhabi (2012–2014)",
+          "year": 2013,
+          "model": "Opteron 6366 HE",
+          "score": 3058,
+          "est": true
         }
       ],
-      "footnote": "口径：Cinebench R23 多核，单路（1P）。列按绝对分切：≥70000 旗舰 / 40000–70000 高端 / 18000–40000 主流 / <18000 入门；带 ~ 为数据库值或按同架构折算的估算。R23 只支持 128 核/256 线程，双路与 192C/384T 会被截断，因此不采用「双路分÷2」。服务器分数跨实验室差异可达 ±15%，只用于档位排序。"
+      "footnote": "口径：Cinebench R23 多核，单路（1P）。列按绝对分切：≥70000 旗舰 / 40000–70000 高端 / 18000–40000 主流 / <18000 入门；带 ~ 为按每核·GHz 系数外推的估算。既有 Opteron 行沿用 PassMark÷2 口径，比真实 R23 低约 20–25%，新补型号为保持排序一致沿用同口径；R23 有 128 核/256 线程上限，不采用双路分÷2。列是本表内定位，颜色是绝对档位。",
+      "replace": true
     }
-  ],
-  "dropSheets": [
-    "桌面CPU·特邀嘉宾"
-  ],
-  "dropIntelPro": true
+  ]
 }
