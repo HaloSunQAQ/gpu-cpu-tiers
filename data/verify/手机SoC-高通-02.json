@@ -1,0 +1,206 @@
+{
+  "sheet": "手机SoC·高通",
+  "part": 2,
+  "entries": [
+    {
+      "name": "骁龙 865+",
+      "score": 3132.0,
+      "est": true,
+      "row": "2020 · 9 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 7s Gen 4",
+      "score": 3010.0,
+      "est": true,
+      "row": "2025 · 9 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 6 Gen 4",
+      "score": 2991.0,
+      "est": true,
+      "row": "2025 · 9 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 7 Gen 3",
+      "score": 2955.0,
+      "est": true,
+      "row": "2023 · 6 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 778G Plus",
+      "score": 2861.0,
+      "est": true,
+      "row": "2021 · 12 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 855",
+      "score": 2852.0,
+      "est": true,
+      "row": "2019 · 7 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 6 Gen 3",
+      "score": 2850.0,
+      "est": true,
+      "row": "2024 · 7 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 780G",
+      "score": 2791.0,
+      "est": true,
+      "row": "2021 · 12 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 7s Gen 2",
+      "score": 2770.0,
+      "est": true,
+      "row": "2023 · 6 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 782G",
+      "score": 2761.0,
+      "est": true,
+      "row": "2022 · 6 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 778G",
+      "score": 2752.0,
+      "est": true,
+      "row": "2021 · 12 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 6s Gen 4",
+      "score": 2747.0,
+      "est": true,
+      "row": "2025 · 9 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 855+",
+      "score": 2721.0,
+      "est": true,
+      "row": "2019 · 7 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 6 Gen 1",
+      "score": 2613.0,
+      "est": true,
+      "row": "2022 · 6 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 7 Gen 1",
+      "score": 2607.0,
+      "est": true,
+      "row": "2022 · 6 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 4 Gen 4",
+      "score": 2212.0,
+      "est": true,
+      "row": "2025 · 9 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 4 Gen 5",
+      "score": 2138.0,
+      "est": true,
+      "row": "2026 · 4 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 4 Gen 2",
+      "score": 2132.0,
+      "est": true,
+      "row": "2023 · 6 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 6s Gen 3",
+      "score": 2074.0,
+      "est": true,
+      "row": "2024 · 7 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 845",
+      "score": 2046.0,
+      "est": true,
+      "row": "2018 · 7 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "sheet": "桌面GPU·NVIDIA",
+  "part": 1,
+  "entries": [
+    {
+      "name": "RTX 5090",
+      "score": 46923.0,
+      "est": false,
+      "row": "Blackwell (RTX 50)",
+      "col": "TITAN / 90",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "D V2",
+          "score": 46950.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "D",
+          "score": 48052.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 4090",
+      "score": 36328.0,
+      "est": false,
+      "row": "Ada (RTX 40)",
+      "col": "TITAN / 90",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "D",
+          "score": 34163.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 5080",
+      "score": 32995.0,
+      "est": false,
+      "row": "Blackwell (RTX 50)",
+      "col": "80",
+      "tier": 6,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 4080",
+      "score": 28173.0,
+      "est": false,
+      "row": "Ada (RTX 40)",
+      "col": "80",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "SUPER",
+          "score": 28304.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 5070",
+      "score": 22683.0,
+      "est": false,
+      "row": "Blackwell (RTX 50)",
+      "col": "70",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 27821.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 4070",
+      "score": 17887.0,
+      "est": false,
+      "row": "Ada (RTX 40)",
+      "col": "70",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "SUPER",
+          "score": 21035.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 22771.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti SUPER",
+          "score": 24314.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 3090",
+      "score": 19893.0,
+      "est": false,
+      "row": "Ampere (RTX 30)",
+      "col": "TITAN / 90",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 21832.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 3080",
+      "score": 17662.0,
+      "est": false,
+      "row": "Ampere (RTX 30)",
+      "col": "80",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "RTX 3080 12 GB",
+          "score": 18647.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 19629.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 5060",
+      "score": 13731.0,
+      "est": false,
+      "row": "Blackwell (RTX 50)",
+      "col": "60",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 15882.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti 8 GB",
+          "score": 15883.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti 16 GB",
+          "score": 16065.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "TITAN RTX",
+      "score": 15001.0,
+      "est": false,
+      "row": "Turing RTX 20",
+      "col": "TITAN / 90",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 3070",
+      "score": 13641.0,
+      "est": false,
+      "row": "Ampere (RTX 30)",
+      "col": "70",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 14872.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti GA102",
+          "score": 14872.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 2080",
+      "score": 11078.0,
+      "est": false,
+      "row": "Turing RTX 20",
+      "col": "80",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "SUPER",
+          "score": 11621.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 14622.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 4060",
+      "score": 10619.0,
+      "est": false,
+      "row": "Ada (RTX 40)",
+      "col": "60",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "Ti 16 GB",
+          "score": 13473.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti 8 GB",
+          "score": 13484.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 13484.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "TITAN V",
+      "score": 13217.0,
+      "est": false,
+      "row": "Pascal (GTX 10)",
+      "col": "TITAN / 90",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 3060",
+      "score": 8747.0,
+      "est": false,
+      "row": "Ampere (RTX 30)",
+      "col": "60",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "RTX 3060 8 GB",
+          "score": 7384.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "RTX 3060 12 GB",
+          "score": 8754.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "GA104",
+          "score": 8935.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 11709.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti GA103",
+          "score": 11709.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti GDDR6X",
+          "score": 12223.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "TITAN Xp",
+      "score": 10208.0,
+      "est": false,
+      "row": "Pascal (GTX 10)",
+      "col": "TITAN / 90",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 5050",
+      "score": 10205.0,
+      "est": false,
+      "row": "Blackwell (RTX 50)",
+      "col": "50",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 2070",
+      "score": 9088.0,
+      "est": false,
+      "row": "Turing RTX 20",
+      "col": "70",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "SUPER",
+          "score": 10169.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 1080",
+      "score": 7565.0,
+      "est": false,
+      "row": "Pascal (GTX 10)",
+      "col": "80",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 9955.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "TITAN X Pascal",
+      "score": 9844.0,
+      "est": false,
+      "row": "Pascal (GTX 10)",
+      "col": "TITAN / 90",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面显卡"
+    }
+  ]
+}

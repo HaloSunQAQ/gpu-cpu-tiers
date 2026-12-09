@@ -1,0 +1,127 @@
+{
+  "file": "data/verify/high-01.json",
+  "reviewedAt": "2026-12-09",
+  "standard": "同 SKU + 同指标（GPU=3DMark Time Spy Graphics；CPU=R23 多核单路；SoC=GB6 多核×0.95）+ 同平台；不同 SKU / 测试模式 / 宽区间无锚点 → reject 或 uncertain。corrected 仅 apply 时为单一数字字符串，reject/uncertain 置 null。",
+  "decisions": [
+    {
+      "sheet": "专业显卡·AMD",
+      "name": "Radeon Pro WX 7100",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "3781",
+      "confidence": 0.7,
+      "source": "https://topcpu.net/tr/cpu-c/radeon-pro-wx-3200-vs-radeon-pro-wx-7100",
+      "reason": "同 SKU（桌面 Radeon Pro WX 7100，Polaris 20/2304SP，1188/1243MHz，8GB GDDR5）、同指标（Time Spy，与本表 T400=1421 等既有行同一 topcpu 口径）。该值有独立上限锚点：同芯片 RX 580（2304SP@1340）TS Graphics 4354，按频率折算 WX 7100 ≈ 4040，故 3781–4040 为可信带，现表 4600 超过 RX 580 实测 6%，不成立。必须连带的结构改动：3781 < 4000，WX 7100 需从「主流」格（11行4列）移入「入门」格（11行5列），并与 WX 5100=2700 保持顺序一致。"
+    },
+    {
+      "sheet": "专业显卡·AMD",
+      "name": "Radeon Pro W7800",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "19600",
+      "confidence": 0.65,
+      "source": "https://www.gdm.or.jp/review/2023/0609/492231/2",
+      "reason": "已核对原文（エルミタージュ秋葉原 2023-06-09，同一测试平台、Time Spy 与 Time Spy Extreme 双预设）：W7800 比 RX 6800 高 20% 以上、W7900 高近 60%，W7900 比 W7800 高约 30%。锚点 RX 6800 TS Graphics=16151（gpu-monkey），20% 下限 → ≥19380，19600 落在区间内。同平台+同指标+锚点齐备，故 apply；现表 17000 只比 RX 6800 高 5%，与该实测直接矛盾。连带提示（不阻断本条）：按同一来源的 30% 关系，W7900（现 23197）应同步上调到约 25500，否则两行比值 1.18 与实测 1.30 不符，留待 W7900 单独复核。"
+    },
+    {
+      "sheet": "专业显卡·AMD",
+      "name": "Radeon Pro WX 3200",
+      "field": "score",
+      "decision": "uncertain",
+      "corrected": null,
+      "confidence": 0.4,
+      "source": "https://www.notebookcheck.net/GeForce-RTX-2070-Mobile-vs-Radeon-Pro-WX-3200-vs-GeForce-RTX-2080-Super-Mobile_9551_9941_10231.247598.0.html ; https://www.zhuangjitang.com/gpu/amd-pro-wx-3200/",
+      "reason": "来源对象经核为 AMD Radeon Pro WX 3200 **Mobile**（Polaris 12，640SP @1082MHz，笔记本平台），与本表桌面卡（boost 1295MHz）非同一 SKU/平台，notes 里「桌面版 640SP@1295、65W 与所测样本同档次」不成立（桌面卡为 50W，移动卡 1082MHz 比桌面 boost 低约 16%）。建议值 1050 又混用了两种口径：实测 TS Score 均值 1059 与 Graphics 均值 955，两者都不是 1050，属「总分当图形分」的测试模式混用。方向可信（640SP Polaris 12 与 RX 550 同级，桌面 WX 3200 应在 1100–1200，现 1450 偏高约 25%），但缺合规桌面锚点，故不 apply；建议按桌面 TS Graphics 实测重算（若以 RX 550 类 1050 起、clocks +16% 计约 1150），不要直接用 1050。"
+    },
+    {
+      "sheet": "专业显卡·AMD",
+      "name": "Radeon Pro WX 3100",
+      "field": "score",
+      "decision": "reject",
+      "corrected": null,
+      "confidence": 0.25,
+      "source": "https://www.notebookcheck.pl/AMD-Radeon-Pro-WX-3100-Mobile.289490.0.html ; https://2pick.xyz/laptops/gpus/847",
+      "reason": "两个来源均为笔记本条目（URL 明确 WX-3100-Mobile / laptops-gpus），平台不符；且建议值 900 实质取的是移动样本 TS **Score** 918 而非本表口径的 Graphics 820，属测试模式错配。notes 的自证逻辑也不成立：1200 既不反超 WX 4100（1600）、也不与 WX 2100（1000）倒挂，不存在「必须同时下调」的结构约束。无任何同 SKU 同平台锚点，reject；若日后重算，参照桌面 512SP@1223（1.25TF，约为 RX 550 级 0.82）粗估 850–950，但需实测来源。"
+    },
+    {
+      "sheet": "专业显卡·NVIDIA",
+      "name": "RTX PRO 6000 Blackwell",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "51776",
+      "confidence": 0.85,
+      "source": "https://www.techspot.com/news/107947-nvidia-rtx-pro-6000-quietly-beats-rtx-5090.html",
+      "reason": "独立核对到同一组数据（r/nvidia Privaterbok 实机，gamegpu/TechSpot 转述）：RTX PRO 6000 Blackwell Workstation Edition 默认频率 Time Spy 51776 / TS Extreme 28009，超频后 54300 / 30019。同 SKU（24064 CUDA / 96GB GDDR7 / 600W 工作站版）、同指标（Time Spy）、同平台（桌面）。表内自证同向：PRO 5000 Blackwell=33196，实测比 1.56 合理；现表 42269 比 5090（46923）还低 10%，与「快 10–15%」相反。故 apply。结构提示：42269 更像 300W Max-Q 版，若表内要同时收录 Max-Q，应另起一行在 variants 标注，不与 600W 版共用一行。"
+    },
+    {
+      "sheet": "专业显卡·NVIDIA",
+      "name": "RTX 5000 Ada",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "27518",
+      "confidence": 0.9,
+      "source": "https://www.element3ds.com/thread-524907-1-1.html",
+      "reason": "原文逐字核对：同一台测试机（R550 U5 / 552.22，2560×1440），Time Spy「显卡分数」RTX 5000 Ada=27518、RTX A6000=18892、RTX 2000 Ada=8289。同 SKU（桌面 AD103，32GB，250W）、同指标（显卡分数=Graphics）、同平台（同机、只换卡），完全合规。该源可用本表交叉校准：A6000 18892 vs 本表 17848（+5.8%）、2000 Ada 8289 vs 8147（+1.7%），唯独 5000 Ada 差 27%，且 4500 Ada（19844）与 5000 Ada 的 CUDA 10240 vs 7680 差距必须在 35% 左右，按 27518 反推 4500 Ada≈20000，与本表 19844 吻合。apply；仍属旗舰列/tier 6-7 区间，无需移格。"
+    },
+    {
+      "sheet": "专业显卡·NVIDIA",
+      "name": "T2000",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "3284",
+      "confidence": 0.7,
+      "source": "https://laptopmedia.com/cn/video-card/nvidia-quadro-t2000-4gb-gddr5/",
+      "reason": "原文写明「3DMark Time Spy / Graphics score 3284 (最好的)」，正是本表口径；规格对得上 TU117 1024SP、1575/1785MHz、60W、4GB GDDR5。T2000 本来就是移动专业卡，表内这一行即该 SKU，故不存在平台错配。现表 4500 高约 37%，无来源支撑。连带提示：本行下调后与 T1000（另一条 3073）比值变为 1.07，而两者规格比（1024×1785 / 896×1395）约 1.46——差异来自 60W 笔记本样本的功耗墙与桌面 50W 卡散热不同，属实测与理论的口径差，建议保留实测值并在档位说明里注明 T2000 为移动版。"
+    },
+    {
+      "sheet": "专业显卡·NVIDIA",
+      "name": "T1000",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "3073",
+      "confidence": 0.75,
+      "source": "https://www.topcpu.net/gpu-c/t1000-vs-t400",
+      "reason": "已核对原页：T1000（桌面，896SP，1065/1395MHz，50W，4GB GDDR6）3DMark Time Spy=3073、TS Extreme=1406；同页 T400=1421/670，与本表既有 T400=1421 完全一致——说明本表该段本来就用这套 topcpu 值，口径自洽。横向校验：GTX 1650（896SP@1665）TS Graphics 约 3700，按 1395/1665 折算约 3100，与 3073 吻合。现表 3700 高约 20%，且会让 T400(1421)/T600(~2400)/T1000 的单位核心效率跳变。唯一保留：topcpu 未标注该值是 Graphics 还是总分，本表低端卡（P400/P620/P1000/T400）全部同源，故按同源一致性接受。"
+    },
+    {
+      "sheet": "手机SoC·华为",
+      "name": "麒麟 960",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "1311",
+      "confidence": 0.7,
+      "source": "https://www.neoteo.com/en/huawei/p10 + https://www.cpu-monkey.com/en/cpu-hisilicon_kirin_960",
+      "reason": "cpu-monkey 的 GB6 多核页已核对：HiSilicon Kirin 960 8C8T @2.40GHz = 1393；NeoTeo 华为 P10 页 406/1380；cpudb 1385。取 1380 下限 ×0.95 = 1311，同指标（GB6 多核）、同平台（手机）、同 SKU，符合本表「GB6 多核 ×0.95」口径。现表 1090 来自 NanoReview 1147，而该页自注样本 <3（2023 年 Mate 9 单次跑分），可靠性最弱。表内自证：麒麟 970 记 1536，与 960 同为 4×A73 2.36G + 4×A53 1.84G，单核 420 vs 403 只差 4%，多核差 41% 不合理。1311 仍在 1000–2000 档/tier 2，无需移格。"
+    },
+    {
+      "sheet": "手机SoC·联发科",
+      "name": "天玑 8300Ultra",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "4006",
+      "confidence": 0.62,
+      "source": "https://nanoreview.net/en/soc/mediatek-dimensity-8300",
+      "reason": "已核对原页：Geekbench 6 多核 4217（Samples 50 tests），页尾明确「Dimensity 8300 Ultra is identical to the Dimensity 8300 (without Ultra) regarding technical specifications and performance」；4217×0.95=4006，同指标（GB6 多核×0.95）、同平台、且来源页直接覆盖 Ultra SKU，合规。决定性的同硅片校验：本表三行实为同一颗芯片——8300 取 4217（NanoReview，soc.csv 明载）、8350 取 4313（NanoReview 口径，表内 4097）、Ultra 取 5084（极客湾台架峰值，表内 4830）。三兄弟中两个在 GB6 4217–4313，唯 Ultra 高出 19%，是本行的方法学离群值；改成 4006 后三行 4006/4097/4006 收敛到 2% 内，且每行数值都可回溯到自身登记来源（现 4830 无法由本行登记来源复现）。落档不变（4000–8000）。副作用：2024 格内 Ultra(4006) 会略低于 8350(4097)，因两者同硅片可接受，但需按分数重排格内顺序。"
+    },
+    {
+      "sheet": "手机SoC·联发科",
+      "name": "天玑 8300",
+      "field": "score",
+      "decision": "reject",
+      "corrected": null,
+      "confidence": 0.3,
+      "source": "https://www.socpk.com/geekbench-6",
+      "reason": "与本文件「天玑 8300Ultra→4006」互斥：两条同时 apply 会把同硅片的两行数值对调，造成 2023 年 8300 反超 2024 年 8300Ultra，属结构性自相矛盾，只能取其一。本条不可取的原因有三：(1) 已核对极客湾 SOCPK geekbench-6 数据，其中并无「天玑 8300」条目，只有「天玑 8300Ultra 1587/5084」与「天玑 1200(8050) 1105/3252」，即 4830 是从 Ultra 行搬运来的，不是本行的同 SKU 实测；(2) 本行在 soc.csv 登记的来源是 NanoReview（4217，n=50），4006 正是其 ×0.95 结果，数值可回溯、无需改动；(3) 若坚持改用极客湾台架口径，则应同时把 8350（4313）一并改写，属整族口径迁移，不能单改一行。故 reject，维持 4006。"
+    },
+    {
+      "sheet": "手机SoC·联发科",
+      "name": "天玑 8050",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "3089",
+      "confidence": 0.85,
+      "source": "https://www.socpk.com/chart/geekbench-6 ; https://nanoreview.net/en/soc/mediatek-dimensity-8050 ; https://nanoreview.net/en/soc/mediatek-dimensity-1200",
+      "reason": "已核对极客湾 SOCPK 原始数据：该芯片被合并记为「天玑 1200(8050)」，GB6 单核 1105 / 多核 3252，×0.95 = 3089——注意这是 SOCPK 对 8050 本行的直接记分，不是跨行搬运，同 SKU 同指标成立。NanoReview 亦证实 8050 为 1200 的改名版（1×A78 3.0 + 3×A78 2.6 + 4×A55 2.0，Mali-G77 MP9@886，LPDDR4X 2133），单核几乎相同（1146 vs 1143），而多核 2336 vs 3353 相差 30%，与其自身单核持平的事实矛盾，属降频/样本异常。表内 天玑 1200 已是 3089，改后两行一致。落档不变（2000–4000）。"
+    }
+  ]
+}

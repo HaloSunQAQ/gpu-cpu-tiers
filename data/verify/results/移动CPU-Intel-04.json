@@ -1,0 +1,58 @@
+{
+  "file": "移动CPU-Intel-04.json",
+  "sheet": "移动CPU·Intel",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "i7-8850H",
+      "field": "score",
+      "current": 4984.0,
+      "suggested": 5800.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.com/i5-8400H-vs-i3-8109U-vs-i7-8850H_9572_10066_9578.247552.0.html",
+      "note": "Notebookcheck 该型号 Cinebench R23 多核实测均值 5742 分（n=15，另一页 n=35 同为 5742），本表记 4984，低约 13%。另有明显排序倒挂：i7-8750H（2.2/4.1GHz，6C/12T，45W）记 6297，而规格更高的 i7-8850H（2.6/4.3GHz，同核心/线程/TDP）记 4984，反低 21%，物理上不成立。按 R23 多核实测应在 5700-6000。"
+    },
+    {
+      "name": "i5-8400H",
+      "field": "score",
+      "current": 4035.0,
+      "suggested": 4500.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.com/i5-8400H-vs-i3-8109U-vs-i7-8850H_9572_10066_9578.247552.0.html",
+      "note": "Notebookcheck 表中 i5-8400H 的 Cinebench R23 多核为 4657 分（该页三列对比中数值归属明确：8400H=4657 / i3-8109U=2004 / i7-8850H=5742），本表 4035 低约 13-15%。同时同批 i5-8300H（2.3/4.0GHz）记 4417，而 8400H（2.5/4.2GHz，同为 4C/8T 45W）记 4035，反低 8.7%，属排序倒挂。建议取 4500（介于实测 4657 与同代 8300H 之间）。"
+    },
+    {
+      "name": "i5-10400H",
+      "field": "score",
+      "current": 5031.0,
+      "suggested": 5400.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/4600M-vs-i5-10400H-vs-i5-10200H_4211_11958_12747.247596.0.html",
+      "note": "与同批 i5-10200H 构成倒挂：两者同为 4C/8T、45W、6MB L3、Comet Lake，但 10400H 频率更高（2.6/4.6GHz vs 2.4/4.1GHz），不存在更慢的理由。本表 10200H 记 5320（与 Notebookcheck 实测均值 5372 一致，可作基准），10400H 却记 5031，低 5.4%（相对差距约 7%）。建议按 10200H 基准上修至 5400 左右。"
+    },
+    {
+      "name": "i7-7700HQ",
+      "field": "score",
+      "current": 3958.0,
+      "suggested": 4300.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/i5-8400H-vs-i7-7700HQ-vs-i3-8100H_9572_8400_10058.247596.0.html",
+      "note": "与同批 i7-6700HQ 构成倒挂：同为 4C/8T、45W、6MB L3，7700HQ 频率更高（2.8/3.8GHz vs 2.6/3.5GHz），却记 3958 低于 6700HQ 的 4239（低 7.1%）。两者必有一错，综合 Notebookcheck 各页数据倾向 6700HQ 略偏高（约 3900-4000）、7700HQ 略偏低（约 4200-4300）。建议 7700HQ 上修至 4300，并复核 6700HQ 是否下调。"
+    },
+    {
+      "name": "i7-6700HQ",
+      "field": "row",
+      "current": "2016 · Skylake 移动版",
+      "suggested": "2015 · Skylake 移动版",
+      "severity": "medium",
+      "source": "https://www.kaldata.com/%d1%85%d0%b0%d1%80%d0%b4%d1%83%d0%b5%d1%80/%d0%bf%d1%80%d0%be%d0%b4%d1%83%d0%ba%d1%82%d0%be%d0%b2%d0%b0-%d0%b3%d0%b0%d0%bc%d0%b0-%d0%b8-%d1%81%d1%80%d0%be%d0%ba%d0%be%d0%b2%d0%b5-%d0%b7%d0%b0-%d0%b4%d0%b5%d0%b1%d1%8e%d1%82%d0%b0-%d0%bd%d0%b0-101002.html",
+      "note": "Skylake-H 首批型号（含 i7-6700HQ）于 2015 年 9 月登场，i7-6700HQ 实际为 2015Q3 产品，2015 年 10 月已有整机（MSI GS60/GS70 6QE）上市，非 2016。本表其余代际行均按架构/产品发布年标注（Kaby Lake 2017、Coffee Lake 移动 2018、CFL-R 2019、Comet Lake 2020 均与发布年吻合），按同一约定 Skylake 移动版应为 2015。"
+    }
+  ],
+  "unverifiable": [
+    "i7-4700MQ",
+    "i7-8569U",
+    "i5-8279U",
+    "i7-9850H"
+  ]
+}

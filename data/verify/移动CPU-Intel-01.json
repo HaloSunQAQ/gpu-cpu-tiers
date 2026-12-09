@@ -1,0 +1,272 @@
+{
+  "sheet": "移动CPU·Intel",
+  "part": 1,
+  "entries": [
+    {
+      "name": "Ultra 9 285H",
+      "score": 22192.0,
+      "est": false,
+      "row": "2024–2025 · Ultra 200 (Arrow/Lunar Lake)",
+      "col": "9 系",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "X",
+          "score": 38999.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra 9 290HX",
+      "score": 38581.0,
+      "est": false,
+      "row": "2025–2026 · Ultra 200 Plus / Ultra 300",
+      "col": "9 系",
+      "tier": 6,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-14900HX",
+      "score": 31592.0,
+      "est": false,
+      "row": "2024 · Raptor Lake Refresh 移动版",
+      "col": "9 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-13980HX",
+      "score": 31314.0,
+      "est": false,
+      "row": "2023 · Raptor Lake 移动版",
+      "col": "9 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra 9 275HX",
+      "score": 31244.0,
+      "est": false,
+      "row": "2024–2025 · Ultra 200 (Arrow/Lunar Lake)",
+      "col": "9 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-13950HX",
+      "score": 30317.0,
+      "est": false,
+      "row": "2023 · Raptor Lake 移动版",
+      "col": "9 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-13900H",
+      "score": 18260.0,
+      "est": false,
+      "row": "2023 · Raptor Lake 移动版",
+      "col": "9 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "K",
+          "score": 20855.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "X",
+          "score": 29473.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra 7 270HX",
+      "score": 28042.0,
+      "est": false,
+      "row": "2025–2026 · Ultra 200 Plus / Ultra 300",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra 7 265U",
+      "score": 12311.0,
+      "est": false,
+      "row": "2024–2025 · Ultra 200 (Arrow/Lunar Lake)",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "H",
+          "score": 19013.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "HX",
+          "score": 27881.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-13850HX",
+      "score": 25815.0,
+      "est": false,
+      "row": "2023 · Raptor Lake 移动版",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra 7 255U",
+      "score": 11888.0,
+      "est": false,
+      "row": "2024–2025 · Ultra 200 (Arrow/Lunar Lake)",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "H",
+          "score": 20521.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "HX",
+          "score": 25611.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-14650HX",
+      "score": 23782.0,
+      "est": false,
+      "row": "2024 · Raptor Lake Refresh 移动版",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra X7 368H",
+      "score": 23725.0,
+      "est": false,
+      "row": "2025–2026 · Ultra 200 Plus / Ultra 300",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-14700HX",
+      "score": 22166.0,
+      "est": false,
+      "row": "2024 · Raptor Lake Refresh 移动版",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-12950HX",
+      "score": 21471.0,
+      "est": false,
+      "row": "2022 · Alder Lake 移动版",
+      "col": "9 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra X7 358H",
+      "score": 21056.0,
+      "est": false,
+      "row": "2025–2026 · Ultra 200 Plus / Ultra 300",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-12900H",
+      "score": 16503.0,
+      "est": false,
+      "row": "2022 · Alder Lake 移动版",
+      "col": "9 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "K",
+          "score": 18257.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "X",
+          "score": 20977.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-13650HX",
+      "score": 20973.0,
+      "est": false,
+      "row": "2023 · Raptor Lake 移动版",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra 5 245HX",
+      "score": 20937.0,
+      "est": false,
+      "row": "2024–2025 · Ultra 200 (Arrow/Lunar Lake)",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-13600H",
+      "score": 14949.0,
+      "est": false,
+      "row": "2023 · Raptor Lake 移动版",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "X",
+          "score": 20233.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    }
+  ]
+}

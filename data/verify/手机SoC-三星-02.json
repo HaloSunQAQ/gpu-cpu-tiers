@@ -1,0 +1,76 @@
+{
+  "sheet": "手机SoC·三星",
+  "part": 2,
+  "entries": [
+    {
+      "name": "Exynos 8890",
+      "score": 1047.0,
+      "est": true,
+      "row": "2016 · 2 颗",
+      "col": "7 / 8 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 9610",
+      "score": 970.0,
+      "est": true,
+      "row": "2018 · 4 颗",
+      "col": "Exynos 9 系 （旧旗舰）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 7904",
+      "score": 926.0,
+      "est": true,
+      "row": "2019 · 6 颗",
+      "col": "7 / 8 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 7885",
+      "score": 819.0,
+      "est": true,
+      "row": "2018 · 4 颗",
+      "col": "7 / 8 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 850",
+      "score": 794.0,
+      "est": true,
+      "row": "2020 · 1 颗",
+      "col": "7 / 8 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 7884B",
+      "score": 762.0,
+      "est": true,
+      "row": "2019 · 6 颗",
+      "col": "7 / 8 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 7870",
+      "score": 467.0,
+      "est": true,
+      "row": "2016 · 2 颗",
+      "col": "7 / 8 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

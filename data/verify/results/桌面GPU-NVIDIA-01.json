@@ -1,0 +1,26 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/桌面GPU-NVIDIA-01.json",
+  "sheet": "桌面GPU·NVIDIA",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "TITAN V",
+      "field": "row",
+      "current": "Pascal (GTX 10)",
+      "suggested": "Volta",
+      "severity": "low",
+      "source": "https://www.expreview.com/58164.html",
+      "note": "TITAN V 是 Volta 架构（GV100 核心，5120 CUDA + HBM2），与 Pascal 的 GP102/GP104 不是同一代；现表把它放进「Pascal (GTX 10)」行，代际归属错误。该行内其余 TITAN（TITAN X Pascal、TITAN Xp）确为 Pascal，仅 TITAN V 一条越代。因整本天梯目前没有 Volta 行（专业卡/NVIDIA 各分片均无），建议单开「Volta」行或至少改标为「Volta (TITAN V)」；分数与列位（TITAN / 90）无需变动。"
+    }
+  ],
+  "unverifiable": [
+    "TITAN V",
+    "TITAN X Pascal",
+    "RTX 5090 D V2",
+    "RTX 4090 D",
+    "RTX 3060 GA104",
+    "RTX 3070 Ti GA102",
+    "RTX 3060 Ti GA103",
+    "RTX 3060 Ti GDDR6X"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/移动CPU-Intel-05.json",
+  "sheet": "移动CPU·Intel",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "i3-8130U",
+      "field": "score",
+      "current": 2124.0,
+      "suggested": 1720.0,
+      "severity": "high",
+      "source": "https://www.cpu-monkey.com/de/compare_cpu-intel_core_i3_8130u-vs-intel_core_i3_10110u",
+      "note": "先厘清来源：本批数值基本是照 topcpu/cpudb 一系的表抄的（i3-8130U 2124、i3-8145U 1720、i5-6200U 1694 都能在 topcpu 对比页对上），所以 2124 不是抄错，而是该源本身给高了。反证三条：①CPU-Monkey（同页 cpugate 一致）给 i3-8130U Cinebench R23 多核 1391；②Notebookcheck 给 i3-8130U 的 Cinebench R20 多核只有 774（R20→R23 约 2.3–2.4 倍，折 R23 约 1780–1860）；③物理标定：i3-8130U 为 2C/4T、单核睿频 3.4GHz、全核约 2.8GHz，同架构同全核频率档的 i5-6200U（2.3/2.8）实测 1694–1706，Kaby 对 Skylake 的 IPC 增益有限，合理落点就在 1700–1850。而库内 i3-8145U（2.1/3.9，更快）只有 1720，i3-8130U 却高 23.5%，同批自相矛盾。建议收到 1720（与 i3-8145U 持平；若坚持保留 Kaby R 略低一档，取 1700 亦可），不要采用 CPU-Monkey 的 1391——该值低于更慢的 i5-6200U，疑为单机降频样本。"
+    },
+    {
+      "name": "i7-6500U",
+      "field": "score",
+      "current": 2072.0,
+      "suggested": 1858.0,
+      "severity": "high",
+      "source": "https://cpugate.com/zh/cpu-comparison/intel_core_i7-6500u-vs-intel_core_i7-6700hq",
+      "note": "i7-6500U 规格 2C/4T、2.5GHz 基频、3.1GHz 单核睿频、4MB L3、15W。CPU-Monkey 与 cpugate 两处独立给出 Cinebench R23 多核 1858（CPU-Monkey 的 R23 榜单里 i7-6500U 也正好排在 i5-7360U 1866 与 Core 2 Quad Q9700 1858 之间），库内 2072 高出 11.5%，已越 10% → high。旁证：i5-7200U 同为 2C/4T、2.5/3.1GHz、3MB L3，各源 R23 多核 1927 上下，i7-6500U 因多 1MB L3 通常与之基本持平或略低，绝无高 6% 的道理；本批把 i7-6500U(2072) 排在 i5-7200U(2040)、i3-8130U(2124) 之下的关系也不成立。建议下调到 1858–1920 区间（取 1858）。"
+    },
+    {
+      "name": "i5-7200U",
+      "field": "score",
+      "current": 2040.0,
+      "suggested": 1927.0,
+      "severity": "medium",
+      "source": "https://www.cpu-monkey.com/de/benchmark-intel_core_i5_7200u-cinebench_r23_multi_core",
+      "note": "CPU-Monkey 与 cpugate 均给 i5-7200U（2.5/3.1GHz、3MB L3）Cinebench R23 多核 1927；Notebookcheck 的复核值更低（median 1699，min 1610/max 1911，多为轻薄本长时降频数据，偏保守）。库内 2040 比 1927 高 5.9%，落在 5–10% → medium。关键内部矛盾：库内 i5-7200U(2040) 反而高于 i7-7500U(1952)，而两者同为 2C/4T、同为 3MB L3、7500U 基频 2.7GHz 明显更高，i7 不该低于 i5；这是把 2040 这个偏高值塞进 1952 之上的结果。建议 2040 → 1927（或与 i7-7500U 拉开约 3–5%，取 1880 亦可）。"
+    },
+    {
+      "name": "i5-4200M",
+      "field": "score",
+      "current": 1441.0,
+      "suggested": 1618.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/4200M-vs-A8-5545M-vs-4400E_4214_3748_4476.247596.0.html",
+      "note": "i5-4200M 为 2C/4T、2.5GHz 基频、3.1GHz 单核睿频（双核 3.0GHz）、3MB L3、37W。Notebookcheck 记录其 Cinebench R23 多核 1618 分（同页 i5-4300M 为 1731，比值 1.07，与两者频率差吻合）。库内 1441 低了 10.9%，方向上属估分偏低（est=true）。内部矛盾更明显：同批 i3-4000M（2.4GHz、无睿频）给到 1415，与 i5-4200M 只差 1.8%，而两者实测睿频差 0.7GHz、真实差距应在 15–20%，说明 i5-4200M 估低或 i3-4000M 估高（i3-4000M 无独立源可核，暂列 unverifiable）。建议 i5-4200M 上调到 1600–1640（取 1618）。注：Notebookcheck 该值样本较薄，故标 medium 而非 high。"
+    },
+    {
+      "name": "i3-8130U",
+      "field": "row",
+      "current": "2018 · Coffee Lake 移动版",
+      "suggested": "2018 · Kaby Lake Refresh 移动版",
+      "severity": "medium",
+      "source": "https://www.cpu-monkey.com/de/compare_cpu-intel_core_i3_8130u-vs-intel_core_i3_10110u",
+      "note": "架构标注错误：CPU-Monkey 明确写 i3-8130U 的「CPU Gruppe = Intel Core i 8000U (KL)」「Architektur = Kaby Lake U Refresh」，Intel ARK 也归其为 Kaby Lake Refresh（代号 Kaby Lake，2C/4T、2.2/3.4GHz、4MB L3、BGA1356），并非 Coffee Lake——Coffee Lake 移动端是 6 核 H 系列（i7-8750H 一类）。同批 i3-8145U 同样被写成 Coffee Lake，实为 Whiskey Lake（BGA1528、2.1/3.9GHz）；若库里 8250U/8550U 等也统一标了 Coffee Lake，则属整行命名问题，建议把 8 代 U 系列一行改名为「Kaby Lake Refresh / Whiskey Lake 移动版」并全表同步，而非只改这两条，以免与相邻批次打架。"
+    }
+  ],
+  "unverifiable": [
+    "i7-3610QM",
+    "i7-2720QM",
+    "i3-4000M",
+    "i5-3210M",
+    "i3-3110M",
+    "i5-2520M",
+    "i3-2310M",
+    "i7-620M",
+    "i5-520M"
+  ]
+}

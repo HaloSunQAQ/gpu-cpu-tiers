@@ -1,0 +1,213 @@
+{
+  "sheet": "桌面CPU·AMD",
+  "part": 3,
+  "entries": [
+    {
+      "name": "R5 1600",
+      "score": 6233.0,
+      "est": false,
+      "row": "2017 · Zen",
+      "col": "R5",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "X",
+          "score": 6409.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R3 4100",
+      "score": 6064.0,
+      "est": false,
+      "row": "2019 · Zen 2",
+      "col": "R3",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R3 4300GE",
+      "score": 5730.0,
+      "est": false,
+      "row": "2019 · Zen 2",
+      "col": "R3",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 2400G",
+      "score": 4801.0,
+      "est": false,
+      "row": "2018 · Zen+",
+      "col": "R5",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 1500X",
+      "score": 4641.0,
+      "est": false,
+      "row": "2017 · Zen",
+      "col": "R5",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 1400",
+      "score": 4017.0,
+      "est": false,
+      "row": "2017 · Zen",
+      "col": "R5",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R3 2200G",
+      "score": 3586.0,
+      "est": false,
+      "row": "2018 · Zen+",
+      "col": "R3",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R3 1300X",
+      "score": 3464.0,
+      "est": false,
+      "row": "2017 · Zen",
+      "col": "R3",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "FX-9590",
+      "score": 3392.0,
+      "est": true,
+      "row": "2012 · Vishera",
+      "col": "R9",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "FX-8350",
+      "score": 3150.0,
+      "est": true,
+      "row": "2012 · Vishera",
+      "col": "R7",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R3 1200",
+      "score": 3010.0,
+      "est": false,
+      "row": "2017 · Zen",
+      "col": "R3",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "FX-8320",
+      "score": 2963.0,
+      "est": true,
+      "row": "2012 · Vishera",
+      "col": "R7",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "FX-8150",
+      "score": 2600.0,
+      "est": true,
+      "row": "2011 · FX",
+      "col": "R7",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "FX-6300",
+      "score": 2077.0,
+      "est": true,
+      "row": "2012 · Vishera",
+      "col": "R5",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Phenom II X6 1100T",
+      "score": 1826.0,
+      "est": true,
+      "row": "2010 · Phenom II X6 / Athlon II",
+      "col": "R7",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Phenom II X6 1090T",
+      "score": 1800.0,
+      "est": true,
+      "row": "2010 · Phenom II X6 / Athlon II",
+      "col": "R7",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "FX-6100",
+      "score": 1751.0,
+      "est": true,
+      "row": "2011 · FX",
+      "col": "R5",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "A10-6800K",
+      "score": 1326.0,
+      "est": true,
+      "row": "2013 · FX-9590",
+      "col": "R3",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "FX-4300",
+      "score": 1307.0,
+      "est": true,
+      "row": "2012 · Vishera",
+      "col": "R3",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Athlon X4 760K",
+      "score": 1281.0,
+      "est": true,
+      "row": "2013 · FX-9590",
+      "col": "R3",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "file": "data\\verify\\桌面GPU-AMD-03.json",
+  "sheet": "桌面GPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "HD 5850",
+      "field": "score",
+      "current": 544,
+      "suggested": 690,
+      "severity": "high",
+      "source": "https://www.computerbase.de/artikel/grafikkarten/bericht-radeon-hd-6800.1353/seite-13",
+      "note": "ComputerBase《Radeon HD 6800》Performancerating（1xAA/4xAA/8xAA）：HD 5870 99.7/97.5/97.2、HD 6870 92.4/94.0/93.8、HD 5850 85.5/82.1/82.1、HD 6850 78.6/79.9/80.5，即 HD 5850 应比 HD 6850 快约 5-9%、比 HD 6870 慢约 10-11%。按本表 HD 6850=620、HD 6870=752、HD 5870=877 折算，HD 5850 应在 670-745（中位约 690），现 544 只有 HD 6850 的 88%，不仅数值偏低约 27%，还与本条自身的档位列 (col=800，快于 HD 6850 的 col=700) 自相矛盾。补充：HD 5850 为 TeraScale 2（RV870），不支持 DX12，3DMark Time Spy 根本无法运行，因此 est=false 的标记本身也不成立（该分数必为估算）。同一尺度下 HD 6850(620)、HD 6790(520) 也偏低约 12-15%，但二者相互比值（620/520≈1.19，实测约 1.14）基本自洽，故未单列。"
+    },
+    {
+      "name": "HD 6770",
+      "field": "score",
+      "current": 340,
+      "suggested": 530,
+      "severity": "high",
+      "source": "https://www.3dcenter.org/print/book/export/html/5388",
+      "note": "3DCenter 2012-02-15《Launch-Analyse: Radeon HD 7750 & 7770》汇总 ComputerBase / HT4U / TechPowerUp 三篇实测（以 HD 5750/6750=100% 为基准）：HD 5770/6770 为 121%/110%/117%，HD 7750 为 115%/104%/113%，并明确写道 7750 仍“minimal langsamer als die Radeon HD 5770/6770”。本表 HD 7750=513（est=false，与 gpu-monkey 1196、topcpu/cpudb 513 的公开数据一致），HD 6770 却只有 340，落差 51%，与实测（两者基本同速，6770 甚至略快）完全不符。按 513×(121/115、110/104、117/113) 折算应为 530-542，取 530。注意：若采纳 530，则 HD 6790(520) 需同步上修至约 600（实测 6790 比 6770 快约 14%），否则出现新的倒挂；HD 6770 同为 TeraScale 2，无法跑 Time Spy。"
+    },
+    {
+      "name": "HD 6750",
+      "field": "score",
+      "current": 320,
+      "suggested": 450,
+      "severity": "high",
+      "source": "https://www.3dcenter.org/print/book/export/html/5388",
+      "note": "同一 3DCenter 汇总表：以 HD 5750/6750=100% 计，HD 7750 为 115%/104%/113%，即 HD 7750 仅比 HD 6750 快约 10-13%。本表 HD 7750=513 而 HD 6750=320（差 60%），明显偏低。按 513×(100/115、100/104、100/113) 折算应为 438-493，中位约 460，建议 450（保持低于 HD 6770 的 530，两者同芯片 Juniper、实测比值约 1.16）。HD 6750 为 TeraScale 2（Juniper 重命名），无 Time Spy 实测可用。"
+    }
+  ],
+  "unverifiable": [
+    "HD 6970",
+    "HD 6990",
+    "HD 6950",
+    "HD 5870",
+    "HD 6870",
+    "HD 6850",
+    "HD 6790",
+    "HD 4890",
+    "HD 5830",
+    "HD 4870",
+    "HD 4850",
+    "HD 4830"
+  ]
+}

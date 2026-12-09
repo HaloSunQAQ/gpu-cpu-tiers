@@ -1,0 +1,110 @@
+[
+  {
+    "sheet": "桌面CPU·AMD",
+    "name": "A10-7850K",
+    "field": "score",
+    "current": 1227.0,
+    "suggested": 1700.0,
+    "source": "https://www.notebookcheck.net/AMD-A-Series-A10-7850K-APU-Desktop.112876.0.html",
+    "note": "Notebookcheck 实测该 CPU：Cinebench R20 多核 681 分（R15 多核 318、单核 86）。同一颗芯片的 R20→R23 换算系数约 2.5（可用 i9-9900K R20 5100→R23 12600、i5-9600K R20 2600→R23 6590 交叉验证），故 R23 多核应在 1700 左右。本表 1227 偏低约 28%。旁证：本表同列 i3-2100 记 1710，而 Kaveri A10-7850K 与该档属同一水平（NB 评测原文亦称其性能与 Haswell 桌面 i3 相当）。疑点性质：本批 2006–2014 段整体约为实测口径的 0.6–0.65 倍（下方 Athlon II 三条亦同），像是在拟合标尺上整段偏低，建议按同一系数整段校正，而非只改本条。"
+  },
+  {
+    "sheet": "桌面CPU·AMD",
+    "name": "Athlon II X4 640",
+    "field": "score",
+    "current": 935.0,
+    "suggested": 1470.0,
+    "source": "https://www.cpu-monkey.com/en/cpu-amd_athlon_ii_x4_640",
+    "note": "cpu-monkey 该型号 Cinebench R23 多核 1471（单核 389），R20 多核记 582–606；hwbot 记录 Athlon II X4 640 @3770MHz 的 Cinebench R20 为 741cb（https://esports.hwbot.org/benchmarks/cinebench_-_r20/rankings ），按频率折算回 3.0GHz 约 590cb，×2.5≈1475，与 1471 吻合，两条独立数据支持 1450–1500。本表 935 偏低约 36%。同批 645/620 的 R23 值与该型号严格按频率等比（1520/1471=3.1/3.0，1275/1471=2.6/3.0），可互相印证标尺一致。"
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "name": "Core 5 120F",
+    "field": "row",
+    "current": "2025–2026 · Ultra 200S Plus",
+    "suggested": "2025 · Raptor Lake（Core 系列，LGA-1700）",
+    "source": "https://www.intel.com/content/www/us/en/products/sku/245111/intel-core-5-processor-120f-18m-cache-up-to-4-50-ghz/specifications.html",
+    "note": "120F 是 2025 Q3 上市的 Raptor Lake 系产品：6 个 P 核 + 0 个 E 核、12 线程、4.5GHz、Intel 7、LGA-1700、65W/110W、支持 DDR4-3200（topcpu 亦记 2025-06、LGA-1700）。而 Ultra 200S Plus 属 Arrow Lake（LGA-1851、DDR5）。代号与平台均不符，行归属错误。"
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "name": "i9-10900",
+    "field": "variant",
+    "current": 10677.0,
+    "suggested": 13293.0,
+    "source": "https://www.intel.cn/content/www/cn/zh/products/compare.html?productIds=203682,201838,199324,199331,199332,199329,199328,205904",
+    "note": "i9-10900 与 i9-10900F 仅差核显，10C/20T、2.8/5.2GHz、65W 完全相同（Intel 官方对比表可查），实测两者持平（fpsbench 记 10900F 16753 / 10900 16219，10900F 甚至略高），不可能低 24.5%。表中 F 型 10677 系混用了 chipdb、topcpu 的离群数据，应与基础型一致记 13293。"
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "name": "i7-10700",
+    "field": "score",
+    "current": 10429.0,
+    "suggested": 12149.0,
+    "source": "https://www.cpu-monkey.com/en/benchmark-intel_core_i7_10700f-cinebench_r23_multi_core",
+    "note": "本表把 i7-10700 记 10429、其 F 变体记 12149，两型除核显外规格完全相同（8C/16T、2.9/4.8GHz、65W），差值 16.5% 不成立。CPU-Monkey 对 10700 与 10700F 给同一分 12250，接近表中 F 型值，故基础型应上调至与 F 一致的约 12149。反证较弱：notebookcheck 的 8532 仅 n=4 低样本，topcpu 自身也自相矛盾（10429 与 9478）。"
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "name": "i7-7700T",
+    "field": "variant",
+    "current": 5605.0,
+    "suggested": 4600.0,
+    "source": "https://www.notebookcheck.net/i5-10310U-vs-i7-7700T-vs-Celeron-5205U_12202_12579_11526.247596.0.html",
+    "note": "变体分数高于本体(5443)不成立：7700T 为 2.9/3.8GHz、35W，本体 7700 为 3.6/4.2GHz、65W，同芯片更高功耗版本不可能更慢。Notebookcheck 实测 7700T Cinebench R15 多核仅 714 分（i7-7700 约 1000 分），据此 R23 多核应在 4400-4900。topcpu/cpudb 的 5605 疑似污染数据（同源页面还给出 7700T R23 单核 1116，高于 7700 的约 1000，同样不可能）。"
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "name": "Processor N150",
+    "field": "row",
+    "current": "2025–2026 · Ultra 200S Plus",
+    "suggested": "2025 · Twin Lake",
+    "source": "https://www.notebookcheck.net/TexHoo-QN15-launches-as-affordable-mini-PC-with-Intel-Twin-Lake-CPU.1018946.0.html",
+    "note": "N150 是 Twin Lake 平台（4 核 4 线程、最高 3.6 GHz、6W 级低功耗，N100 的提频版），与「Ultra 200S Plus」= Arrow Lake-S Refresh 桌面平台毫无关系，代际行完全错配。同批第 5 分表的 Processor N250 也写成「2025–2026 · Ultra 200S Plus」，属同一处系统性误标，建议一并改成「2025 · Twin Lake」（或与 N100/N305 等合并为「2023–2025 · Alder Lake-N/Twin Lake」行）。分数 3412（cpudb Cinebench R23 多核量级）与列位「入门」、tier 2 不必改动。另注：该型号主要出货形态是 mini-PC/低功耗板，放进桌面表可接受，但代际行必须修正。"
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "name": "i7-8705G",
+    "field": "row",
+    "current": "2018 · Coffee Lake",
+    "suggested": "2018 · Kaby Lake G",
+    "source": "https://www.intel.cn/content/www/cn/zh/ark/products/130411/intel-core-i78705g-processor-with-radeon-rx-vega-m-gl-graphics-8m-cache-up-to-4-10-ghz.html",
+    "note": "Intel ARK 明确标注：代号 Kaby Lake G、垂直市场 Mobile、发行日期 Q1'18、65W Package TDP、BGA 2270 焊死封装（TechPowerUp CPU 库同：Kaby Lake G / BGA 2270 / Jan 2018）。它是 4C/8T + Radeon RX Vega M GL 的移动芯片，与「2018 · Coffee Lake」这一行所代表的 8 代桌面 Coffee Lake（6 核、LGA1151）既不同代也不同封装，属代际行错标。建议行标改为「2018 · Kaby Lake G」；更彻底的做法是把该条整体迁到「移动CPU·Intel」分表——本工作区 Intel 桌面 6 个分片与移动 6 个分片均无第二处收录该型号，不会造成重复。分数 4907、列位「7 系」可保留。"
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "name": "i3-530",
+    "field": "score",
+    "current": 666.0,
+    "suggested": 920.0,
+    "source": "https://www.cpu-monkey.com/en/compare_cpu-intel_core_i3_530-vs-intel_core_i3_550",
+    "note": "CPU-Monkey 同硅对比结论：多核 i3-550 仅比 i3-530 高约 10%（单核约 10%），两者同为 2C/4T、4MB L3、73W，只有频率 3.2GHz vs 2.93GHz（+9%）之差。本表却给 i3-550=1011、i3-530=666，相差 34%，且 530 比 550 低 34% 远大于频率差——530 明显被低估（疑似拟合时按 2C/2T 或无 HT 处理）。按本表自身 i3-550=1011 反推 530≈1011/1.10≈920；绝对 CB R23 多核两者实测约 1,100–1,250，本表 Clarkdale 整体偏低，但 530 的偏差最大。改后 tier 仍为 0（入门）。"
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "name": "i7-920",
+    "field": "score",
+    "current": 1500.0,
+    "suggested": 2440.0,
+    "source": "https://fpsbench.com/compare/cpu/intel-core-i7-920-vs-intel-xeon-e5540",
+    "note": "该页收录 i7-920 Cinebench R23 多核 2,442（单核 344）；同为 Nehalem 4C/8T 的 Xeon W5590（3.33GHz）R23 多核约 2,867，按频率折算 i7-920 也应在 2,300–2,450 区间。本表 1,500 偏低约 38%。同表 i5-2500K（Sandy 4C/4T）为 2,826（与实测相符），而真实 R23 中 i7-920 与 2500K 基本同级，本表却只有 2500K 的 53%，把 Nehalem→Sandy 的代际落差夸大成 1.88 倍。若采纳 2,440，tier 会由 1（低端）升到 2（中低端）。est=true（表内 2000–2013 段为硬估算），但有多来源实测反证，故仍报。"
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "name": "i7-870",
+    "field": "score",
+    "current": 1567.0,
+    "suggested": 2400.0,
+    "source": "https://www.computerbase.de/forum/threads/neuer-cpu-benchmark-die-community-testet-prozessoren-in-cinebench-r23.1980752/page-129#post-31186774",
+    "note": "ComputerBase 社区实测：i7-870 @3.2GHz 多核 2,392、单核 521（R23），多核/单核比 4.6 符合 Lynnfield 4C/8T 预期；CPU-Monkey 亦给约 2,672。本表 1,567 偏低约 35–41%。est=true 的老平台，但有实测反证故仍报。同排 i7-965（1631）、i7-975（1662）同样偏低约 40%（R23 应在 2,700–2,900），本批未单列，建议整排 Nehalem/Lynnfield 数值统一按实测重标。"
+  },
+  {
+    "sheet": "桌面GPU·AMD",
+    "name": "HD 5850",
+    "field": "score",
+    "current": 544,
+    "suggested": 690,
+    "source": "https://www.computerbase.de/artikel/grafikkarten/bericht-radeon-hd-6800.1353/seite-13",
+    "note": "ComputerBase《Radeon HD 6800》Performancerating（1xAA/4xAA/8xAA）：HD 5870 99.7/97.5/97.2、HD 6870 92.4/94.0/93.8、HD 5850 85.5/82.1/82.1、HD 6850 78.6/79.9/80.5，即 HD 5850 应比 HD 6850 快约 5-9%、比 HD 6870 慢约 10-11%。按本表 HD 6850=620、HD 6870=752、HD 5870=877 折算，HD 5850 应在 670-745（中位约 690），现 544 只有 HD 6850 的 88%，不仅数值偏低约 27%，还与本条自身的档位列 (col=800，快于 HD 6850 的 col=700) 自相矛盾。补充：HD 5850 为 TeraScale 2（RV870），不支持 DX12，3DMark Time Spy 根本无法运行，因此 est=false 的标记本身也不成立（该分数必为估算）。同一尺度下 HD 6850(620)、HD 6790(520) 也偏低约 12-15%，但二者相互比值（620/520≈1.19，实测约 1.14）基本自洽，故未单列。"
+  }
+]

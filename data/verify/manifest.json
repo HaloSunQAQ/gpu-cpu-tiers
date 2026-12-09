@@ -1,0 +1,422 @@
+[
+  {
+    "file": "data\\verify\\桌面GPU-NVIDIA-01.json",
+    "sheet": "桌面GPU·NVIDIA",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面GPU-NVIDIA-02.json",
+    "sheet": "桌面GPU·NVIDIA",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面GPU-NVIDIA-03.json",
+    "sheet": "桌面GPU·NVIDIA",
+    "part": 3,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面GPU-NVIDIA-04.json",
+    "sheet": "桌面GPU·NVIDIA",
+    "part": 4,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面GPU-NVIDIA-05.json",
+    "sheet": "桌面GPU·NVIDIA",
+    "part": 5,
+    "count": 14
+  },
+  {
+    "file": "data\\verify\\桌面GPU-AMD-01.json",
+    "sheet": "桌面GPU·AMD",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面GPU-AMD-02.json",
+    "sheet": "桌面GPU·AMD",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面GPU-AMD-03.json",
+    "sheet": "桌面GPU·AMD",
+    "part": 3,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面GPU-AMD-04.json",
+    "sheet": "桌面GPU·AMD",
+    "part": 4,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面GPU-AMD-05.json",
+    "sheet": "桌面GPU·AMD",
+    "part": 5,
+    "count": 4
+  },
+  {
+    "file": "data\\verify\\桌面GPU-Intel-01.json",
+    "sheet": "桌面GPU·Intel",
+    "part": 1,
+    "count": 5
+  },
+  {
+    "file": "data\\verify\\桌面GPU-国产-01.json",
+    "sheet": "桌面GPU·国产",
+    "part": 1,
+    "count": 19
+  },
+  {
+    "file": "data\\verify\\移动GPU-NVIDIA-01.json",
+    "sheet": "移动GPU·NVIDIA",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\移动GPU-NVIDIA-02.json",
+    "sheet": "移动GPU·NVIDIA",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\移动GPU-NVIDIA-03.json",
+    "sheet": "移动GPU·NVIDIA",
+    "part": 3,
+    "count": 16
+  },
+  {
+    "file": "data\\verify\\移动GPU-AMD-01.json",
+    "sheet": "移动GPU·AMD",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\移动GPU-AMD-02.json",
+    "sheet": "移动GPU·AMD",
+    "part": 2,
+    "count": 18
+  },
+  {
+    "file": "data\\verify\\移动GPU-Intel-01.json",
+    "sheet": "移动GPU·Intel",
+    "part": 1,
+    "count": 10
+  },
+  {
+    "file": "data\\verify\\专业显卡-NVIDIA-01.json",
+    "sheet": "专业显卡·NVIDIA",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\专业显卡-NVIDIA-02.json",
+    "sheet": "专业显卡·NVIDIA",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\专业显卡-NVIDIA-03.json",
+    "sheet": "专业显卡·NVIDIA",
+    "part": 3,
+    "count": 8
+  },
+  {
+    "file": "data\\verify\\专业显卡-AMD-01.json",
+    "sheet": "专业显卡·AMD",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\专业显卡-AMD-02.json",
+    "sheet": "专业显卡·AMD",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\专业显卡-Intel-01.json",
+    "sheet": "专业显卡·Intel",
+    "part": 1,
+    "count": 8
+  },
+  {
+    "file": "data\\verify\\桌面CPU-Intel-01.json",
+    "sheet": "桌面CPU·Intel",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面CPU-Intel-02.json",
+    "sheet": "桌面CPU·Intel",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面CPU-Intel-03.json",
+    "sheet": "桌面CPU·Intel",
+    "part": 3,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面CPU-Intel-04.json",
+    "sheet": "桌面CPU·Intel",
+    "part": 4,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面CPU-Intel-05.json",
+    "sheet": "桌面CPU·Intel",
+    "part": 5,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面CPU-Intel-06.json",
+    "sheet": "桌面CPU·Intel",
+    "part": 6,
+    "count": 17
+  },
+  {
+    "file": "data\\verify\\桌面CPU-AMD-01.json",
+    "sheet": "桌面CPU·AMD",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面CPU-AMD-02.json",
+    "sheet": "桌面CPU·AMD",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面CPU-AMD-03.json",
+    "sheet": "桌面CPU·AMD",
+    "part": 3,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面CPU-AMD-04.json",
+    "sheet": "桌面CPU·AMD",
+    "part": 4,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\桌面CPU-AMD-05.json",
+    "sheet": "桌面CPU·AMD",
+    "part": 5,
+    "count": 9
+  },
+  {
+    "file": "data\\verify\\移动CPU-Intel-01.json",
+    "sheet": "移动CPU·Intel",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\移动CPU-Intel-02.json",
+    "sheet": "移动CPU·Intel",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\移动CPU-Intel-03.json",
+    "sheet": "移动CPU·Intel",
+    "part": 3,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\移动CPU-Intel-04.json",
+    "sheet": "移动CPU·Intel",
+    "part": 4,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\移动CPU-Intel-05.json",
+    "sheet": "移动CPU·Intel",
+    "part": 5,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\移动CPU-Intel-06.json",
+    "sheet": "移动CPU·Intel",
+    "part": 6,
+    "count": 14
+  },
+  {
+    "file": "data\\verify\\移动CPU-AMD-01.json",
+    "sheet": "移动CPU·AMD",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\移动CPU-AMD-02.json",
+    "sheet": "移动CPU·AMD",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\移动CPU-AMD-03.json",
+    "sheet": "移动CPU·AMD",
+    "part": 3,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\移动CPU-AMD-04.json",
+    "sheet": "移动CPU·AMD",
+    "part": 4,
+    "count": 19
+  },
+  {
+    "file": "data\\verify\\服务器CPU-Intel-01.json",
+    "sheet": "服务器CPU·Intel",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\服务器CPU-Intel-02.json",
+    "sheet": "服务器CPU·Intel",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\服务器CPU-Intel-03.json",
+    "sheet": "服务器CPU·Intel",
+    "part": 3,
+    "count": 14
+  },
+  {
+    "file": "data\\verify\\服务器CPU-AMD-01.json",
+    "sheet": "服务器CPU·AMD",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\服务器CPU-AMD-02.json",
+    "sheet": "服务器CPU·AMD",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\服务器CPU-AMD-03.json",
+    "sheet": "服务器CPU·AMD",
+    "part": 3,
+    "count": 11
+  },
+  {
+    "file": "data\\verify\\手机SoC-高通-01.json",
+    "sheet": "手机SoC·高通",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\手机SoC-高通-02.json",
+    "sheet": "手机SoC·高通",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\手机SoC-高通-03.json",
+    "sheet": "手机SoC·高通",
+    "part": 3,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\手机SoC-高通-04.json",
+    "sheet": "手机SoC·高通",
+    "part": 4,
+    "count": 16
+  },
+  {
+    "file": "data\\verify\\手机SoC-联发科-01.json",
+    "sheet": "手机SoC·联发科",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\手机SoC-联发科-02.json",
+    "sheet": "手机SoC·联发科",
+    "part": 2,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\手机SoC-联发科-03.json",
+    "sheet": "手机SoC·联发科",
+    "part": 3,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\手机SoC-联发科-04.json",
+    "sheet": "手机SoC·联发科",
+    "part": 4,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\手机SoC-联发科-05.json",
+    "sheet": "手机SoC·联发科",
+    "part": 5,
+    "count": 4
+  },
+  {
+    "file": "data\\verify\\手机SoC-苹果-01.json",
+    "sheet": "手机SoC·苹果",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\手机SoC-苹果-02.json",
+    "sheet": "手机SoC·苹果",
+    "part": 2,
+    "count": 3
+  },
+  {
+    "file": "data\\verify\\手机SoC-华为-01.json",
+    "sheet": "手机SoC·华为",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\手机SoC-华为-02.json",
+    "sheet": "手机SoC·华为",
+    "part": 2,
+    "count": 6
+  },
+  {
+    "file": "data\\verify\\手机SoC-三星-01.json",
+    "sheet": "手机SoC·三星",
+    "part": 1,
+    "count": 20
+  },
+  {
+    "file": "data\\verify\\手机SoC-三星-02.json",
+    "sheet": "手机SoC·三星",
+    "part": 2,
+    "count": 7
+  },
+  {
+    "file": "data\\verify\\手机SoC-紫光展锐-01.json",
+    "sheet": "手机SoC·紫光展锐",
+    "part": 1,
+    "count": 15
+  },
+  {
+    "file": "data\\verify\\手机SoC-谷歌-01.json",
+    "sheet": "手机SoC·谷歌",
+    "part": 1,
+    "count": 6
+  },
+  {
+    "file": "data\\verify\\手机SoC-小米-01.json",
+    "sheet": "手机SoC·小米",
+    "part": 1,
+    "count": 2
+  },
+  {
+    "file": "data\\verify\\游戏机-掌机-01.json",
+    "sheet": "游戏机·掌机",
+    "part": 1,
+    "count": 20
+  }
+]

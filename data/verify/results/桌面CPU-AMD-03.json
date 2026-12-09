@@ -1,0 +1,56 @@
+{
+  "file": "桌面CPU-AMD-03.json",
+  "sheet": "桌面CPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "R5 2400G",
+      "field": "row",
+      "current": "2018 · Zen+",
+      "suggested": "2018 · Zen（Raven Ridge）",
+      "severity": "medium",
+      "source": "https://www.tweakpc.de/hardware/tests/cpu/amd_ryzen_3_2200g_ryzen_5_2400g/s02.php",
+      "note": "2400G 属 Raven Ridge，核心是 14nm 的 Zen，不是 Zen+（Zen+ 为 2018-04 的 Pinnacle Ridge，如 R5 2600）。AMD 官方 Hot Chips 30 资料称 Raven Ridge 为 \"FIRST Zen-based APU\"、GlobalFoundries 14nm；Notebookcheck 该 CPU 条目 codename 也写 \"Raven Ridge (Zen)\"。tweakpc 评测原文明确「Ryzen-2000-APU 尚未用上 Zen+ 核心」。年份 2018 无误，仅架构名需与同列 2018 Zen+（Summit/Pinnacle Ridge）分开。"
+    },
+    {
+      "name": "R3 2200G",
+      "field": "row",
+      "current": "2018 · Zen+",
+      "suggested": "2018 · Zen（Raven Ridge）",
+      "severity": "medium",
+      "source": "https://www.tweakpc.de/hardware/tests/cpu/amd_ryzen_3_2200g_ryzen_5_2400g/s02.php",
+      "note": "与 R5 2400G 同批 Raven Ridge（2018-02-12 上市），核心同为 14nm Zen，无 Zen+ 核心；分数 3586 与 CPU-Monkey 的 Cinebench R23 多核 3587 一致，问题只在世代行归属。建议与 \"2018 · Zen+\" 行（R5 2600 等 Pinnacle Ridge）区分开。"
+    },
+    {
+      "name": "A10-6800K",
+      "field": "row",
+      "current": "2013 · FX-9590",
+      "suggested": "2013 · Richland",
+      "severity": "medium",
+      "source": "https://www.techpowerup.com/cpu-specs/a10-6800k.c1498",
+      "note": "A10-6800K 为 2013-06 的 Richland（Piledriver，32nm，Socket FM2，4.1/4.4GHz），与 FX-9590 无关；本表 FX-9590 本身被放在 \"2012 · Vishera\" 行，该行名既指错产品也不对应其成员。年份 2013 正确，行名应为 Richland；同批 Athlon X4 760K 同样落在此行。"
+    },
+    {
+      "name": "Athlon X4 760K",
+      "field": "row",
+      "current": "2013 · FX-9590",
+      "suggested": "2013 · Richland",
+      "severity": "medium",
+      "source": "https://www.newegg.ca/amd-athlon-x4-760k/p/N82E16819113348",
+      "note": "Athlon X4 760K 为 Richland（32nm，Socket FM2，3.8GHz，无核显版 APU），2013-08 上市，Geekbench 记录的 codename 亦为 Richland；与 FX-9590 无架构关系，应与 A10-6800K 一并归入 2013 · Richland 行。"
+    }
+  ],
+  "unverifiable": [
+    "FX-9590",
+    "FX-8350",
+    "FX-8320",
+    "FX-8150",
+    "FX-6300",
+    "FX-6100",
+    "FX-4300",
+    "Phenom II X6 1100T",
+    "Phenom II X6 1090T",
+    "A10-6800K",
+    "Athlon X4 760K"
+  ]
+}

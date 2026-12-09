@@ -1,0 +1,57 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/桌面GPU-Intel-01.json",
+  "sheet": "桌面GPU·Intel",
+  "part": 1,
+  "checked": 5,
+  "findings": [
+    {
+      "name": "Arc A310",
+      "field": "score",
+      "current": 3061.0,
+      "suggested": 3269.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck-ru.com/Intel-A310.846344.0.html",
+      "note": "Notebookcheck 的 A310 规格/跑分页给 3DMark Time Spy Graphics = 3269 分（同页 Time Spy 总分 3743、3DMark 11 GPU 11915），该 3269 在其多张对比页里反复出现，属其入库的 75W 桌面 A310 实测均值；库内 3061 出自 TopCPU 榜单「3DMark Time Spy 显卡分」，两者差 6.4%，落在 5–10% → medium。A310 官方 TBP 为 30–75W、boost 1750–2000MHz 随机型浮动，30W 刀卡样本确实更低，因此差值有相当部分可能是样本 TGP 口径不同：建议取 75W 型号实测上调到 ~3269，或保留 3061 但在说明列注明「按 30W 入门型号取分」。"
+    },
+    {
+      "name": "Arc A380（A310 单元格内变体）",
+      "field": "variant",
+      "current": 4235.0,
+      "suggested": 3915.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Arc-A380-vs-Quadro-RTX-4000-Max-Q-vs-Quadro-T1000-Max-Q_12461_9882_9888.247598.0.html",
+      "note": "Notebookcheck 多张对比页一致给 Arc A380 的 3DMark Time Spy Graphics = 3915 分（同页 Time Spy 总分 4457、Fire Strike Graphics 10174）；库内变体值 4235 高出 8.2%（5–10% → medium）。另一处证据：TopCPU 另一页把 A380 的「3DMark Time Spy」记为 4222，接近 NanoReview 的 Time Spy 总分 4279（4235 与总分口径仅差 1%），怀疑该低端 DG2-128 卡的入库值混入了总分而非显卡分；按本表口径（Time Spy Graphics）宜修正为 ~3915。与 A310 同属 DG2-128 小卡、同样偏高，两处偏差方向一致。"
+    }
+  ],
+  "unverifiable": [],
+  "verified_consistent": [
+    {
+      "name": "Arc B580",
+      "field": "score",
+      "current": 14701.0,
+      "source": "https://www.purepc.pl/test-kart-graficznych-intel-arc-b570-vs-geforce-rtx-4060-vs-radeon-rx-7600?page=0,4",
+      "note": "PurePC 实测 B580 Limited Edition Time Spy 显卡分 14844／总分 14552，与 14701 差 1.0%（<5% 判一致）；KitGuru/OC3D 转的泄露分 14719 亦与此吻合。行 Battlemage (BMG-G21)（B580 = BMG-G21、12GB 192bit）正确；col 旗舰 70 系成立（Battlemage 消费级最高型号，截至目前无 B770 上市）；tier 4 与 8000–16000 绝对档一致。"
+    },
+    {
+      "name": "Arc A770",
+      "field": "score",
+      "current": 13560.0,
+      "source": "https://www.notebookcheck.net/Nvidia-RTX-1000-Ada-Generation-Laptop-GPU-vs-Arc-A770-vs-Nvidia-RTX-500-Ada-Generation-Laptop-GPU_12424_11616_12426.247598.0.html",
+      "note": "Notebookcheck 桌面 A770 的 Time Spy Graphics 实测区间 min 13779 / avg 13849 / median 13815，库内 13560 低 2.1%；gpu-monkey 记 13344（低 1.6%），三方均在 5% 内一致。行 Alchemist (DG2) 正确（DG2-512 / ACM-G10）；col 旗舰 70 系成立（Alchemist 消费级旗舰）；tier 4 与分数档一致。注：库内取 16GB 版，8GB 版同芯片分略低，建议说明列保留该区分。"
+    },
+    {
+      "name": "Arc B570",
+      "field": "score",
+      "current": 12600.0,
+      "source": "https://www.purepc.pl/test-kart-graficznych-intel-arc-b570-vs-geforce-rtx-4060-vs-radeon-rx-7600?page=0,4",
+      "note": "PurePC 实测 ASRock B570 Challenger 10GB OC Time Spy 12788／12934，与 12600 差 1.5–2.6%（<5%）；cpudb 同榜亦记 12600。行 Battlemage (BMG-G21)（18 Xe、10GB 160bit）正确；col 主流 50 系与 1080p 定位一致；tier 4 与分数档一致。"
+    },
+    {
+      "name": "Arc A580",
+      "field": "score",
+      "current": 10855.0,
+      "source": "https://www.notebookcheck.com/Arc-A580-vs-GeForce-GTX-1070-Ti-Desktop-vs-A550M_12460_8258_11309.247532.0.html",
+      "note": "Notebookcheck 的 A580 页给 Time Spy Graphics 10963（Time Spy 总分 11729），与 10855 差 1.0%（<5%）。行 Alchemist (DG2) 正确（DG2-256 / ACM-G10、24 Xe、8GB 256bit）；col 主流 50 系成立。单元格内变体 A750 = 12453，与 PurePC 实测 A750 LE 12411 差 0.3%，且该单元格按 README「格内取家族最高分着色/排序」口径（家族最高 12453 < 上行 B570 12600）保持降序自洽，不构成错位。"
+    }
+  ]
+}

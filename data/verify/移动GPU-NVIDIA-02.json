@@ -1,0 +1,251 @@
+{
+  "sheet": "移动GPU·NVIDIA",
+  "part": 2,
+  "entries": [
+    {
+      "name": "GTX 980M",
+      "score": 3916.0,
+      "est": false,
+      "row": "Maxwell (GTX 8xxM/9xxM)",
+      "col": "80",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 2050",
+      "score": 3904.0,
+      "est": false,
+      "row": "Turing RTX 20 Mobile",
+      "col": "50",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GTX 1060",
+      "score": 3686.0,
+      "est": false,
+      "row": "Pascal (GTX 10 Mobile)",
+      "col": "60",
+      "tier": 2,
+      "variants": [
+        {
+          "label": "Max Q",
+          "score": 3415.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GTX 1650",
+      "score": 3443.0,
+      "est": false,
+      "row": "GTX 16 Mobile（无光追）",
+      "col": "50",
+      "tier": 2,
+      "variants": [
+        {
+          "label": "Max Q",
+          "score": 2932.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti Max Q",
+          "score": 3150.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 3676.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GTX 1050",
+      "score": 2085.0,
+      "est": false,
+      "row": "Pascal (GTX 10 Mobile)",
+      "col": "50",
+      "tier": 2,
+      "variants": [
+        {
+          "label": "Ti Max Q",
+          "score": 2212.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Max Q",
+          "score": 2214.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 2345.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GTX 970M",
+      "score": 2274.0,
+      "est": false,
+      "row": "Maxwell (GTX 8xxM/9xxM)",
+      "col": "70",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GTX 965M",
+      "score": 1800.0,
+      "est": false,
+      "row": "Maxwell (GTX 8xxM/9xxM)",
+      "col": "60",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce GTX 680M",
+      "score": 1373.0,
+      "est": true,
+      "row": "Kepler (GTX 6xxM/7xxM)",
+      "col": "TITAN / 90",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GTX 960M",
+      "score": 1225.0,
+      "est": false,
+      "row": "Maxwell (GTX 8xxM/9xxM)",
+      "col": "60",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce GTX 580M",
+      "score": 626.0,
+      "est": true,
+      "row": "Fermi (GTX 4xxM/5xxM)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 755M",
+      "score": 534.0,
+      "est": false,
+      "row": "Kepler (GTX 6xxM/7xxM)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 750M",
+      "score": 465.0,
+      "est": false,
+      "row": "Kepler (GTX 6xxM/7xxM)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce GTX 480M",
+      "score": 437.0,
+      "est": true,
+      "row": "Fermi (GTX 4xxM/5xxM)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 745M",
+      "score": 427.0,
+      "est": false,
+      "row": "Kepler (GTX 6xxM/7xxM)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 650M",
+      "score": 417.0,
+      "est": false,
+      "row": "Kepler (GTX 6xxM/7xxM)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 645M",
+      "score": 358.0,
+      "est": false,
+      "row": "Kepler (GTX 6xxM/7xxM)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 740M",
+      "score": 342.0,
+      "est": false,
+      "row": "Kepler (GTX 6xxM/7xxM)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce GTX 460M",
+      "score": 326.0,
+      "est": true,
+      "row": "Fermi (GTX 4xxM/5xxM)",
+      "col": "70",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "9700M GT",
+      "score": 263.0,
+      "est": true,
+      "row": "GeForce 9M / GTX 200M (Tesla)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 330M",
+      "score": 232.0,
+      "est": true,
+      "row": "GeForce 9M / GTX 200M (Tesla)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    }
+  ]
+}

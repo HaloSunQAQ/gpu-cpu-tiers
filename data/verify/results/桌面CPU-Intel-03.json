@@ -1,0 +1,58 @@
+{
+  "file": "桌面CPU-Intel-03.json",
+  "sheet": "桌面CPU·Intel",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "i7-7700T",
+      "field": "variant",
+      "current": 5605.0,
+      "suggested": 4600.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/i5-10310U-vs-i7-7700T-vs-Celeron-5205U_12202_12579_11526.247596.0.html",
+      "note": "变体分数高于本体(5443)不成立：7700T 为 2.9/3.8GHz、35W，本体 7700 为 3.6/4.2GHz、65W，同芯片更高功耗版本不可能更慢。Notebookcheck 实测 7700T Cinebench R15 多核仅 714 分（i7-7700 约 1000 分），据此 R23 多核应在 4400-4900。topcpu/cpudb 的 5605 疑似污染数据（同源页面还给出 7700T R23 单核 1116，高于 7700 的约 1000，同样不可能）。"
+    },
+    {
+      "name": "i5-9600KF",
+      "field": "variant",
+      "current": 7218.0,
+      "suggested": 6590.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Intel-launches-9th-gen-Core-Core-X-and-Xeon-W-CPU-lineups.337408.0.html",
+      "note": "KF 与 K 除无核显外规格完全相同（6C/6T，3.7/4.6GHz，95W），多核分数不应高出 9.5%。本体 i5-9600K 记 6590，KF 应基本一致（约 6500-6700）。"
+    },
+    {
+      "name": "i5-8500",
+      "field": "score",
+      "current": 5502.0,
+      "suggested": 5950.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/i5-7360U-vs-i7-8086K-vs-i5-8500_8449_10106_11246.247596.0.html",
+      "note": "排序倒挂：i5-8500（3.0/4.1GHz）比 i5-8400（2.8/4.0GHz）频率更高、核心与 TDP 相同（6C/6T，65W），本表却给 8400 记 5798、8500 记 5502（低 5.1%）。Notebookcheck 实测两者 R15 多核均在 940-950 分档，R23 多核应同为约 5800-6000，8500 略高。"
+    },
+    {
+      "name": "i7-8700",
+      "field": "row",
+      "current": "2018 · Coffee Lake",
+      "suggested": "2017 · Coffee Lake",
+      "severity": "medium",
+      "source": "https://www.geeks3d.com/20170925/intel-8th-generation-core-coffee-lake-desktop-processors-unveiled-i7-8700k-i5-8600k-i3-8350k/",
+      "note": "8 代 Coffee Lake 桌面于 2017-10-05 上市，i7-8700 为首发型号。本表他处按架构发布年标注（如 i3-10105F 记 2020 · Comet Lake，实际 2021 上市），按同一约定 Coffee Lake 应为 2017。同批 i5-8600K、i5-8400 的 \"2018 · Coffee Lake\" 同样偏移一年。"
+    },
+    {
+      "name": "i5-9600K",
+      "field": "row",
+      "current": "2019 · Coffee Lake Refresh",
+      "suggested": "2018 · Coffee Lake Refresh",
+      "severity": "medium",
+      "source": "https://www.phoronix.com/news/Coffeelake-S-9th-Gen-Launch",
+      "note": "9 代 Coffee Lake Refresh（i5-9600K/i7-9700K/i9-9900K）于 2018-10-08 发布、2018-10-19 开售，非 2019 年。同批 i5-9500、i5-9400F 的 \"2019 · Coffee Lake Refresh\" 同样应为 2018。"
+    }
+  ],
+  "unverifiable": [
+    "i7-4790K",
+    "i7-4770K",
+    "i7-5775C",
+    "i7-6700"
+  ]
+}

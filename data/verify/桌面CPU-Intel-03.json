@@ -1,0 +1,281 @@
+{
+  "sheet": "桌面CPU·Intel",
+  "part": 3,
+  "entries": [
+    {
+      "name": "i3-13100",
+      "score": 8566.0,
+      "est": false,
+      "row": "2022 · Raptor Lake",
+      "col": "3 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "F",
+          "score": 8814.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-8700",
+      "score": 7068.0,
+      "est": false,
+      "row": "2018 · Coffee Lake",
+      "col": "7 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "K",
+          "score": 8734.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-12100",
+      "score": 7985.0,
+      "est": false,
+      "row": "2021 · Alder Lake",
+      "col": "3 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "F",
+          "score": 8443.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-12300",
+      "score": 8249.0,
+      "est": false,
+      "row": "2021 · Alder Lake",
+      "col": "3 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-10500",
+      "score": 8137.0,
+      "est": false,
+      "row": "2020 · Comet Lake",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "T",
+          "score": 7375.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-10400",
+      "score": 7610.0,
+      "est": false,
+      "row": "2020 · Comet Lake",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "T",
+          "score": 6739.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "F",
+          "score": 7576.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-9600K",
+      "score": 6590.0,
+      "est": false,
+      "row": "2019 · Coffee Lake Refresh",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "F",
+          "score": 7218.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-8600K",
+      "score": 6612.0,
+      "est": false,
+      "row": "2018 · Coffee Lake",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-10320",
+      "score": 6347.0,
+      "est": false,
+      "row": "2020 · Comet Lake",
+      "col": "3 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-9500",
+      "score": 5952.0,
+      "est": false,
+      "row": "2019 · Coffee Lake Refresh",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-10300",
+      "score": 5916.0,
+      "est": false,
+      "row": "2020 · Comet Lake",
+      "col": "3 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-7700",
+      "score": 5443.0,
+      "est": false,
+      "row": "2017 · Kaby Lake",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "T",
+          "score": 5605.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 5881.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-4790K",
+      "score": 5848.0,
+      "est": true,
+      "row": "2013 · Haswell",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-8400",
+      "score": 5798.0,
+      "est": false,
+      "row": "2018 · Coffee Lake",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "T",
+          "score": 3638.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-10105F",
+      "score": 5689.0,
+      "est": false,
+      "row": "2020 · Comet Lake",
+      "col": "3 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-6700",
+      "score": 4841.0,
+      "est": false,
+      "row": "2015–2016 · Skylake",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "K",
+          "score": 5646.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-5775C",
+      "score": 5600.0,
+      "est": true,
+      "row": "2014–2015 · Broadwell",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-9400F",
+      "score": 5579.0,
+      "est": false,
+      "row": "2019 · Coffee Lake Refresh",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-8500",
+      "score": 5502.0,
+      "est": false,
+      "row": "2018 · Coffee Lake",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-4770K",
+      "score": 5500.0,
+      "est": true,
+      "row": "2013 · Haswell",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    }
+  ]
+}

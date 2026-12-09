@@ -1,0 +1,323 @@
+{
+  "sheet": "桌面GPU·NVIDIA",
+  "part": 2,
+  "entries": [
+    {
+      "name": "RTX 2060",
+      "score": 7572.0,
+      "est": false,
+      "row": "Turing RTX 20",
+      "col": "60",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "RTX 2060 12 GB",
+          "score": 8024.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "SUPER",
+          "score": 8741.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 1070",
+      "score": 6078.0,
+      "est": false,
+      "row": "Pascal (GTX 10)",
+      "col": "70",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "GDDR5X",
+          "score": 6078.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 6839.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 1660",
+      "score": 5444.0,
+      "est": false,
+      "row": "GTX 16（无光追）",
+      "col": "60",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "SUPER",
+          "score": 6048.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 6346.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RTX 3050 6 GB",
+      "score": 4853.0,
+      "est": true,
+      "row": "Ampere (RTX 30)",
+      "col": "50",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "RTX 3050 8 GB GA107",
+          "score": 6200.0,
+          "est": true,
+          "note": ""
+        },
+        {
+          "label": "RTX 3050 8 GB",
+          "score": 6300.0,
+          "est": true,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 980",
+      "score": 4362.0,
+      "est": false,
+      "row": "Maxwell (GTX 700/900)",
+      "col": "80",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 5789.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX TITAN X",
+      "score": 5418.0,
+      "est": false,
+      "row": "Maxwell (GTX 700/900)",
+      "col": "TITAN / 90",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 1650",
+      "score": 3566.0,
+      "est": false,
+      "row": "GTX 16（无光追）",
+      "col": "50",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "GDDR6",
+          "score": 3566.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "SUPER",
+          "score": 4694.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 1060 3 GB",
+      "score": 3863.0,
+      "est": false,
+      "row": "Pascal (GTX 10)",
+      "col": "60",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "GP104",
+          "score": 3863.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "GTX 1060 6 GB",
+          "score": 4203.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "GTX 1060 6 GB GDDR5X",
+          "score": 4203.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "GTX 1060 6 GB GP104",
+          "score": 4203.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "GTX 1060 6 GB Rev. 2",
+          "score": 4203.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX TITAN BLACK",
+      "score": 3970.0,
+      "est": true,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "TITAN / 90",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 970",
+      "score": 3646.0,
+      "est": false,
+      "row": "Maxwell (GTX 700/900)",
+      "col": "70",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 780",
+      "score": 2790.0,
+      "est": true,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "80",
+      "tier": 2,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 3269.0,
+          "est": true,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX TITAN",
+      "score": 2881.0,
+      "est": false,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "TITAN / 90",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX TITAN Z",
+      "score": 2510.0,
+      "est": false,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "TITAN / 90",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 1050",
+      "score": 1734.0,
+      "est": false,
+      "row": "Pascal (GTX 10)",
+      "col": "50",
+      "tier": 2,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 2353.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 960",
+      "score": 2300.0,
+      "est": false,
+      "row": "Maxwell (GTX 700/900)",
+      "col": "60",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 770",
+      "score": 2153.0,
+      "est": false,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "70",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 1630",
+      "score": 2100.0,
+      "est": false,
+      "row": "GTX 16（无光追）",
+      "col": "30 · GT",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 680",
+      "score": 2004.0,
+      "est": false,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "80",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 950",
+      "score": 1903.0,
+      "est": false,
+      "row": "Maxwell (GTX 700/900)",
+      "col": "50",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 670",
+      "score": 1838.0,
+      "est": false,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "70",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    }
+  ]
+}

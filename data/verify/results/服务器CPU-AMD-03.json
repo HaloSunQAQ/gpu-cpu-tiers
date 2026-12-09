@@ -1,0 +1,19 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/服务器CPU-AMD-03.json",
+  "sheet": "服务器CPU·AMD",
+  "checked": 11,
+  "findings": [],
+  "unverifiable": [
+    "Opteron 2384",
+    "Opteron 2358 SE",
+    "Opteron 2356",
+    "Opteron 2354",
+    "Opteron 285",
+    "Opteron 275",
+    "Opteron 254",
+    "Opteron 248",
+    "Athlon MP 2000+",
+    "Athlon MP 1800+",
+    "Athlon MP 1200"
+  ]
+}

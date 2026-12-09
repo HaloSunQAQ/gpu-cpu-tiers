@@ -1,0 +1,26 @@
+{
+  "sheet": "手机SoC·小米",
+  "part": 1,
+  "entries": [
+    {
+      "name": "玄戒 O3",
+      "score": 13502.0,
+      "est": true,
+      "row": "2026 · 1 颗",
+      "col": "玄戒 O 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "玄戒 O1",
+      "score": 9187.0,
+      "est": true,
+      "row": "2025 · 1 颗",
+      "col": "玄戒 O 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

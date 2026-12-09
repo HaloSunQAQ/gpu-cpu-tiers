@@ -1,0 +1,46 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-联发科-01.json",
+  "sheet": "手机SoC·联发科",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "天玑 8300Ultra",
+      "field": "score",
+      "current": 4830.0,
+      "suggested": 4006.0,
+      "severity": "high",
+      "source": "https://nanoreview.net/en/soc/mediatek-dimensity-8300",
+      "note": "NanoReview 聚合 GB6 多核均值 4,217（n=50），且页面尾注明确说明 8300 Ultra 与 8300 规格、性能完全相同；4,217×0.95=4,006。当前 4,830 反推 GB6 需 5,084，高出该均值 20.6%；即便取公开机型中偏高的 4,700（Poco X6 Pro/Redmi K70E 常见区间 4,400–4,700），×0.95=4,465，仍偏高 8%。建议 4,000–4,470。同表 8400(5,927)、8450(5,900)、8500(6,085) 均与同类 GB6 数据吻合，仅 8300Ultra 明显越级（已与 8400 几乎持平，不符合 A715×4+A510×4 与 A725×8 的代差）。"
+    },
+    {
+      "name": "天玑 9400",
+      "field": "score",
+      "current": 8851.0,
+      "suggested": 8329.0,
+      "severity": "medium",
+      "source": "https://nanoreview.net/en/soc/mediatek-dimensity-9400",
+      "note": "NanoReview GB6 多核 8,767（n=22）×0.95=8,329；当前 8,851 反推 9,317，高出 6.3%。极客湾 SOCPK 只提供能效曲线图、无可提取数值表，故改用 NanoReview 聚合值（来源类型：跑分聚合站）。旁证：同批 9400 Plus 的 8,009 反推 8,431、9400e 的 7,104 反推 7,478，与本页数据体系完全吻合，唯独 9400 高出 9400 Plus 6%，序列倒挂，疑为取数错误。建议 ≈8,330。"
+    },
+    {
+      "name": "天玑 9300",
+      "field": "score",
+      "current": 7464.0,
+      "suggested": 7051.0,
+      "severity": "medium",
+      "source": "https://nanoreview.net/en/soc/mediatek-dimensity-9300",
+      "note": "NanoReview GB6 多核：9300=7,422（n=9）、9300 Plus=7,315（n=35）；7,422×0.95=7,051。当前 7,464 反推 GB6 7,857，比同 die 的两项实测都高 5.9–7.4%，并导致表中 9300(7,464) 高于 9300 Plus(6,984) 的倒挂——Plus 仅是把 X4 从 3.25GHz 提到 3.4GHz 的刷新版，实际多核只高不低。建议 ≈7,050，至少应低于 9300 Plus 的 6,984 之上一点点（约 7,000–7,100）。"
+    }
+  ],
+  "unverifiable": [
+    "天玑 9600 Pro",
+    "天玑 9600M",
+    "天玑 9500M",
+    "天玑 9500s",
+    "天玑 8550",
+    "天玑 8400-MAX",
+    "天玑 9400e",
+    "天玑 9200 Plus",
+    "天玑 9000",
+    "天玑 9000 Plus"
+  ]
+}

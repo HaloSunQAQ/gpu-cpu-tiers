@@ -1,0 +1,206 @@
+{
+  "sheet": "移动CPU·Intel",
+  "part": 5,
+  "entries": [
+    {
+      "name": "i7-3610QM",
+      "score": 2968.0,
+      "est": true,
+      "row": "2012 · Ivy Bridge 移动版",
+      "col": "7 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-2720QM",
+      "score": 2476.0,
+      "est": true,
+      "row": "2011 · Sandy Bridge 移动版",
+      "col": "7 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i3-10110U",
+      "score": 2373.0,
+      "est": false,
+      "row": "2020 · Comet Lake 移动版",
+      "col": "3 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i3-8130U",
+      "score": 2124.0,
+      "est": false,
+      "row": "2018 · Coffee Lake 移动版",
+      "col": "3 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-6500U",
+      "score": 2072.0,
+      "est": false,
+      "row": "2016 · Skylake 移动版",
+      "col": "7 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-7200U",
+      "score": 2040.0,
+      "est": false,
+      "row": "2017 · Kaby Lake 移动版",
+      "col": "5 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-7500U",
+      "score": 1952.0,
+      "est": false,
+      "row": "2017 · Kaby Lake 移动版",
+      "col": "7 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i3-8145U",
+      "score": 1720.0,
+      "est": false,
+      "row": "2018 · Coffee Lake 移动版",
+      "col": "3 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-6200U",
+      "score": 1694.0,
+      "est": false,
+      "row": "2016 · Skylake 移动版",
+      "col": "5 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-4200M",
+      "score": 1441.0,
+      "est": true,
+      "row": "2013–2014 · Haswell 移动版",
+      "col": "5 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i3-4000M",
+      "score": 1415.0,
+      "est": true,
+      "row": "2013–2014 · Haswell 移动版",
+      "col": "3 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-3210M",
+      "score": 1310.0,
+      "est": true,
+      "row": "2012 · Ivy Bridge 移动版",
+      "col": "5 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i3-3110M",
+      "score": 1286.0,
+      "est": true,
+      "row": "2012 · Ivy Bridge 移动版",
+      "col": "3 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-5200U",
+      "score": 1176.0,
+      "est": false,
+      "row": "2015 · Broadwell 移动版",
+      "col": "5 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i3-7100U",
+      "score": 1173.0,
+      "est": false,
+      "row": "2017 · Kaby Lake 移动版",
+      "col": "3 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-2520M",
+      "score": 1115.0,
+      "est": true,
+      "row": "2011 · Sandy Bridge 移动版",
+      "col": "5 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i3-2310M",
+      "score": 1030.0,
+      "est": true,
+      "row": "2011 · Sandy Bridge 移动版",
+      "col": "3 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i3-5010U",
+      "score": 833.0,
+      "est": false,
+      "row": "2015 · Broadwell 移动版",
+      "col": "3 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-620M",
+      "score": 430.0,
+      "est": true,
+      "row": "2010 · 32nm 移动端",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-520M",
+      "score": 410.0,
+      "est": true,
+      "row": "2010 · 32nm 移动端",
+      "col": "5 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    }
+  ]
+}

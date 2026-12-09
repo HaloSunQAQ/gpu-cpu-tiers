@@ -1,0 +1,55 @@
+{
+  "file": "data/verify/桌面CPU-AMD-02.json",
+  "sheet": "桌面CPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "R5 9500F",
+      "field": "score",
+      "current": "12810",
+      "suggested": "15900",
+      "severity": "high",
+      "source": "https://www.pceva.com.cn/article/7251-5.html ; https://cputronic.com/cpu-ranking/cinebench-r23-multi-core",
+      "note": "PCEVA 实测 Cinebench R23 多核 15,879 pts（单核 2,033，MP Ratio 7.81×，机型 6C/12T @3.8GHz），cputronic R23 多核榜单亦为 15,893。本表 12,810 比同表 R5 7500F（13,809）还低 7%，而 9500F 是 7500F 的同 6 核/同 5.0GHz 加速/同 32MB L3 的 Zen 5 升级版（基频还高 100MHz），不可能更慢；该值疑取自把单核/低功耗场景混入的二手数据库（Danawa 12,803、cpudb 12,810 同源）。"
+    },
+    {
+      "name": "R5 5500",
+      "field": "variant",
+      "current": "GT = 6907",
+      "suggested": "GT = 10700",
+      "severity": "high",
+      "source": "https://www.cpu-monkey.com/it/benchmark-amd_ryzen_5_5600g-cinebench_r23_multi_core ; https://www.cpubenchmark.net/compare/4811vs4325vs5885vs5894vs4390/AMD-Ryzen-5-5600-vs-AMD-Ryzen-5-5600G-vs-AMD-Ryzen-5-5600GT-vs-AMD-Ryzen-5-5500GT-vs-AMD-Ryzen-5-5600GE",
+      "note": "R5 5500GT 与 5600G 同为 Cezanne 6C/12T + 16MB L3，仅基频低 300MHz（3.6 vs 3.9，加速同为 4.4GHz）。5600G 的 R23 多核为 11,034（cpu-monkey）/10,808（AMD 官方实测）/10,551（Notebookcheck），本表自身也写 5600G=10,850，故 5500GT 应在 10,300–10,800；6,907 相当于比 5600G 低 36%，物理上不成立（该数字与 cpu-monkey 5500GT 条目的 6,905 一致，应为该库的错误条目，不应套用）。"
+    },
+    {
+      "name": "R7 5600X3D",
+      "field": "name",
+      "current": "R7 5600X3D",
+      "suggested": "R5 5600X3D",
+      "severity": "high",
+      "source": "https://www.amd.com/zh-cn/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600x3d.html",
+      "note": "AMD 从未发布「Ryzen 7 5600X3D」，该型号官方名为 Ryzen 5 5600X3D（Vermeer，6C/12T，96MB L3，2023-07-07 发布），故 col 也应为 R5 而非 R7。分数 10,231 本身合理（R23 多核约 10,300–10,600）。另：本表 R5 5600 已带「X3D」变体 10,227，与本条 10,231 是同一颗 CPU，建议合并去重而不是保留为独立 R7 行。"
+    },
+    {
+      "name": "R7 3800XT",
+      "field": "variant",
+      "current": "R7 3800X = 13812",
+      "suggested": "R7 3800X = 12874",
+      "severity": "medium",
+      "source": "https://www.cpu-monkey.com/en/benchmark-amd_ryzen_7_3800x-cinebench_r23_multi_core",
+      "note": "cpu-monkey 实测/汇总 3800X 的 R23 多核为 12,874。本表把无 XT 的 3800X 写成 13,812，比基准 3800XT（12,952）还高 6.6%，而 3800XT 的加速频率更高（4.7 vs 4.5GHz）、全核频率更高，排序不应反转。建议 12,850–13,000（略低于或等于 3800XT 的 12,952）。"
+    }
+  ],
+  "unverifiable": [
+    "R7 4700GE",
+    "R7 4700G",
+    "R3 8300G",
+    "R5 4600G",
+    "R5 5500",
+    "R5 5500X3D",
+    "R5 5600F",
+    "R7 2700E",
+    "R7 1700",
+    "R7 1700X"
+  ]
+}

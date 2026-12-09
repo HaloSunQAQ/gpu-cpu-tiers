@@ -1,0 +1,42 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/专业显卡-AMD-01.json",
+  "sheet": "专业显卡·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "Radeon Pro WX 7100",
+      "field": "score",
+      "current": 4600.0,
+      "suggested": 3781.0,
+      "severity": "high",
+      "source": "https://topcpu.net/tr/cpu-c/radeon-pro-wx-3200-vs-radeon-pro-wx-7100",
+      "note": "三处 topcpu 条目一致记 WX 7100（Ellesmere/Polaris 10，2304SP，1188/1243MHz，8GB GDDR5 224GB/s，130W）3DMark Time Spy = 3,781（配套 Time Spy Extreme 1,716），例如同页 https://www.topcpu.net:443/zh-hk/cpu-c/radeon-pro-wx-7100-vs-radeon-r9-280x 亦为 3,781。同芯片消费卡反证：RX 580 8GB（2304SP，频率更高 1340MHz）Time Spy Graphics 实测 4,354（https://www.gpu-monkey.com/ja/benchmark-msi_radeon_rx_580_8g-3dmark_time_spy_and_fire_strike ），WX 7100 频率只有其 0.93 倍，故上限约 4,050–4,100。本表 4,600 比 3,781 高 21.7%、比 RX 580 折算上限也高约 13%，已属 high。表内自证：本表 WX 5100（1792SP@1086）= 2,700，按 SP×频率折算 WX 7100 应为 2,700×(2304/1792)×(1243/1086) ≈ 3,975，同样指向 3,800–4,000 区间。建议 3,781（若偏好保守取 3,900 亦在合理范围）。注意连带影响：分数若降到 4,000 以下，该卡应落“入门”列（<4,000 区间）、tier 2，而现表按 4,600 记的是“主流”/tier 3（本表列规则 thresholds [16000, 8000, 4000]，tier 由分数查表，两者都要一起改）。"
+    },
+    {
+      "name": "Radeon Pro W7800",
+      "field": "score",
+      "current": 17000.0,
+      "suggested": 19600.0,
+      "severity": "high",
+      "source": "https://www.gdm.or.jp/review/2023/0609/492231/2",
+      "note": "实测反证：エルミタージュ秋葉原 2023-06 的 Radeon PRO W7000 实机评测，在同一平台上用 3DMark Time Spy（及 Time Spy Extreme）对比 Radeon RX 6800，明确写“W7800 比 RX 6800 高 20% 以上、W7900 高近 60%”，并给出 W7900 比 W7800 高约 30%。RX 6800 的 Time Spy Graphics 实测 16,151（ASUS/MSI 样本 15,963，https://www.gpu-monkey.com/en/benchmark-amd_radeon_rx_6800-3dmark_time_spy_and_fire_strike ），据此 W7800 ≈ 19,200–19,600。第二路径：聚合站给 W7800 对 RTX A6000（Time Spy 17,742）高约 8%，亦得 ≈ 19,150（https://sravnitor.ru/gpu/nvidia-rtx-a6000-vs-amd-radeon-pro-w7800 ，该站自注“数字尚未与原始来源核对”，故仅作旁证）。表内自证：70CU/2525MHz 对 W6800 60CU/2320MHz，理论算力约 +27%、带宽 576GB/s 对 512GB/s，而本表 17,000 只比 W6800 的 15,963 高 6.5%，明显偏窄。注意 topcpu 对 W7800 记的 11,538（https://www.topcpu.net/en/gpu-c/tesla-p10-vs-radeon-pro-w7800 ）低于 W6800 且 Time Spy Extreme 9,724 竟接近 Time Spy，自身矛盾，不可用。Suggested 19,600 取保守值（按 gdm 的“20% 以上”下限 + RX 6800 实测），即便只取 19,200 也已超出 10%。该分数改动后仍属“旗舰”列/tier 5，列与档位不变。est=true 但属 2023 年产品且有实机实测反证，故照常出报。"
+    },
+    {
+      "name": "Radeon Pro W7900",
+      "field": "score",
+      "current": 23197.0,
+      "suggested": 25200.0,
+      "severity": "medium",
+      "source": "https://www.gdm.or.jp/review/2023/0609/492231/2",
+      "note": "同一实机评测（Time Spy，与 RX 6800 同平台对比）：W7900 比 RX 6800 高近 60% → 16,151×1.6 ≈ 25,840，区间约 25,000–26,000。旁证一：聚合站给出 W7900 26,000 / W7800 21,000（https://sravnitor.ru/gpu/amd-radeon-pro-w7900-vs-amd-radeon-pro-w7800 ，自注数字未核，仅作方向）。旁证二：物理折算 W7900 ≈ 0.94 × RX 7900 XTX（Time Spy 26,829，https://www.topcpu.net/en/gpu-c/radeon-rx-7900-xt-vs-radeon-pro-wx-9100 同库）= 25,200（W7900 游戏频率 1895MHz 低于 XTX 的 2300MHz，故打 0.94 折）。本表 23,197 与 innoreviews 的 W7900 值完全同值（https://innoreviews.com/gpu/amd-radeon-pro-w7900 ），疑似直接取自该站；但同一站点给 W7800 记 24,232（高于 W7900，物理不可能，见 https://innoreviews.com/gpu/amd-radeon-pro-w7800 ），说明其 RDNA3 专业卡数据自相矛盾，不宜作为唯一依据。建议 25,200（取三条路径下沿、偏保守），差 8.6% → medium；若采信 gdm 的 60% 比例则为 high，建议复核后定档。此分数改动仍在“旗舰”列/tier 5，列与档位不变。"
+    }
+  ],
+  "unverifiable": [
+    "FirePro W9100",
+    "FirePro W8100",
+    "FirePro W9000",
+    "FirePro W8000",
+    "FirePro W7100",
+    "Radeon Pro WX 5100"
+  ]
+}

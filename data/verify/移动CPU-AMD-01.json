@@ -1,0 +1,281 @@
+{
+  "sheet": "移动CPU·AMD",
+  "part": 1,
+  "entries": [
+    {
+      "name": "R9 9955HX",
+      "score": 35887.0,
+      "est": false,
+      "row": "2025–2026 · Zen 5 刷新",
+      "col": "R9",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "R9 9955HX3D",
+          "score": 37246.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R9 8945HS",
+      "score": 17035.0,
+      "est": false,
+      "row": "2024 · Zen 4 刷新",
+      "col": "R9",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "X",
+          "score": 34973.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R9 7945HX3D",
+      "score": 33539.0,
+      "est": false,
+      "row": "2023 · Zen 4",
+      "col": "R9",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "R9 7945HX",
+          "score": 33542.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R9 7940HS",
+      "score": 15820.0,
+      "est": false,
+      "row": "2023 · Zen 4",
+      "col": "R9",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "X",
+          "score": 33370.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R9 8940HX",
+      "score": 29610.0,
+      "est": false,
+      "row": "2024 · Zen 4 刷新",
+      "col": "R9",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R9 9850HX",
+      "score": 26711.0,
+      "est": false,
+      "row": "2025–2026 · Zen 5 刷新",
+      "col": "R9",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R9 7845HX",
+      "score": 26641.0,
+      "est": false,
+      "row": "2023 · Zen 4",
+      "col": "R9",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R9 HX 370",
+      "score": 23783.0,
+      "est": false,
+      "row": "2024–2025 · Zen 5 (Strix/Fire Range)",
+      "col": "R9",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R9 HX 475",
+      "score": 22180.0,
+      "est": false,
+      "row": "2024–2025 · Zen 5 (Strix/Fire Range)",
+      "col": "R9",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R9 HX 470",
+      "score": 22140.0,
+      "est": false,
+      "row": "2024–2025 · Zen 5 (Strix/Fire Range)",
+      "col": "R9",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 7745HX",
+      "score": 18015.0,
+      "est": false,
+      "row": "2023 · Zen 4",
+      "col": "R7",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 450",
+      "score": 16700.0,
+      "est": false,
+      "row": "2024–2025 · Zen 5 (Strix/Fire Range)",
+      "col": "R7",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 7840U",
+      "score": 12789.0,
+      "est": false,
+      "row": "2023 · Zen 4",
+      "col": "R7",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "H",
+          "score": 15930.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "HS",
+          "score": 16477.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 8845HS",
+      "score": 16078.0,
+      "est": false,
+      "row": "2024 · Zen 4 刷新",
+      "col": "R7",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 8840U",
+      "score": 12815.0,
+      "est": false,
+      "row": "2024 · Zen 4 刷新",
+      "col": "R7",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "HS",
+          "score": 16034.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 8745HS",
+      "score": 15909.0,
+      "est": false,
+      "row": "2024 · Zen 4 刷新",
+      "col": "R7",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R9 6980HX",
+      "score": 14711.0,
+      "est": false,
+      "row": "2022 · Zen 3+",
+      "col": "R9",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "S",
+          "score": 14736.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 6800U",
+      "score": 10400.0,
+      "est": false,
+      "row": "2022 · Zen 3+",
+      "col": "R7",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "HS",
+          "score": 12624.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "H",
+          "score": 14586.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R9 6900HS",
+      "score": 12922.0,
+      "est": false,
+      "row": "2022 · Zen 3+",
+      "col": "R9",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "X",
+          "score": 14096.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R5 7645HX",
+      "score": 13954.0,
+      "est": false,
+      "row": "2023 · Zen 4",
+      "col": "R5",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    }
+  ]
+}

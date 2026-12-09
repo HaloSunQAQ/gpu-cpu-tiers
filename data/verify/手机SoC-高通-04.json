@@ -1,0 +1,166 @@
+{
+  "sheet": "手机SoC·高通",
+  "part": 4,
+  "entries": [
+    {
+      "name": "骁龙 670",
+      "score": 1177.0,
+      "est": true,
+      "row": "2018 · 7 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 662",
+      "score": 1131.0,
+      "est": true,
+      "row": "2020 · 9 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 665",
+      "score": 1072.0,
+      "est": true,
+      "row": "2019 · 7 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 660",
+      "score": 1059.0,
+      "est": true,
+      "row": "2017 · 4 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 636",
+      "score": 1029.0,
+      "est": true,
+      "row": "2018 · 7 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 632",
+      "score": 985.0,
+      "est": true,
+      "row": "2018 · 7 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 460",
+      "score": 942.0,
+      "est": true,
+      "row": "2020 · 9 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 630",
+      "score": 912.0,
+      "est": true,
+      "row": "2017 · 4 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 625",
+      "score": 819.0,
+      "est": true,
+      "row": "2016 · 4 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 430",
+      "score": 786.0,
+      "est": true,
+      "row": "2015 · 2 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 821",
+      "score": 752.0,
+      "est": true,
+      "row": "2016 · 4 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 450",
+      "score": 724.0,
+      "est": true,
+      "row": "2017 · 4 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 801",
+      "score": 663.0,
+      "est": true,
+      "row": "2014 · 1 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 435",
+      "score": 587.0,
+      "est": true,
+      "row": "2016 · 4 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 820",
+      "score": 584.0,
+      "est": true,
+      "row": "2015 · 2 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 425",
+      "score": 464.0,
+      "est": true,
+      "row": "2016 · 4 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

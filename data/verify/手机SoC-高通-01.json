@@ -1,0 +1,206 @@
+{
+  "sheet": "手机SoC·高通",
+  "part": 1,
+  "entries": [
+    {
+      "name": "骁龙 8 Elite Extreme Gen 6",
+      "score": 12229.0,
+      "est": true,
+      "row": "2026 · 4 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 8 Elite Gen 6",
+      "score": 11866.0,
+      "est": true,
+      "row": "2026 · 4 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 8 Elite Gen5",
+      "score": 11734.0,
+      "est": true,
+      "row": "2025 · 9 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 8 Elite",
+      "score": 9732.0,
+      "est": true,
+      "row": "2024 · 7 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 8 Gen5",
+      "score": 9535.0,
+      "est": true,
+      "row": "2025 · 9 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 8 Gen3",
+      "score": 7093.0,
+      "est": true,
+      "row": "2023 · 6 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 8s Gen 4",
+      "score": 6317.0,
+      "est": true,
+      "row": "2025 · 9 颗",
+      "col": "8s / 7+ 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 8 Gen2",
+      "score": 5412.0,
+      "est": true,
+      "row": "2022 · 6 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 8s Gen3",
+      "score": 5138.0,
+      "est": true,
+      "row": "2024 · 7 颗",
+      "col": "8s / 7+ 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 7+ Gen3",
+      "score": 5064.0,
+      "est": true,
+      "row": "2024 · 7 颗",
+      "col": "8s / 7+ 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 8+ Gen1",
+      "score": 4475.0,
+      "est": true,
+      "row": "2022 · 6 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 7+ Gen2",
+      "score": 4252.0,
+      "est": true,
+      "row": "2023 · 6 颗",
+      "col": "8s / 7+ 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 7 Gen 4",
+      "score": 3901.0,
+      "est": true,
+      "row": "2025 · 9 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 8 Gen1",
+      "score": 3858.0,
+      "est": true,
+      "row": "2021 · 12 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 888+",
+      "score": 3796.0,
+      "est": true,
+      "row": "2021 · 12 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 888",
+      "score": 3776.0,
+      "est": true,
+      "row": "2021 · 12 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 6 Gen 5",
+      "score": 3266.0,
+      "est": true,
+      "row": "2026 · 4 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 870",
+      "score": 3265.0,
+      "est": true,
+      "row": "2021 · 12 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 7s Gen 3",
+      "score": 3221.0,
+      "est": true,
+      "row": "2024 · 7 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 865",
+      "score": 3184.0,
+      "est": true,
+      "row": "2020 · 9 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

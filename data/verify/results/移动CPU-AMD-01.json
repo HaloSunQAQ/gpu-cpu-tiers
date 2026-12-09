@@ -1,0 +1,58 @@
+{
+  "file": "移动CPU-AMD-01.json",
+  "sheet": "移动CPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "R7 6800H",
+      "field": "variant",
+      "current": 14586.0,
+      "suggested": 13000.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/i7-1255U-vs-R9-6900HS-vs-R7-6800H_14074_14118_14082.247596.0.html",
+      "note": "R7 6800U 的 H 变体。Notebookcheck CB R23 多核：6800H 均值 12,957 / 中位 13,094 / 最大 14,660（n=11），本值高于均值 12.6%。且与本表内部矛盾——6800H(14,586) 反而高于 6900HS(12,922) 与 6900HX(14,096)，物理上不应如此。建议 13,000 附近。"
+    },
+    {
+      "name": "R9 9850HX",
+      "field": "score",
+      "current": 26711.0,
+      "suggested": 29500.0,
+      "severity": "medium",
+      "source": "https://m.zol.com.cn/article/10628955.html ; https://m.mydrivers.com/newsview/1090571_3.html",
+      "note": "两篇 55–75W 整机实测 CB R23 多核：29,220（ZOL）与 30,420（雷神猎刃S/快科技），本值偏低约 9%~14%。聚合站（TopCPU/CPU-DB）给 26,711 系估算值，Notebookcheck 该型号无 CB R23 实测。另：本值与 12 核 Zen 4 的 R9 7845HX(26,641) 几乎相同，与 Zen 5 的 IPC 提升不符。建议 29,000–30,000。"
+    },
+    {
+      "name": "R9 HX 370",
+      "field": "score",
+      "current": 23783.0,
+      "suggested": 22000.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.com/Mobile-Prozessoren-Benchmarkliste.1809.0.html",
+      "note": "Ryzen AI 9 HX 370。Notebookcheck CB R23 多核均值 21,761（n=32，单核 2,018），本值高约 9.3%，已接近 54W 高功耗单机的上限样本。若天梯取“典型值”应下调至 21,800 左右。"
+    },
+    {
+      "name": "R9 8940HX",
+      "field": "row",
+      "current": "2024 · Zen 4 刷新",
+      "suggested": "2025 · Zen 4 刷新",
+      "severity": "low",
+      "source": "https://www.notebookcheck.net/R9-9850HX-vs-R9-8940HX_18733_19595.247552.0.html",
+      "note": "Ryzen 9 8940HX 属 Ryzen 8000HX（Dragon Range Refresh），2025 年 4 月随 ROG 魔霸新锐首发，非 2024 年 Hawk Point（8945HS/8845HS 那批）。放在“2024”行会与 8945HS 混在同代。"
+    },
+    {
+      "name": "R9 HX 475",
+      "field": "row",
+      "current": "2024–2025 · Zen 5 (Strix/Fire Range)",
+      "suggested": "2025–2026 · Zen 5 刷新",
+      "severity": "low",
+      "source": "https://www.amd.com/zh-cn/products/processors/laptop/ryzen/ai-400-series/amd-ryzen-ai-9-hx-475.html",
+      "note": "Ryzen AI 9 HX 475（及同排的 HX 470）属 Ryzen AI 400 / Gorgon Point，AMD 官方发布日期 2026-01-05，与 2024 年的 Strix Point HX 370 不同代；本表另一行“2025–2026 · Zen 5 刷新”更合适。"
+    }
+  ],
+  "unverifiable": [
+    "R9 9955HX3D",
+    "R9 6980HX",
+    "R9 6980HS",
+    "R5 7645HX"
+  ]
+}

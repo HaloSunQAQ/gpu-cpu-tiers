@@ -1,0 +1,206 @@
+{
+  "sheet": "游戏机·掌机",
+  "part": 1,
+  "entries": [
+    {
+      "name": "PS5 Pro",
+      "score": 16530.0,
+      "est": true,
+      "row": "2024–2025 · 第 9 代半代",
+      "col": "家用主机",
+      "tier": 5,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "Xbox Series X",
+      "score": 12030.0,
+      "est": true,
+      "row": "2020–2022 · 第 9 代",
+      "col": "家用主机",
+      "tier": 4,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "PS5 Slim",
+      "score": 10180.0,
+      "est": true,
+      "row": "2023 · 第 9 代中期",
+      "col": "家用主机",
+      "tier": 4,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "PS5",
+      "score": 10180.0,
+      "est": true,
+      "row": "2020–2022 · 第 9 代",
+      "col": "家用主机",
+      "tier": 4,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "Xbox One X",
+      "score": 4220.0,
+      "est": true,
+      "row": "2017 · 第 8 代增强",
+      "col": "家用主机",
+      "tier": 3,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "MSI Claw 8 AI+",
+      "score": 4044.0,
+      "est": true,
+      "row": "2024–2025 · 第 9 代半代",
+      "col": "PC 掌机",
+      "tier": 3,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "Xbox Series S",
+      "score": 3960.0,
+      "est": true,
+      "row": "2020–2022 · 第 9 代",
+      "col": "家用主机",
+      "tier": 2,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "MSI Claw A1M",
+      "score": 3271.0,
+      "est": true,
+      "row": "2024–2025 · 第 9 代半代",
+      "col": "PC 掌机",
+      "tier": 2,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "ROG Ally X",
+      "score": 3196.0,
+      "est": true,
+      "row": "2024–2025 · 第 9 代半代",
+      "col": "PC 掌机",
+      "tier": 2,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "Lenovo Legion Go",
+      "score": 3061.0,
+      "est": true,
+      "row": "2023 · 第 9 代中期",
+      "col": "PC 掌机",
+      "tier": 2,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "PS4 Pro",
+      "score": 2950.0,
+      "est": true,
+      "row": "2016 · 第 8 代半代",
+      "col": "家用主机",
+      "tier": 2,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "AYANEO 2S",
+      "score": 2808.0,
+      "est": true,
+      "row": "2023 · 第 9 代中期",
+      "col": "PC 掌机",
+      "tier": 2,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "GPD Win 4",
+      "score": 2808.0,
+      "est": true,
+      "row": "2023 · 第 9 代中期",
+      "col": "PC 掌机",
+      "tier": 2,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "Nintendo Switch 2",
+      "score": 2290.0,
+      "est": true,
+      "row": "2024–2025 · 第 9 代半代",
+      "col": "混合 / 掌机",
+      "tier": 2,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "Steam Deck LCD",
+      "score": 1769.0,
+      "est": true,
+      "row": "2020–2022 · 第 9 代",
+      "col": "PC 掌机",
+      "tier": 1,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "PS4",
+      "score": 1290.0,
+      "est": true,
+      "row": "2013 · 第 8 代",
+      "col": "家用主机",
+      "tier": 1,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "AYANEO",
+      "score": 1163.0,
+      "est": true,
+      "row": "2020–2022 · 第 9 代",
+      "col": "PC 掌机",
+      "tier": 1,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "Xbox One S",
+      "score": 980.0,
+      "est": true,
+      "row": "2016 · 第 8 代半代",
+      "col": "家用主机",
+      "tier": 0,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "Xbox One",
+      "score": 920.0,
+      "est": true,
+      "row": "2013 · 第 8 代",
+      "col": "家用主机",
+      "tier": 0,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    },
+    {
+      "name": "Nintendo Switch",
+      "score": 350.0,
+      "est": true,
+      "row": "2017 · 第 8 代增强",
+      "col": "混合 / 掌机",
+      "tier": 0,
+      "variants": [],
+      "platform": "游戏机 / 掌机"
+    }
+  ]
+}

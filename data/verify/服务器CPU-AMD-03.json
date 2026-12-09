@@ -1,0 +1,116 @@
+{
+  "sheet": "服务器CPU·AMD",
+  "part": 3,
+  "entries": [
+    {
+      "name": "Opteron 2384",
+      "score": 1048.0,
+      "est": true,
+      "row": "Opteron Barcelona/Shanghai (2007–2009)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 2358 SE",
+      "score": 931.0,
+      "est": true,
+      "row": "Opteron Barcelona/Shanghai (2007–2009)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 2356",
+      "score": 892.0,
+      "est": true,
+      "row": "Opteron Barcelona/Shanghai (2007–2009)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 2354",
+      "score": 854.0,
+      "est": true,
+      "row": "Opteron Barcelona/Shanghai (2007–2009)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 285",
+      "score": 478.0,
+      "est": true,
+      "row": "Opteron K8 (2003–2006)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 275",
+      "score": 405.0,
+      "est": true,
+      "row": "Opteron K8 (2003–2006)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 254",
+      "score": 276.0,
+      "est": true,
+      "row": "Opteron K8 (2003–2006)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 248",
+      "score": 202.0,
+      "est": true,
+      "row": "Opteron K8 (2003–2006)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Athlon MP 2000+",
+      "score": 130.0,
+      "est": true,
+      "row": "Athlon MP (2001–2002)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Athlon MP 1800+",
+      "score": 120.0,
+      "est": true,
+      "row": "Athlon MP (2001–2002)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Athlon MP 1200",
+      "score": 94.0,
+      "est": true,
+      "row": "Athlon MP (2001–2002)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    }
+  ]
+}

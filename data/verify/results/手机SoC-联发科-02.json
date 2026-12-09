@@ -1,0 +1,38 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-联发科-02.json",
+  "sheet": "手机SoC·联发科",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "天玑 8300",
+      "field": "score",
+      "current": 4006.0,
+      "suggested": 4830.0,
+      "severity": "high",
+      "source": "https://www.socpk.com/geekbench-6",
+      "note": "天玑 8300 / 天玑 8300Ultra / 天玑 8350 是同一颗芯片：NanoReview 对照页两者 CPU 集群完全一致（1×A715 3.35GHz + 3×A715 3.2GHz + 4×A510 2.2GHz、Mali-G615 MC6、4MB L3、台积电 4nm），并明确写明「Dimensity 8300 Ultra is identical to the Dimensity 8300 regarding technical specifications and performance」，8350 相对 8300 只多了星速引擎（软件层）。本表天玑 8300Ultra 已取极客湾实测 5,084（×0.95 = 4,830），而 8300 取 NanoReview 汇总 4,217（×0.95 = 4,006），同一颗芯片在本表内相差 20%，属于同代同行内的自相矛盾。第三方对照也支持高值：cputronic 2026-12 的实测汇总里 POCO X6 Pro（8300Ultra）Geekbench 6 多核高于 Reno13（8350，4,311）与 Reno13 Pro（4,258），即 8300 系 GB6 多核应在 4,600–5,000 区间（https://cputronic.com/ja/soc/mediatek-dimensity-8350）。按本项目「首选极客湾 SOCPK、分数 = GB6 多核 × 0.95」口径，天玑 8300 应与同芯片的 8300Ultra 一致取 4,830。est=true，但有同芯片实测反证，故照常出报。"
+    },
+    {
+      "name": "天玑 1200",
+      "field": "col",
+      "current": "6 系 / 曦力 （入门）",
+      "suggested": "天玑 9 系 （旗舰）/ 新增「天玑 1000 系」列",
+      "severity": "medium",
+      "source": "https://www.socpk.com/api/chips",
+      "note": "极客湾芯片库里天玑 1200 的定位字段是 sub-flagship（次旗舰）、天玑 1100 同为 sub-flagship、天玑 1000+ 为 flagship；天玑 1200 本是 2021 年天玑 9000 之前的联发科旗舰平台（1×A78 3.0 + 3×A78 2.6 + 4×A55 2.0，GB6 多核 3,252 极客湾实测，本表 3,089 与之吻合），把它放进「6 系 / 曦力（入门）」列与本表第 20 行自定口径「天玑 6xxx 与曦力 G / P 系列 = 入门」直接冲突。同表内部还有倒挂：2021 行把跑分更低的天玑 900（~2,302，NanoReview）放进「天玑 9 系（旗舰）」列，却把更高的天玑 1200（~3,089）放进入门列。同批的天玑 1100、天玑 1300、天玑 1000+ 同受这一列归属影响（天玑 1000+ 在极客湾亦标 flagship）。建议要么把 1100/1200/1300 归入次旗舰（或旗舰）列，要么把该列表头改为「天玑 1000 系 / 6 系 / 曦力」，以免读者把 2020–2021 年的联发科旗舰读成入门平台。分数本身无需改动。"
+    }
+  ],
+  "unverifiable": [
+    "天玑 7450",
+    "天玑 7500",
+    "天玑 7300e",
+    "天玑 7100",
+    "天玑 7360",
+    "天玑 7400",
+    "天玑 7300",
+    "天玑 7350",
+    "天玑 1300",
+    "天玑 8000",
+    "天玑 1100"
+  ]
+}

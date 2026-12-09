@@ -1,0 +1,110 @@
+[
+  {
+    "sheet": "移动CPU·Intel",
+    "name": "Core Duo T2600",
+    "field": "score",
+    "current": 226.0,
+    "suggested": 175.0,
+    "source": "https://www.notebookcheck.net/390M-vs-T2700-vs-T2600_1527_165_167.247596.0.html",
+    "note": "T2600 记 226，与同批 Core 2 Duo T9300 的 227 只差 0.4%，等于宣称一颗 2006 年的 Yonah（2.16GHz / 2MB L2 / 无 64 位 / 无 SSE4）与 2008 年的 Penryn（2.5GHz / 6MB L2 / 800MHz FSB）同速，不成立。Notebookcheck 实测 3DMark06 CPU：T2600 中位 1765（n=5，见本条来源），T9300 中位 2258（见 https://www.notebookcheck.net/Celeron-J4025-vs-T9300-vs-T9900_14663_377_475.247596.0.html ），T9300 领先约 28%；technical.city 综合分 T9300 高出 263%。本批 Core 2 Duo 档位（T7200 205 / T6600 214 / P8400 217 / T9300 227）本身自洽，故问题在 Core Duo 侧被高估：按 Core 2 Duo 档为锚，T2600 应在 170–180。"
+  },
+  {
+    "sheet": "移动CPU·Intel",
+    "name": "Core Duo T2400",
+    "field": "score",
+    "current": 210.0,
+    "suggested": 152.0,
+    "source": "https://technical.city/en/cpu/Core-2-Duo-T7200-vs-Core-Duo-T2400",
+    "note": "排序倒挂：本表给 T2400（Yonah，1.83GHz / 2MB L2 / 2006 / 无 64 位）记 210，反而高于 Core 2 Duo T7200（Merom，2.0GHz / 4MB L2 / 64 位 / SSE3）的 205。technical.city 综合分 T7200 高出 T2400 110%；按 Notebookcheck 3DMark06 CPU 中位（T2600 1765、T7200 1717）折算，T2400 约为 T2600 的 85% 频率，对应约 1500 分级，仍明显低于 T7200。若同批 T2600 按上一条修正到 175，T2400 按 1.83/2.16 的频率比应在 150 左右（两处修正后 T2400 < T2600 < T7200 < T6600 < P8400 < T9300 的顺序才成立）。"
+  },
+  {
+    "sheet": "移动GPU·AMD",
+    "name": "RX 7800M",
+    "field": "score",
+    "current": 13420.0,
+    "suggested": 15806,
+    "source": "https://www.notebookcheck-cn.com/OneXGPU-2-AMD-Radeon-RX-7800M-Nvidia-RTX-4070.886049.0.html",
+    "note": "OneXGPU 2（RX 7800M, 180W, OCuLink eGPU）实测 3DMark Time Spy Graphics 15806，本表低 15.1%。该卡目前只有这一款公开实测；OCuLink 外接本身会掉分，装进笔记本只会更高，故 13420 明显偏低。IT之家同报 15806：https://m.ithome.com/html/793744.htm"
+  },
+  {
+    "sheet": "移动GPU·AMD",
+    "name": "RX 7600M",
+    "field": "variant",
+    "current": 8828.0,
+    "suggested": 9856,
+    "source": "https://www.notebookcheck.com/Mobile-Grafikkarten-Benchmarkliste.735.0.html?3dmark11_gpu=1&3dmark13_cloud_gpu=1&3dmark13_fire_gpu=1&3dmark13_ice_gpu=1&3dmark13_time_spy_gpu=1&architecture=1&archive=1&boostspeed=1&corespeed=1&gpu_fullname=1&memorybus=1&memoryspeed=1&memorytype=1&pixelshaders=1&type=memoryspeed&search=780M+7600",
+    "note": "变体 XT 记 8828，Notebookcheck 的 RX 7600M XT Time Spy Graphics 中位数 9856（n=9），低 10.4%；同一表里 RX 7600M 本体是 9097（本表 8745，-3.9%，可接受）。另外本表内部排序反了：S 变体 9155 > XT 变体 8828，而 7600M XT（2048 SP / 2300 MHz / 更高 TGP）必然快于 7600S 与 7600M。"
+  },
+  {
+    "sheet": "移动GPU·AMD",
+    "name": "HD 7850M",
+    "field": "score",
+    "current": 148.0,
+    "suggested": 600.0,
+    "source": "https://www.notebookcheck.net/Radeon-HD-7870M-vs-Radeon-HD-7850M_3072_3140.247532.0.html",
+    "note": "HD 7850M 与 HD 7870M 同为 Cape Verde / Heathrow、640 SP、40 TMU、128-bit GDDR5，唯一差别是核心 675 MHz vs 800 MHz（Notebookcheck 规格页原文：7850M 为 640 @ 0.68 GHz，7870M 为 640 @ 0.8 GHz）。Notebookcheck 实测 3DMark 11 Performance：7870M 3037 分、7850M 2760 分，比值 0.909；按本表 HD 7870M 的 707 折算，7850M 应约 640。PCPartDB（数据源 Notebookcheck）给出 HD 7850M 的 3DMark Time Spy Graphics 约 500–630（Fire Strike Standard Graphics ≈1600）。库内 148 只相当于 Mobility HD 3870(151) 的水平，比同芯片的 7870M 低 79%，与「同芯片 × 91% 频率」的硬件关系根本矛盾，属明显漏掉一位数/取错芯片，判 high。若采纳，列 700 恰好与其 600 分相符，无需改列。"
+  },
+  {
+    "sheet": "移动GPU·AMD",
+    "name": "HD 7750M",
+    "field": "score",
+    "current": 309.0,
+    "suggested": 515.0,
+    "source": "https://pcpartdb.com/gpus/compare/amd-radeon-hd-7750m--vs--amd-radeon-610m/",
+    "note": "PCPartDB 引用 Notebookcheck 实测：Radeon HD 7750M（Chelsea/GCN 1.0，512 SP @575 MHz，128-bit GDDR5 4000 MHz，28 W，Q2 2012）= 3DMark Time Spy Graphics 515 / Time Spy Score 590 / Fire Strike Graphics 1653 / Cloud Gate Graphics 13981 / 3DMark 11 Performance 2382。库内 309 比该值低 40%，且低于同代 512 SP 但只配 DDR3 的 HD 7730M(408)——7750M 显存带宽 64 GB/s vs 7730M 28.8 GB/s，不该倒挂。交叉印证：7870M/7750M 的 3DM11 比值为 3037/2382=1.275，707/1.275≈554，也落在 500 上方。建议 515（并列 700 列）。"
+  },
+  {
+    "sheet": "移动GPU·Intel",
+    "name": "Iris Xe MAX (DG1, 移动独显)",
+    "field": "variant",
+    "current": "variants = [Arc 130T (Arrow Lake-H 核显, 7 Xe) 3448, Arc 140T (Arrow Lake-H 核显, 8 Xe) 3790]",
+    "suggested": "variants = []",
+    "source": "https://www.notebookcheck.net/Intel-Iris-Xe-MAX-DG1-Mobile-GPU.439516.0.html",
+    "note": "DG1(Xe-LP, 96EU/4GB LPDDR4x) 与 Arrow Lake-H 核显(Xe-LPG+) 无任何同芯片关系，不能作为其变体；且这两条本身已是本批独立条目(Arc 140T 3790 / Arc 130T 3448)，构成重复。应清空 variants。"
+  },
+  {
+    "sheet": "移动GPU·Intel",
+    "name": "Arc A370M (移动独显)",
+    "field": "score",
+    "current": 3440.0,
+    "suggested": 3885.0,
+    "source": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+    "note": "3DMark Time Spy Graphics 中位数 Notebookcheck 3885(n=3)、LaptopMedia 3881、zhuangjitang 3885，三家一致；当前值低约 11.4%（3440 vs 3885）。"
+  },
+  {
+    "sheet": "移动GPU·Intel",
+    "name": "Arc A730M (移动独显)",
+    "field": "score",
+    "current": 7485.0,
+    "suggested": 8351.0,
+    "source": "https://www.notebookcheck.net/A730M-vs-Nvidia-RTX-1000-Ada-Generation-Laptop-GPU-vs-NVIDIA-RTX-3500-Ada-Generation-Laptop-GPU_11311_12424_11605.247598.0.html",
+    "note": "Time Spy Graphics 中位数 Notebookcheck 各页面为 7923 / 8351 / 8813（样本量增加后上升）；当前 7485 反而等于 NB 的 Time Spy 总分中位数 7484，疑为把总分当图形分。按 8351 计低 10.4%。"
+  },
+  {
+    "sheet": "移动GPU·NVIDIA",
+    "name": "RTX 2060",
+    "field": "variant",
+    "current": "Max Q: 7968",
+    "suggested": "Max Q: 约 5638（Notebookcheck 3DMark Time Spy Graphics 均值 5638.5，n=4）",
+    "source": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+    "note": "2060 Max Q 的 7968 与 RTX 2080 Max Q 的 7968 完全相同，应为复制粘贴串值。降频版 Max Q 反而比本体的 5962 高 34%，逻辑上不可能；实测 2060 Max-Q 明显低于标准版 2060（6141）。差值 +41%。"
+  },
+  {
+    "sheet": "移动GPU·NVIDIA",
+    "name": "RTX 3080",
+    "field": "score",
+    "current": "12010",
+    "suggested": "约 10752（Notebookcheck 3DMark Time Spy Graphics 均值，n=45）",
+    "source": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+    "note": "高 11.7%。12010 已逼近本行 RTX 3080 Ti 的实测均值 12269，而表内 Ti 又记为 12905，两条都偏高约 5%~12%。表中变体 Mobile 16 GB=11991 存在同样问题（+11.5%），3080 Ti 变体 12905 偏高 5.2%（medium）。"
+  },
+  {
+    "sheet": "移动GPU·NVIDIA",
+    "name": "GTX 980M",
+    "field": "score",
+    "current": 3916.0,
+    "suggested": 2805.0,
+    "source": "https://www.notebookcheck.net/GeForce-RTX-2070-Max-Q-vs-GeForce-GTX-980M-vs-GeForce-GTX-965M_9611_5964_6150.247598.0.html",
+    "note": "Notebookcheck 实测 Time Spy Graphics 2805（Time Spy 2949）。规格 GM204 1536 SP @1038–1127MHz，按每 TFLOPS 分值折算约为桌面 GTX 980 的 68%，本表桌面 GTX 980=4362，折算≈2970；同批 GTX 970M(2274)/GTX 965M(1800) 的 每 TFLOPS 分值彼此一致，唯独 980M 偏高约 40%，且会反超桌面 GTX 970(3646)，不合物理。建议 2805（或 2850–2970 区间）。"
+  }
+]

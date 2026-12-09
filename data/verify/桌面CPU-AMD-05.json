@@ -1,0 +1,96 @@
+{
+  "sheet": "桌面CPU·AMD",
+  "part": 5,
+  "entries": [
+    {
+      "name": "Athlon 64 4000+",
+      "score": 190.0,
+      "est": true,
+      "row": "2004–2005 · Athlon 64",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Athlon 64 3200+",
+      "score": 175.0,
+      "est": true,
+      "row": "2004–2005 · Athlon 64",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Athlon XP 3200+",
+      "score": 110.0,
+      "est": true,
+      "row": "2002–2003 · Athlon XP",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Athlon XP 2600+",
+      "score": 108.0,
+      "est": true,
+      "row": "2002–2003 · Athlon XP",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Athlon XP 1800+",
+      "score": 93.0,
+      "est": true,
+      "row": "2002–2003 · Athlon XP",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Athlon 1400",
+      "score": 82.0,
+      "est": true,
+      "row": "2000–2001 · Athlon",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Duron 1300",
+      "score": 79.0,
+      "est": true,
+      "row": "2000–2001 · Athlon",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Athlon 1000",
+      "score": 70.0,
+      "est": true,
+      "row": "2000–2001 · Athlon",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Duron 700",
+      "score": 59.0,
+      "est": true,
+      "row": "2000–2001 · Athlon",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    }
+  ]
+}

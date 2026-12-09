@@ -1,0 +1,29 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-联发科-05.json",
+  "sheet": "手机SoC·联发科",
+  "checked": 4,
+  "findings": [
+    {
+      "name": "曦力 P60",
+      "field": "score",
+      "current": 740.0,
+      "suggested": 1098.0,
+      "severity": "high",
+      "source": "https://www.topcpu.net/en/soc-c/mediatek-helio-g36-vs-mediatek-helio-p60",
+      "note": "三处独立数据一致给出 P60（MT6771，4×A73@2.0 + 4×A53@2.0）GB6 多核约 1156–1167：topcpu 1156、cputronic 1156（https://cputronic.com/soc/compare/mediatek-helio-p70-vs-mediatek-helio-p60）、CPU-Monkey 对比页 1167。按本项目分数 = GB6 多核 × 0.95，应为 1156×0.95 ≈ 1098，现表 740（= NanoReview 页 779×0.95）偏低约 33%，属 high。反证线索：NanoReview 同一页面把 P60 与 P70 都记成 341/779（P70 页数值与 P60 完全相同，明显为模板复制），而该站 G36 记 781——等于说 4×A73 的 P60 与全 A53 的 G36 多核相同，自相矛盾。改后 1098 应升到 tier 1（低端），不再落在入门档。est=true，但有多来源明确反证，故仍报。"
+    },
+    {
+      "name": "曦力 P70",
+      "field": "score",
+      "current": 740.0,
+      "suggested": 1014.0,
+      "severity": "high",
+      "source": "https://nanoreview.info/en/soc/mediatek-helio-p70",
+      "note": "P70（MT6771V/CT，4×A73@2.1 + 4×A53@2.0，GPU 900MHz）GB6 多核：nanoreview.info 记 1066、cputronic 记 1068（https://cputronic.com/soc/compare/mediatek-helio-p70-vs-mediatek-helio-p60），两者一致；按 ×0.95 应为约 1013–1014。现表 740（= nanoreview.net 该页 779×0.95，而该页单/多核 341/779 与 P60 页数值一字不差，疑为复制错误）偏低约 37%，属 high。侧面印证：表中 P60 与 P70 同为 740，但真机 P70 的 GB6 多核/单核/AnTuTu 均高于 P60（cputronic 单核 +10%、AnTuTu +4%），二者不应同分；P70 比 P60 低也不合理。改后 1014 应同时把 tier 从 0 升到 1。est=true，但有明确反证故仍报。"
+    }
+  ],
+  "unverifiable": [
+    "曦力 G36",
+    "MT6737"
+  ]
+}

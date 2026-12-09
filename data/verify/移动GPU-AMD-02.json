@@ -1,0 +1,186 @@
+{
+  "sheet": "移动GPU·AMD",
+  "part": 2,
+  "entries": [
+    {
+      "name": "RX 540",
+      "score": 1014.0,
+      "est": false,
+      "row": "2016–2017 · Polaris 移动版",
+      "col": "500 · 400",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "HD 7870M",
+      "score": 707.0,
+      "est": false,
+      "row": "2012–2014 · GCN 1.0/2.0 移动版",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Radeon HD 6990M",
+      "score": 648.0,
+      "est": true,
+      "row": "HD 6000M (2010–2011)",
+      "col": "900",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Radeon HD 6970M",
+      "score": 564.0,
+      "est": true,
+      "row": "HD 6000M (2010–2011)",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "HD 7650M",
+      "score": 470.0,
+      "est": true,
+      "row": "2012–2014 · GCN 1.0/2.0 移动版",
+      "col": "600",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "HD 7730M",
+      "score": 408.0,
+      "est": false,
+      "row": "2012–2014 · GCN 1.0/2.0 移动版",
+      "col": "700",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Mobility Radeon HD 5870",
+      "score": 406.0,
+      "est": true,
+      "row": "HD 4000/5000 (2009–2010)",
+      "col": "700",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "HD 7750M",
+      "score": 309.0,
+      "est": false,
+      "row": "2012–2014 · GCN 1.0/2.0 移动版",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Mobility Radeon HD 4870",
+      "score": 251.0,
+      "est": true,
+      "row": "HD 4000/5000 (2009–2010)",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Mobility Radeon HD 3870",
+      "score": 151.0,
+      "est": true,
+      "row": "HD 2000/3000 (2007–2008)",
+      "col": "700",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "HD 7850M",
+      "score": 148.0,
+      "est": false,
+      "row": "2012–2014 · GCN 1.0/2.0 移动版",
+      "col": "700",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Mobility Radeon HD 2600 XT",
+      "score": 47.0,
+      "est": true,
+      "row": "HD 2000/3000 (2007–2008)",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Mobility Radeon X1800",
+      "score": 44.0,
+      "est": true,
+      "row": "Mobility Radeon X (2004–2006)",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Mobility Radeon X800",
+      "score": 44.0,
+      "est": true,
+      "row": "Mobility Radeon X (2004–2006)",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Mobility Radeon 9800",
+      "score": 41.0,
+      "est": true,
+      "row": "Mobility Radeon (2001–2004)",
+      "col": "600",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Mobility Radeon 9700",
+      "score": 33.0,
+      "est": true,
+      "row": "Mobility Radeon (2001–2004)",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Mobility Radeon 9000",
+      "score": 18.0,
+      "est": true,
+      "row": "Mobility Radeon (2001–2004)",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Mobility Radeon 7500",
+      "score": 14.0,
+      "est": true,
+      "row": "Mobility Radeon (2001–2004)",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    }
+  ]
+}

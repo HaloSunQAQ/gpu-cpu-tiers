@@ -1,0 +1,28 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/专业显卡-Intel-01.json",
+  "sheet": "专业显卡·Intel",
+  "checked": 8,
+  "findings": [
+    {
+      "name": "Arc Pro A50",
+      "field": "score",
+      "current": 3800.0,
+      "suggested": 4094.0,
+      "severity": "medium",
+      "source": "https://m.163.com/dy/article/ITJMLT900512MJDN.html",
+      "note": "电脑吧评测室上手实测（i7-13700K + Z790、ReBAR 开、Arc Pro 驱动 31.0.101.5319）三张 Alchemist 专业卡一起跑 3DMark Time Spy，图表给出 GPU 分：A60 7642 / A50 4094 / A40 3464（对应总分 8412/4628/3952，GPU 分占总分 0.88–0.91，符合 Time Spy 显卡分口径）。库内 est=true 的 3800 比实测 4094 低 7.2%，落在 5–10% → medium。旁证：topcpu 把 A40 与 A50 都记成 3328（疑同一组样本），而该实测明确记录 A50 功耗 49W、A40 仅 35W，同一 PCB 仅 BIOS 不同，「功耗差距让它俩的跑分差距不小」，实测比值 4094/3464=1.18 与库内 3800/3300=1.15 的建模方向一致，说明差异源于估分基准偏低而非 A50 定位有误：建议把 A50 抬到 4000–4100（取 4094），A40 的 3300 与实测 3464 仅差 4.7%，可保留。"
+    },
+    {
+      "name": "Arc Pro B50",
+      "field": "score",
+      "current": 7900.0,
+      "suggested": 8376.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/This-349-16-GB-AI-workstation-card-runs-Cyberpunk-2077-at-85-FPS-with-just-50-W-power-draw.1126040.0.html",
+      "note": "Notebookcheck 转述 ETA Prime 对 B50（16 Xe、16GB、70W、无外接供电）的实测：3DMark Time Spy 8376 分（同批 Steel Nomad 1631、Geekbench 6 OpenCL 约 73000；对照 RTX 5060 14083、RTX 4050 移动 7980，其 Time Spy 数据取自 Notebookcheck 库，属显卡分口径）。库内 est=true 的 7900 低 5.7%（若按 topcpu 榜 7796 则低 7.4%），落在 5–10% → medium：建议上调到约 8300–8400。注：B50 真实 TBP 只有 70W 且实测整卡 50–55W，是 B 系列里唯一受功耗墙压制最狠的一档，故不宜再往下估；该卡 16 Xe 但带宽仅 224GB/s，也解释了它为何只有 B580 的一半多一点。"
+    }
+  ],
+  "unverifiable": [
+    "Arc Pro B65 Super"
+  ]
+}

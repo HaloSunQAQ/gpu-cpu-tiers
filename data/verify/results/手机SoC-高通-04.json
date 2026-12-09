@@ -1,0 +1,33 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-高通-04.json",
+  "sheet": "手机SoC·高通",
+  "checked": 16,
+  "findings": [
+    {
+      "name": "骁龙 820",
+      "field": "score",
+      "current": 584.0,
+      "suggested": 786.0,
+      "severity": "high",
+      "source": "https://nanoreview.net/en/soc/qualcomm-snapdragon-820",
+      "note": "本表 820 = 584，按本项目口径反推 Geekbench 6 多核只有 615。NanoReview 英文页、topcpu、chipdb、cpudb 四个来源一致给出 GB6 多核 827（×0.95 ≈ 786），本表低约 26%。584 的来源应是 NanoReview 俄文页上一条异常单样本（356 / 615，仅 1 个样本，https://nanoreview.net/ru/soc/qualcomm-snapdragon-820），而英文页有 21 个样本。另有交叉证据：同批次骁龙 821（同为 MSM8996、仅主频高 9%）在本表为 752，Geekbench Browser 实测骁龙 821 机型多核 815（×0.95 ≈ 774，https://browser.geekbench.com/android_devices/leeco-le-pro3），本表 821 与 820 却相差 29%，属明显倒挂；即便取 cpu-monkey 偏低的 746（×0.95 ≈ 709）也仍高出 21%。建议上调到 786 左右，同时保持 820 < 821 的合理梯度。"
+    },
+    {
+      "name": "骁龙 450",
+      "field": "score",
+      "current": 724.0,
+      "suggested": 790.0,
+      "severity": "medium",
+      "source": "https://nanoreview.net/en/soc/qualcomm-snapdragon-450",
+      "note": "NanoReview 的 GB6 多核为 831（仅 2 个样本），×0.95 ≈ 790，本表 724 低约 8%。同批次其它 4xx/6xx 低端项与该来源吻合得很好（骁龙 430 786 = 827×0.95、骁龙 435 587 = 618×0.95、骁龙 425 464 = 488×0.95、骁龙 625 819 = 862×0.95），说明本行口径一致，唯独 450 偏低；且 450 为 8×A53@1.8GHz，应明显高于同为 8×A53@1.4GHz 的骁龙 430（786），本表却低于 430，存在内部矛盾。因 450 的样本量小（2 条），判 medium 而非 high。"
+    }
+  ],
+  "unverifiable": [
+    "骁龙 821",
+    "骁龙 801",
+    "骁龙 625",
+    "骁龙 430",
+    "骁龙 435",
+    "骁龙 425"
+  ]
+}

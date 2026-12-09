@@ -1,0 +1,206 @@
+{
+  "sheet": "手机SoC·华为",
+  "part": 1,
+  "entries": [
+    {
+      "name": "麒麟 9050 Pro",
+      "score": 5486.0,
+      "est": true,
+      "row": "2026 · 5 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9035",
+      "score": 5235.0,
+      "est": true,
+      "row": "2026 · 5 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9020",
+      "score": 5048.0,
+      "est": true,
+      "row": "2024 · 4 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9030 Pro",
+      "score": 4911.0,
+      "est": true,
+      "row": "2025 · 2 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9010",
+      "score": 4464.0,
+      "est": true,
+      "row": "2024 · 4 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9025",
+      "score": 3989.0,
+      "est": true,
+      "row": "2026 · 5 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 8020",
+      "score": 3919.0,
+      "est": true,
+      "row": "2025 · 2 颗",
+      "col": "麒麟 8 系 （中高端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9000S",
+      "score": 3915.0,
+      "est": true,
+      "row": "2023 · 3 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9000WL",
+      "score": 3840.0,
+      "est": true,
+      "row": "2024 · 4 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9030S",
+      "score": 3699.0,
+      "est": true,
+      "row": "2026 · 5 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9000",
+      "score": 3658.0,
+      "est": true,
+      "row": "2020 · 4 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9000E",
+      "score": 3613.0,
+      "est": true,
+      "row": "2020 · 4 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 990 5G",
+      "score": 3218.0,
+      "est": true,
+      "row": "2019 · 4 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 990",
+      "score": 3164.0,
+      "est": true,
+      "row": "2019 · 4 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9000SL",
+      "score": 2997.0,
+      "est": true,
+      "row": "2023 · 3 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 9000WM",
+      "score": 2868.0,
+      "est": true,
+      "row": "2024 · 4 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 8000",
+      "score": 2738.0,
+      "est": true,
+      "row": "2023 · 3 颗",
+      "col": "麒麟 8 系 （中高端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 980",
+      "score": 2706.0,
+      "est": true,
+      "row": "2018 · 2 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 820",
+      "score": 2335.0,
+      "est": true,
+      "row": "2020 · 4 颗",
+      "col": "麒麟 8 系 （中高端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 8000A",
+      "score": 2124.0,
+      "est": true,
+      "row": "2026 · 5 颗",
+      "col": "麒麟 8 系 （中高端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "sheet": "手机SoC·华为",
+  "part": 2,
+  "entries": [
+    {
+      "name": "麒麟 810",
+      "score": 2014.0,
+      "est": true,
+      "row": "2019 · 4 颗",
+      "col": "麒麟 8 系 （中高端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 970",
+      "score": 1536.0,
+      "est": true,
+      "row": "2017 · 1 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 710F",
+      "score": 1182.0,
+      "est": true,
+      "row": "2019 · 4 颗",
+      "col": "麒麟 7 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 710",
+      "score": 1161.0,
+      "est": true,
+      "row": "2018 · 2 颗",
+      "col": "麒麟 7 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 710A",
+      "score": 1141.0,
+      "est": true,
+      "row": "2020 · 4 颗",
+      "col": "麒麟 7 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "麒麟 960",
+      "score": 1090.0,
+      "est": true,
+      "row": "2016 · 1 颗",
+      "col": "麒麟 9 系 （旗舰）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "sheet": "服务器CPU·Intel",
+  "part": 1,
+  "entries": [
+    {
+      "name": "Xeon 6780E",
+      "score": 92516.0,
+      "est": false,
+      "row": "Xeon 6 (Granite Rapids / Sierra Forest)",
+      "col": "旗舰",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon 6980P",
+      "score": 76617.0,
+      "est": false,
+      "row": "Xeon 6 (Granite Rapids / Sierra Forest)",
+      "col": "旗舰",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon Platinum 8592+",
+      "score": 58000.0,
+      "est": true,
+      "row": "Emerald Rapids",
+      "col": "高端",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon Platinum 8490H",
+      "score": 55000.0,
+      "est": true,
+      "row": "Sapphire Rapids",
+      "col": "高端",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon Platinum 8480+",
+      "score": 52000.0,
+      "est": true,
+      "row": "Sapphire Rapids",
+      "col": "高端",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon Platinum 8173M",
+      "score": 46739.0,
+      "est": true,
+      "row": "Skylake-SP",
+      "col": "高端",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon Platinum 8380",
+      "score": 45000.0,
+      "est": true,
+      "row": "Ice Lake-SP",
+      "col": "高端",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon Gold 6430",
+      "score": 36700.0,
+      "est": true,
+      "row": "Sapphire Rapids",
+      "col": "主流",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon Gold 6338",
+      "score": 34000.0,
+      "est": true,
+      "row": "Ice Lake-SP",
+      "col": "主流",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon Platinum 8280",
+      "score": 30600.0,
+      "est": true,
+      "row": "Cascade Lake-SP",
+      "col": "主流",
+      "tier": 5,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon Platinum 8180",
+      "score": 29800.0,
+      "est": true,
+      "row": "Skylake-SP",
+      "col": "主流",
+      "tier": 5,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon Gold 6148",
+      "score": 20500.0,
+      "est": true,
+      "row": "Skylake-SP",
+      "col": "主流",
+      "tier": 5,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2699 v4",
+      "score": 18730.0,
+      "est": false,
+      "row": "Broadwell-EP",
+      "col": "主流",
+      "tier": 5,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2699 v3",
+      "score": 13800.0,
+      "est": true,
+      "row": "Haswell-EP",
+      "col": "入门",
+      "tier": 4,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2680 v4",
+      "score": 11500.0,
+      "est": true,
+      "row": "Broadwell-EP",
+      "col": "入门",
+      "tier": 4,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2690",
+      "score": 9549.0,
+      "est": true,
+      "row": "Sandy Bridge-EP",
+      "col": "入门",
+      "tier": 4,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-1660 v3",
+      "score": 8915.0,
+      "est": true,
+      "row": "Haswell-EP",
+      "col": "入门",
+      "tier": 4,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2686 v3",
+      "score": 8649.0,
+      "est": true,
+      "row": "Haswell-EP",
+      "col": "入门",
+      "tier": 4,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2697 v2 (Ivy-EP, 12C/24T, 2.70GHz)",
+      "score": 8000.0,
+      "est": true,
+      "row": "Sandy/Ivy Bridge-EP (2012–2013)",
+      "col": "入门",
+      "tier": 4,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2680 v2 (Ivy-EP, 10C/20T, 2.80GHz)",
+      "score": 7000.0,
+      "est": true,
+      "row": "Sandy/Ivy Bridge-EP (2012–2013)",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    }
+  ]
+}

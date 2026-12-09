@@ -1,0 +1,31 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/桌面GPU-NVIDIA-05.json",
+  "sheet": "桌面GPU·NVIDIA",
+  "checked": 14,
+  "findings": [
+    {
+      "name": "FX 5500",
+      "field": "score",
+      "current": 42.0,
+      "suggested": 55.0,
+      "severity": "medium",
+      "source": "https://it.enorth.com.cn/system/2004/03/25/000756838.shtml",
+      "note": "FX 5500 是 FX 5200 的同芯(NV34/NV34B)提频版：核心 270 vs 250 MHz、显存 512 vs 400 MHz，实测约快 1.4–1.5 倍（https://gamegpu.com/videokarty/videokarty-nvidia/geforce-fx-series/geforce-fx-5500 ；PassMark G3D 5500=8、5200=7，https://www.videocardbenchmark.net/gpu_list.php ）。本表却给 5200=50、5500=42，方向反了。建议 5500≈55 并把 5200 下调至≈40（两卡与同表 FX 5700=67 的相对位次才对得上）。est=true、无 Time Spy 依据，故只判 medium。"
+    }
+  ],
+  "unverifiable": [
+    "8500 GT",
+    "GeForce 4 Ti 4600",
+    "GeForce 4 Ti 4400",
+    "GeForce 4 Ti 4200",
+    "FX 5200",
+    "GeForce 3 Ti 500",
+    "GeForce 3",
+    "GeForce 4 MX 460",
+    "GeForce 3 Ti 200",
+    "GeForce 4 MX 440",
+    "GeForce 2 Ultra",
+    "GeForce 2 Pro",
+    "GeForce 2 GTS"
+  ]
+}

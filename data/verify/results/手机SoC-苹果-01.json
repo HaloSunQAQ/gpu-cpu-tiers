@@ -1,0 +1,76 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-苹果-01.json",
+  "sheet": "手机SoC·苹果",
+  "part": 1,
+  "checked": 20,
+  "findings": [
+    {
+      "name": "A10X",
+      "field": "col",
+      "current": "A 系 （iPhone 旗舰）",
+      "suggested": "其他",
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Apple-A10X-Fusion-SoC-Processor-Benchmarks-and-Specs.227440.0.html",
+      "note": "分数本身无误：极客湾 GB6 多核 2356 × 0.95 = 2238，与 socpk.com/geekbench-6 快照差 0.00%；行「2017 · 2 颗」（A10X + A11）正确；tier 2 与表头 2000–4000 档一致。问题只在列归属：A10X Fusion 是 2017 款 iPad Pro 10.5\" / 12.9\"（二代）与 Apple TV 4K 独占的 6 核（3 Hurricane + 3 Zephyr）SoC，从未用于任何 iPhone（Apple 2017-06-05 新闻稿仅列 iPad Pro 两款机型）。放进「A 系（iPhone 旗舰）」列会让 2017 行的 iPhone 旗舰读数变成 2238，而当年真正的 iPhone 旗舰是 A11（1737，在 02 批）。表头 D5 有现成空置的「其他」列，建议把 A10X 移过去，或在说明里注明「iPad Pro 独占」。"
+    },
+    {
+      "name": "A12Z",
+      "field": "col",
+      "current": "A 系 （iPhone 旗舰）",
+      "suggested": "其他",
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Apple-A12Z-Bionic-Processor-Benchmarks-and-Specs.458473.0.html",
+      "note": "分数无误：极客湾 GB6 单核/多核 1343 / 4779 × 0.95 = 4540，与 socpk 快照差 0.00%；行「2020 · 4 颗」（A14、A14 (iPad)、A12Z、M1）正确；tier 3 与 4000–8000 档一致。列归属问题：A12Z 是 8 核（4 Vortex + 4 Tempest）SoC，只用于 2020 款 iPad Pro 11\"/12.9\"（MacRumors：\u201cThe 2020 iPad Pro was the only Apple device to contain the A12Z\u201d），从未进入任何 iPhone，与「A 系（iPhone 旗舰）」列名矛盾，建议移入「其他」。另注：该芯片与 A12X 几乎为同一硅片（TechInsights 确认仅多开放一颗 GPU 核），若后续补 A12X 需按同一颗处理，避免重复计颗。"
+    },
+    {
+      "name": "A12 (iPad)",
+      "field": "variant",
+      "current": "独立条目（计入「2018 · 2 颗」）",
+      "suggested": "并入 A12 的 variants，不单独计颗",
+      "severity": "low",
+      "source": "https://nanoreview.net/en/soc/apple-a12-bionic",
+      "note": "A12 (iPad) 与 A12 是同一颗 A12 Bionic 硅片，只是设备不同（iPhone XS/XR 版 4 核 GPU；iPad Air 3 / iPad mini 5 / iPad 8 版同为 A12，GPU 也是 4 核——极客湾备注里写的「8 核 GPU」属其条目笔误，8 核 GPU 是 A12X）。两行 GB6 完全相同（单核 1337 / 多核 2906，衍生分同为 2761），作为两个独立条目使 2018 行统计成「2 颗」，而该年实际只发布 1 颗新 SoC（A12）。建议像 A15 一样做一条 + 变体说明，或保留双行但在说明里注明「同一硅片、分数相同」。"
+    },
+    {
+      "name": "A14 (iPad)",
+      "field": "variant",
+      "current": "独立条目（计入「2020 · 4 颗」）",
+      "suggested": "并入 A14 的 variants，不单独计颗",
+      "severity": "low",
+      "source": "https://nanoreview.net/en/soc/apple-a14-bionic",
+      "note": "A14 (iPad) 是 iPad Air 4 上的同一颗 A14 Bionic，GB6 单核 1945 / 多核 5100 与 A14 逐位相同，衍生分同为 4845（极客湾对 iPad 版只另测了 GB5 4309/4317 与综合分 157.5 vs 144.6 的散热差异，CPU 多核口径并无差别）。该行计入后「2020 · 4 颗」实际只有 3 颗不同 SoC（A14、A12Z、M1），建议作为 A14 的变体记录或在说明列注明设备差异。"
+    }
+  ],
+  "unverifiable": [],
+  "verified_consistent": [
+    {
+      "name": "A19 Pro / A19 / A18 Pro / A18 / A17 Pro / A16 / A15 (4核 & 5核GPU) / A14 / A13 / A12 / M1 / M2 / M4 (4+6) / M4 (3+6) / A10X / A12Z 共 19 条",
+      "field": "score",
+      "source": "https://www.socpk.com/geekbench-6",
+      "note": "逐条比对极客湾 SOCPK 快照（data/soc_raw.json，抓取时间 2026-11-24）：19 条分数的 score/0.95 与极客湾 GB6 多核全部逐位吻合（偏差 0.00%，最大残差 0.5 分来自 ~ 显示取整），例如 A17 Pro 7903×0.95=7507.9→7508、M4 14905/13595×0.95=14160/12915、A15 6454×0.95=6131、A13 4090×0.95=3885.5→3886。A15 两个 GPU 变体 CPU 多核相同（同一 6 核 CPU、仅 GPU 4/5 核不同），故同为 6131 正确；M4 4+6 与 3+6 为 10 核 / 9 核 CPU，分别 14905 / 13595，差 8.8% 与少一颗性能核相符。"
+    },
+    {
+      "name": "A13",
+      "field": "score",
+      "source": "https://nanoreview.net/en/soc/apple-a13-bionic",
+      "note": "独立旁证：NanoReview 汇总 A13 GB6 多核 3989，极客湾 4090 仅高 2.5%，衍生分 3886 与两者均落在 5% 内；行 2019·1 颗、tier 2（2000–4000）均正确。"
+    },
+    {
+      "name": "A19 Pro",
+      "field": "score",
+      "source": "https://nanoreview.net/en/soc/apple-a19-pro",
+      "note": "独立旁证：NanoReview 现页 GB6 单核 3970 / 多核 10558（与本项目快照里的 NR 值一致，证明快照忠实），极客湾实测 4019 / 11094 高 5.1%（极客湾台架为峰值口径，按本表方法论取极客湾），衍生分 10539 合规；行 2025·2 颗、tier 4（8000–16000）正确。"
+    },
+    {
+      "name": "A20 Pro",
+      "field": "score",
+      "source": "https://nanoreview.net/en/soc/apple-a20-pro",
+      "note": "这是本批唯一按「极客湾查不到 → 退 NanoReview」取值的条目（极客湾该 key 的 GB6 为空）。库内取 GB6 多核 12836 × 0.95 = 12194；NanoReview 现页已更新为 12989（单核 4772），偏差 1.2% 在 5% 内，属一致。行 2026·1 颗、tier 4 正确。提醒：NanoReview 该分数为聚合样本（页面评论另有用户测得单核 4725 / 多核 12575），非极客湾台架实测，est=true 标注合适。"
+    },
+    {
+      "name": "全 20 条",
+      "field": "row",
+      "note": "行/列/档位逐条用脚本回查 xlsx 单元格验证：每条 name 在整张表中唯一出现，所在单元格的行标签与 row 字段、列字母与 col 字段（B=A 系、C=M 系）、单元格内 ~ 分数与 score 全部一致；12 个行标签的「N 颗」计数与格内条目数全部相符（2024=4、2020=4、2017=2 跨 01/02 批）。tier 与表头档位（<1000/1000–2000/2000–4000/4000–8000/8000–16000/16000–32000/≥32000 → 0–6）逐条吻合，无边界歧义。"
+    }
+  ]
+}

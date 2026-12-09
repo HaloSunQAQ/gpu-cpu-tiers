@@ -1,0 +1,110 @@
+[
+  {
+    "sheet": "手机SoC·联发科",
+    "name": "曦力 P60",
+    "field": "score",
+    "current": 740.0,
+    "suggested": 1098.0,
+    "source": "https://www.topcpu.net/en/soc-c/mediatek-helio-g36-vs-mediatek-helio-p60",
+    "note": "三处独立数据一致给出 P60（MT6771，4×A73@2.0 + 4×A53@2.0）GB6 多核约 1156–1167：topcpu 1156、cputronic 1156（https://cputronic.com/soc/compare/mediatek-helio-p70-vs-mediatek-helio-p60）、CPU-Monkey 对比页 1167。按本项目分数 = GB6 多核 × 0.95，应为 1156×0.95 ≈ 1098，现表 740（= NanoReview 页 779×0.95）偏低约 33%，属 high。反证线索：NanoReview 同一页面把 P60 与 P70 都记成 341/779（P70 页数值与 P60 完全相同，明显为模板复制），而该站 G36 记 781——等于说 4×A73 的 P60 与全 A53 的 G36 多核相同，自相矛盾。改后 1098 应升到 tier 1（低端），不再落在入门档。est=true，但有多来源明确反证，故仍报。"
+  },
+  {
+    "sheet": "手机SoC·联发科",
+    "name": "曦力 P70",
+    "field": "score",
+    "current": 740.0,
+    "suggested": 1014.0,
+    "source": "https://nanoreview.info/en/soc/mediatek-helio-p70",
+    "note": "P70（MT6771V/CT，4×A73@2.1 + 4×A53@2.0，GPU 900MHz）GB6 多核：nanoreview.info 记 1066、cputronic 记 1068（https://cputronic.com/soc/compare/mediatek-helio-p70-vs-mediatek-helio-p60），两者一致；按 ×0.95 应为约 1013–1014。现表 740（= nanoreview.net 该页 779×0.95，而该页单/多核 341/779 与 P60 页数值一字不差，疑为复制错误）偏低约 37%，属 high。侧面印证：表中 P60 与 P70 同为 740，但真机 P70 的 GB6 多核/单核/AnTuTu 均高于 P60（cputronic 单核 +10%、AnTuTu +4%），二者不应同分；P70 比 P60 低也不合理。改后 1014 应同时把 tier 从 0 升到 1。est=true，但有明确反证故仍报。"
+  },
+  {
+    "sheet": "手机SoC·谷歌",
+    "name": "Tensor G2",
+    "field": "row",
+    "current": "2021 · 2 颗",
+    "suggested": "2022 · 1 颗",
+    "source": "https://nanoreview.net/en/soc/google-tensor-g2",
+    "note": "Tensor G2 是 Pixel 7 / 7 Pro / 7a / Pixel Fold 的首发芯片，2022 年 10 月 6 日发布（NanoReview 页「Announced | October 2022」，机型：Pixel 7）。本站把它和 2021 年 10 月发布的 Tensor G1（Pixel 6 系列）放进同一行「2021 · 2 颗」，代际行错了整整一年：2021 行应只剩 Tensor G1，即「2021 · 1 颗」，Tensor G2 单独占「2022 · 1 颗」。根源在数据层 data/soc_raw.json 里 Tensor G2 的 year 字段被写成 2021，建议一并改正。全表 6 条中仅此一条年份有误，其余 G1=2021、G3=2023、G4=2024、G5=2025、G6=2026 与发布年份吻合。"
+  },
+  {
+    "sheet": "手机SoC·高通",
+    "name": "骁龙 820",
+    "field": "score",
+    "current": 584.0,
+    "suggested": 786.0,
+    "source": "https://nanoreview.net/en/soc/qualcomm-snapdragon-820",
+    "note": "本表 820 = 584，按本项目口径反推 Geekbench 6 多核只有 615。NanoReview 英文页、topcpu、chipdb、cpudb 四个来源一致给出 GB6 多核 827（×0.95 ≈ 786），本表低约 26%。584 的来源应是 NanoReview 俄文页上一条异常单样本（356 / 615，仅 1 个样本，https://nanoreview.net/ru/soc/qualcomm-snapdragon-820），而英文页有 21 个样本。另有交叉证据：同批次骁龙 821（同为 MSM8996、仅主频高 9%）在本表为 752，Geekbench Browser 实测骁龙 821 机型多核 815（×0.95 ≈ 774，https://browser.geekbench.com/android_devices/leeco-le-pro3），本表 821 与 820 却相差 29%，属明显倒挂；即便取 cpu-monkey 偏低的 746（×0.95 ≈ 709）也仍高出 21%。建议上调到 786 左右，同时保持 820 < 821 的合理梯度。"
+  },
+  {
+    "sheet": "服务器CPU·AMD",
+    "name": "EPYC 7B12",
+    "field": "score",
+    "current": 129660,
+    "suggested": 55635,
+    "source": "https://gadgetversus.com/processor/amd-epyc-7b12-vs-amd-epyc-7h12/",
+    "note": "偏高超 130%。7B12 为 64 核 Zen 2（Rome，2.25/3.3GHz），与同芯片的 7742（本批 54063）同量级；12.9 万分会反超 96 核 Genoa 9654 与 128 核 Bergamo 9754，不可能成立。修正后 col 应从「旗舰」降为「高端」。"
+  },
+  {
+    "sheet": "服务器CPU·AMD",
+    "name": "EPYC 7R32",
+    "field": "score",
+    "current": 100496,
+    "suggested": 49000,
+    "source": "https://www.cpubenchmark.net/compare/AMD-EPYC-7742-vs-AMD-EPYC-7R32/3547vs3894",
+    "note": "偏高超 100%。7R32 为 48 核 Zen 2（2.8/3.3GHz），PassMark 多线程比 7742 低约 8%，按本批 7742=54063 折算单路 R23 多核约 4.9 万（合理区间 4.1–5.0 万）；现值反超 9654/9754，属明显错值，建议按实测重填。"
+  },
+  {
+    "sheet": "服务器CPU·AMD",
+    "name": "EPYC 9474F",
+    "field": "score",
+    "current": 23699,
+    "suggested": 86790,
+    "source": "https://fpsbench.com/compare/cpu/amd-epyc-9474f-vs-amd-epyc-9654p",
+    "note": "偏低约 73%。9474F 为 48 核 Genoa（3.6/4.1GHz，360W），多核实测约 8.6 万；现值与同批 24 核 9274F（23051）几乎相同，同架构下 24→48 核不可能零增益，也明显低于 32 核 9354。"
+  },
+  {
+    "sheet": "服务器CPU·AMD",
+    "name": "EPYC 9375F",
+    "field": "row",
+    "current": "EPYC Genoa (Zen 4)",
+    "suggested": "EPYC Turin (Zen 5)",
+    "source": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9375f.html",
+    "note": "9375F 属 EPYC 9005 系列（Turin，Zen 5，32C/64T，3.8/4.8GHz，320W），2024-10-10 上市，非 9004 Genoa。代际行需改；同批 9335 属同一情况。"
+  },
+  {
+    "sheet": "服务器CPU·AMD",
+    "name": "EPYC 9335",
+    "field": "row",
+    "current": "EPYC Genoa (Zen 4)",
+    "suggested": "EPYC Turin (Zen 5)",
+    "source": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9335.html",
+    "note": "9335 属 EPYC 9005 系列（Turin，Zen 5，32C/64T，3.0/4.4GHz，210W），2024-10-10 上市，非 Genoa。"
+  },
+  {
+    "sheet": "服务器CPU·AMD",
+    "name": "EPYC 7J13",
+    "field": "score",
+    "current": 13812.0,
+    "suggested": 70000.0,
+    "source": "https://fpsbench.com/compare/cpu/amd-epyc-7713-vs-amd-epyc-7j13 ; https://fpsbench.com/compare/cpu/amd-epyc-7j13-vs-amd-epyc-9454",
+    "note": "64C/128T Milan(Zen 3)，2.55/3.5GHz，256MB L3，280W。Cinebench R23 多核 72,068（聚合实测），与同硅片的 7713（70,401）一致，PassMark CPU Mark 84,786 亦同量级。现值 13,812 低估约 81%。另有表内反证：本表第 1 部分 EPYC 7713=54,000、EPYC 7763=61,455（均为 64C Milan），同架构同核心数的 7J13 不可能只有 13,812；且该值使 64C 的 7J13 排在 32C 的 75F3 之下，天梯顺序被颠倒。tier 4 亦应随 score 升至 6。"
+  },
+  {
+    "sheet": "服务器CPU·AMD",
+    "name": "EPYC 75F3",
+    "field": "score",
+    "current": 16249.0,
+    "suggested": 53200.0,
+    "source": "https://fpsbench.com/compare/cpu/amd-epyc-74f3-vs-amd-epyc-75f3 ; https://fpsbench.com/compare/cpu/amd-epyc-75f3-vs-amd-epyc-9354p ; https://m.ithome.com/html/524458.htm",
+    "note": "32C/64T Milan(Zen 3)，2.95/4.0GHz，280W，Zen 3 世代唯一 32 核 SKU。Cinebench R23 多核 51,566–54,829（两个页面均给出 54,829，故取 5.3 万档）。旁证：IT之家所引 64C Milan（全核 3.7GHz）R23 多核 87,878，按核心数与全核频率折算 32C 约 4.6–5.2 万。现值 16,249 低估约 69%，且不到本表 7742（54,063）、7713（54,000）的三分之一，与同为 Milan 的第 1 部分数据自相矛盾。tier 5 应升至 6。"
+  },
+  {
+    "sheet": "服务器CPU·AMD",
+    "name": "EPYC 7J13",
+    "field": "col",
+    "current": "入门",
+    "suggested": "高端",
+    "source": "https://fpsbench.com/compare/cpu/amd-epyc-7713-vs-amd-epyc-7j13 ; 本表第 1 部分 服务器CPU-AMD-01.json",
+    "note": "真实多核约 72,068，高于本表标为「高端」的 7763（61,455），低于标为「旗舰」的 9684X（93,720），故应落「高端」。现标「入门」是由偏低 score（13,812）反推出来的连带错误；同理 tier 4 应改 6，并应移入第 1 部分的天梯位置。"
+  }
+]

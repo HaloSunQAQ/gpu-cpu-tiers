@@ -1,0 +1,125 @@
+{
+  "file": "data/verify/high-02.json",
+  "decisions": [
+    {
+      "sheet": "手机SoC·联发科",
+      "name": "曦力 P60",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "1098",
+      "confidence": 0.9,
+      "source": "https://www.topcpu.net/en/soc-c/mediatek-helio-g36-vs-mediatek-helio-p60",
+      "reason": "已抓取核对原页：topcpu 给 P60（MT6771，4×A73@2.0 + 4×A53@2.0）Geekbench 6 多核 1156、单核 299，与表内 G36（848）同页同口径——同 SKU、同指标（GB6 多核）、同平台（手机）。按本表口径 ×0.95 = 1098.2，取 1098。原 740 = nanoreview 779×0.95，而 nanoreview 的 P60 / P70 两页单核多核（341/779）与全部子项（Asset compression 45.1、HTML5 25.7、PDF 29.2 …）一字不差，且同一条 2024-11-14「Kiarash 341/779」用户测试同时挂在两个 SoC 名下，属模板复制，不可采信；nanoreview 自身还把全 A53 的 G36 记成 781，与 4×A73 的 P60 同分，自相矛盾。改后 P60=1098 高于同表 P35（787）、G36（742），与 A73 大核定位相符，且不再被天玑/曦力低端机反超。"
+    },
+    {
+      "sheet": "手机SoC·联发科",
+      "name": "曦力 P70",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "1014",
+      "confidence": 0.72,
+      "source": "https://cputronic.com/soc/compare/mediatek-helio-p70-vs-mediatek-helio-p60",
+      "reason": "已抓取核对原页：cputronic 给 P70（MT6771V/CT）GB6 多核 1068、单核 330（对 P60 单核 299 高 10%，符合 2.1 vs 2.0GHz），与 nanoreview.info 的 1066 一致——同 SKU、同指标、同平台；×0.95 = 1014.6，取 1014。原 740 与 P60 完全同值，来源同为上述被复制的 nanoreview 779。需要提醒的连带张力：本批同时把 P60 提到 1098，改完后 P70（1014）会低于 P60 约 8%，而真机单核/AnTuTu 均为 P70 略高。该差值属不同机型 GB6 实测离散（同页样本 779–1225，跨度 57%），不是录入错误，故仍按同 SKU 实测锚落值；若要严格保持 P70 ≥ P60，应以同一机型实测重锚（按 1225 样本折算约 1164），否则两值只能做到同档不同序。"
+    },
+    {
+      "sheet": "手机SoC·谷歌",
+      "name": "Tensor G2",
+      "field": "row",
+      "decision": "apply",
+      "corrected": "2022 · 1 颗",
+      "confidence": 0.95,
+      "source": "https://nanoreview.net/en/soc/google-tensor-g2",
+      "reason": "已抓取核对原页：Tensor G2（GS201）于 2022-10-06 公布，搭载机型 Pixel 7 / 7 Pro / 7a / Pixel Fold，确属 2022 年。现表把 G2 与 2021-10 的 Tensor G1（Pixel 6）并入「2021 · 2 颗」，代际行整体错一年；2021 行只应剩 G1。属结构改动（行标签），field 保留 row，corrected 写目标文本。执行时需同步两处：一、2021 行标签改「2021 · 1 颗」；二、data/soc_raw.json 里 Tensor G2 的 year 由 2021 改 2022，否则重建会回退。其余 6 条（G1=2021、G3=2023、G4=2024、G5=2025、G6=2026）已核对无误。"
+    },
+    {
+      "sheet": "手机SoC·高通",
+      "name": "骁龙 820",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "780",
+      "confidence": 0.85,
+      "source": "https://nanoreview.net/en/soc/qualcomm-snapdragon-820",
+      "reason": "已抓取核对原页：SD820（MSM8996，2×Kryo@2.15 + 2×Kryo@1.59）GB6 单核 323、多核 821。页面现值为 821（原报告所称 827 在现页面已不可见，故不采用 786），×0.95 = 779.95，取 780——同 SKU、同指标、同平台。原 584 的来源确为俄文页单样本 615（356/615），英文页样本量远大于此；从表内看，584 使 2015 年旗舰低于 2016 年的骁龙 430（786）、625（819），也低于自家 821（752），物理上不成立。残留张力（同文件外，提示后续）：本表 821=752 恰等于 nanoreview SD821 多核 792×0.95，而 nanoreview 自身把 820 的多核（821）记在 821 的（792）之上，改后 820 会高出 821 约 3.7%；若要严格梯度，821 需以同机型实测重测（约 850–900 GB6 多核，折算 810–855）。"
+    },
+    {
+      "sheet": "服务器CPU·AMD",
+      "name": "EPYC 7B12",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "55635",
+      "confidence": 0.92,
+      "source": "https://gadgetversus.com/processor/amd-epyc-7b12-vs-amd-epyc-7h12/",
+      "reason": "已抓取核对原页：7B12（64C/128T，Rome，2.25/3.3GHz，256MB L3，240W）Cinebench R23 多核 55,635、单核 973——同 SKU、同指标（R23 多核）、同平台（服务器单路），且单核 973 的量级可信（Rome 单核约 950–1,000），说明这是实测而非模型外推。与本表 Rome 段 7742=54,063、7702P=49,035 同量级，交叉印证。原 129,660 超 9654（~95,000）与 9754（103,876），且是 7742 的 2.4 倍，不可成立（疑与 7R32 一样按 PassMark×~1.58 换算致错）。按本表 A18 档位线，55,635 落「高端」（40,000–70,000），故 col 需由「旗舰」改「高端」、tier 应随之上调，本项仅改 score，col/tier 另案。"
+    },
+    {
+      "sheet": "服务器CPU·AMD",
+      "name": "EPYC 7R32",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "49000",
+      "confidence": 0.7,
+      "source": "https://www.cpubenchmark.net/compare/AMD-EPYC-7742-vs-AMD-EPYC-7R32/3547vs3894",
+      "reason": "已抓取核对原页：7R32 CPU Mark 63,969 对 7742 的 69,375（-7.8%）、单线程 2004 对 2086（-3.9%），原文引用属实。但该页是 PassMark 多线程，不是 R23，按「同指标」判据不能直接采信，量值只能以锚点换算：表内 7742 的 R23 54,063 × 0.922 ≈ 49,850；另用同硅片类实测（7B12 55,635 按 48/64 核 × 全核频率约 3.2/2.9 折算）得约 46,000。两条独立路径都落在 46,000–50,000，取 49,000。原 100,496 超 7742 86%、也超 9654 与 9754，且 48 核不可能优于 64 核同架构，必为错值（100,496/63,969≈1.57，与 7B12 的同类错误同因子），必须改。改后落「高端」列（40,000–70,000）；若坚持只收 R23 直测，则本项应退回 uncertain，但不可保留 100,496。"
+    },
+    {
+      "sheet": "服务器CPU·AMD",
+      "name": "EPYC 9474F",
+      "field": "score",
+      "decision": "uncertain",
+      "corrected": null,
+      "confidence": 0.6,
+      "source": "https://fpsbench.com/compare/cpu/amd-epyc-9474f-vs-amd-epyc-9654p",
+      "reason": "原值 23,699 确定是错值：它与同表 24 核 9274F（23,051）、9335（23,858）、9375F（25,593）几乎同数，属同一批模板复制；48C Genoa（3.6/4.1，360W）不可能与 24C 同分，也远低于 32C 9354（37,500）。但建议值 86,790 同样不能用：同页 9654P（96C，2.4/3.7）仅 98,875，而 9474F 为 48C@3.95，按核心×频率只有 9654P 的约 0.56，实测不可能达到 88%。该站 F 系数据整体不随核心数缩放（74F3 24C=51,566 与 75F3 32C=54,829 只差 6.3%，且六项测试差值一律 6.3%/13.9%，R23 单核还被记成多核÷7.08），属参数化模型而非实测，不能作为 48C/96C 这种跨核数换算的锚。按表内 9654（~95,000）×0.56 折算，真实值应在 50,000–55,000（落「高端」），但本批没有同指标的实测来源，故判 uncertain：保留 23,699 显然是错的，改成 86,790 会把错值换成另一种错，需补一条 R23 多核实测（或按 9654 锚的每核·GHz 外推，带 ~ 标记）后再改。"
+    },
+    {
+      "sheet": "服务器CPU·AMD",
+      "name": "EPYC 9375F",
+      "field": "row",
+      "decision": "apply",
+      "corrected": "EPYC Turin (Zen 5)",
+      "confidence": 0.95,
+      "source": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9375f.html",
+      "reason": "已抓取 AMD 官网产品页：EPYC 9375F 属 EPYC 9005 系列（Turin / Zen 5），32C/64T、3.8GHz 基频 / 4.8GHz 加速、256MB L3、320W、上市 2024-10-10，与建议完全一致；现表挂在「EPYC Genoa (Zen 4)（2022–2023）」行是代际错误。属结构改动（行标签），field 保留 row。执行时注意：该行现有 9965 / 9755（2024），9375F 应移入该行而非新建重复行；本项只改 row，其 score（25,593）明显偏低（同表 32C 9354 记 37,500），属另一类问题，不在本文件范围内。"
+    },
+    {
+      "sheet": "服务器CPU·AMD",
+      "name": "EPYC 9335",
+      "field": "row",
+      "decision": "apply",
+      "corrected": "EPYC Turin (Zen 5)",
+      "confidence": 0.95,
+      "source": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9335.html",
+      "reason": "已抓取 AMD 官网产品页：EPYC 9335 属 EPYC 9005 系列（Turin / Zen 5），32C/64T、3.0GHz 基频 / 4.4GHz 加速、128MB L3、210W、上市 2024-10-10，非 9004 Genoa；建议成立，属结构改动（行标签）。与 9375F 同批同因（TN 命名 9x35/9x75 系列误并入 Genoa 行），两条应一起移动，避免 Turin 行内出现 2024 年型号散落在 Genoa 行。本项只改 row，score（23,858）同样偏低，另案。"
+    },
+    {
+      "sheet": "服务器CPU·AMD",
+      "name": "EPYC 7J13",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "72068",
+      "confidence": 0.8,
+      "source": "https://fpsbench.com/compare/cpu/amd-epyc-7713-vs-amd-epyc-7j13",
+      "reason": "已抓取核对原页：7J13（64C/128T Milan Zen3，2.55/3.5GHz，256MB L3，280W）Cinebench R23 多核 72,068，同页 7713（同硅片、同为 64C）为 70,401，+2.4%，与两者频率差（基频 2.55 vs 2.0）方向一致，这一对是「同核数、只差频率」的比较，不受该站跨核数缩放缺陷影响，可信；另按所引 IT之家 64C Milan 全核 3.7GHz 的 87,878 折算（7J13 全核约 3.2）得约 7.6 万，同量级，故取实测 72,068。原 13,812（≈216 分/核）比 64C 的合理值低约 80%，且排到 32C 75F3 之下，天梯顺序被颠倒，必为错值。已知连带：改后 7J13（72,068）将高于本表同代 7713（54,000）与 7763（61,455），说明 Milan 行在表内整体低估约 25–30%，建议对 7713 / 7763 / 7773X 另开一轮同指标重锚；tier 亦应由 4 升 6。"
+    },
+    {
+      "sheet": "服务器CPU·AMD",
+      "name": "EPYC 75F3",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "53200",
+      "confidence": 0.72,
+      "source": "https://fpsbench.com/compare/cpu/amd-epyc-74f3-vs-amd-epyc-75f3",
+      "reason": "已抓取核对两页：75F3（32C/64T Milan，2.95/4.0，280W）Cinebench R23 多核 54,829（74F3 为 51,566），两页同数；按所引 IT之家 64C Milan 全核 3.7 的 87,878 以核心数×全核频率折算 32C 约 4.6–5.2 万，与 5.3 万相邻。原 16,249 不到本表 7742（54,063）的三分之一、2 倍于 32C 7751 档，且与同为 Milan 的 7713/7763 自相矛盾，必为错值（≈507 分/核）。取 53,200 时仍低于 7713（54,000），不破坏行内顺序。需标注的口径风险：该站对 F 系（高主频、少核）核心数不敏感（74F3→75F3 只 +6.3%），若改以同站 7713 的 70,401 做核心折算则 32C 约 4.6–4.7 万，两种取法同落「高端」档（40,000–70,000），不影响 col/tier 判断；53,200 属该站口径上沿，故置信度取 0.72。"
+    },
+    {
+      "sheet": "服务器CPU·AMD",
+      "name": "EPYC 7J13",
+      "field": "col",
+      "decision": "apply",
+      "corrected": "旗舰",
+      "confidence": 0.7,
+      "source": "https://fpsbench.com/compare/cpu/amd-epyc-7713-vs-amd-epyc-7j13 ; 本表 A18 口径行",
+      "reason": "本表 A18 明定「列按绝对分切：≥70000 旗舰 / 40000–70000 高端 / 18000–40000 主流 / <18000 入门」，逐格核验后全表均遵守该线（8534P ~48,000 在高端 C7、9274F ~23,051 在主流 D8、7J13 ~13,812 与 75F3 ~16,249 在入门 E9、9654 ~95,000 与 9684X 93,720 在旗舰 B8/B7）。本批把 7J13 的 score 改为 72,068（≥70,000）后，按该规则应落「旗舰」，故 corrected 取「旗舰」而非建议的「高端」——建议值是按「低于 9684X（93,720）、高于 7763（61,455）」的相对排序推的，与本表绝对切分口径冲突，若照建议改会把 72,068 放进「高端」，与 A18 及 74F3 类同值格自相矛盾。两者不可并存：要「高端」就必须把 score 压到 70,000 以下（即沿用表内 Milan 锚 ~55,000，等于放弃 72,068 这个实测值）。本项为结构改动（列位置），field 保留 col；tier 应由 4 改 6。"
+    }
+  ]
+}

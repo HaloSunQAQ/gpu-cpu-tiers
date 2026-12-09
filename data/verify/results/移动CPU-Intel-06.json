@@ -1,0 +1,47 @@
+{
+  "file": "移动CPU-Intel-06.json",
+  "sheet": "移动CPU·Intel",
+  "checked": 14,
+  "findings": [
+    {
+      "name": "Core Duo T2600",
+      "field": "score",
+      "current": 226.0,
+      "suggested": 175.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/390M-vs-T2700-vs-T2600_1527_165_167.247596.0.html",
+      "note": "T2600 记 226，与同批 Core 2 Duo T9300 的 227 只差 0.4%，等于宣称一颗 2006 年的 Yonah（2.16GHz / 2MB L2 / 无 64 位 / 无 SSE4）与 2008 年的 Penryn（2.5GHz / 6MB L2 / 800MHz FSB）同速，不成立。Notebookcheck 实测 3DMark06 CPU：T2600 中位 1765（n=5，见本条来源），T9300 中位 2258（见 https://www.notebookcheck.net/Celeron-J4025-vs-T9300-vs-T9900_14663_377_475.247596.0.html ），T9300 领先约 28%；technical.city 综合分 T9300 高出 263%。本批 Core 2 Duo 档位（T7200 205 / T6600 214 / P8400 217 / T9300 227）本身自洽，故问题在 Core Duo 侧被高估：按 Core 2 Duo 档为锚，T2600 应在 170–180。"
+    },
+    {
+      "name": "Core Duo T2400",
+      "field": "score",
+      "current": 210.0,
+      "suggested": 152.0,
+      "severity": "high",
+      "source": "https://technical.city/en/cpu/Core-2-Duo-T7200-vs-Core-Duo-T2400",
+      "note": "排序倒挂：本表给 T2400（Yonah，1.83GHz / 2MB L2 / 2006 / 无 64 位）记 210，反而高于 Core 2 Duo T7200（Merom，2.0GHz / 4MB L2 / 64 位 / SSE3）的 205。technical.city 综合分 T7200 高出 T2400 110%；按 Notebookcheck 3DMark06 CPU 中位（T2600 1765、T7200 1717）折算，T2400 约为 T2600 的 85% 频率，对应约 1500 分级，仍明显低于 T7200。若同批 T2600 按上一条修正到 175，T2400 按 1.83/2.16 的频率比应在 150 左右（两处修正后 T2400 < T2600 < T7200 < T6600 < P8400 < T9300 的顺序才成立）。"
+    },
+    {
+      "name": "Core 2 Duo T7200",
+      "field": "row",
+      "current": "2007–2008 · Core 2 Duo 移动版",
+      "suggested": "2006–2008 · Core 2 Duo 移动版",
+      "severity": "medium",
+      "source": "https://technical.city/en/cpu/Core-2-Duo-T7200-vs-Core-Duo-T2400",
+      "note": "T7200 是 Merom 首发型号之一，2006-07-28 上市（Notebookcheck 亦标注其核心为 Merom，2006 年产品），比本行标称的 2007 早一年；同批其余 Core 2 Duo（T9300 / P8400 / T6600）才属 2008 年 Penryn。本批已单列「2006 · Core Duo」行，把 2006 年的 Merom 零部件塞进「2007–2008」行与本表自身按年分代的口径不一致，建议把该行扩为 2006–2008，或为早期 Merom 单列 2006 行。"
+    }
+  ],
+  "unverifiable": [
+    "i3-330M",
+    "Core 2 Duo T9300",
+    "Core 2 Duo P8400",
+    "Core 2 Duo T6600",
+    "Pentium M 2000",
+    "Pentium M 1600",
+    "Pentium III-M 1000",
+    "Celeron M 1400",
+    "Intel Mobile Pentium III 1000",
+    "Intel Mobile Pentium III 850",
+    "Intel Mobile Celeron 700"
+  ]
+}

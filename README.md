@@ -73,6 +73,10 @@
 
 手机 8 张表按**厂商产品线**分列：每家的第一列都是自家旗舰线（骁龙 8 系 / 天玑 9 系 / A 系 / 麒麟 9 系 / Exynos 2 系 / T9 / Tensor / 玄戒 O）。所以跨表「同列对同列」，就能比同定位芯片的历代演进。
 
+## 数据校验（2026-12）
+
+70 批并行子代理逐条核对了 1185 个条目，共发现 198 处差异（high 88 / medium 90 / low 20）；终审后已落 73 条修正，其中单一分数修正 51 条，另有 23 条结构改动待人工处理。手机 SoC 优先极客湾 SOCPK/Geekerwan 的 Geekbench 6 多核（×0.95 折算 R23）；极客湾没有桌面 CPU/显卡/专业卡/服务器的公开天梯，这些改用 CPU-Monkey、TechPowerUp、Notebookcheck、TopCPU 交叉。明细见 [`data/verify/report.md`](data/verify/report.md)。
+
 ## 分数口径
 
 | 平台 | 基准 |

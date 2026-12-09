@@ -1,0 +1,126 @@
+{
+  "file": "data/verify/high-03.json",
+  "standard": "source 须同一 SKU、同一指标（CPU = Cinebench R23 多核·单路；GPU = Time Spy Graphics；SoC = GB6 多核×0.95）、同一平台；不同 SKU / 测试模式 / 宽区间无锚点则 reject 或 uncertain。",
+  "decisions": [
+    {
+      "sheet": "服务器CPU·Intel",
+      "name": "Xeon Platinum 8173M",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "26000",
+      "confidence": 0.65,
+      "source": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Xeon+Platinum+8173M+%40+2.00GHz&id=3182 ; https://cpubenchmark.magex.hu/cpu.php?cpu=Intel+Xeon+Platinum+8173M+%40+2.00GHz&cpuCount=2&id=3182",
+      "reason": "已核实 cpubenchmark 单颗 8173M 多线程 = 28,025（28C/56T，2.0/3.5，165W，样本 3）；46,739 与 PassMark [双路] 46,389 只差 0.75%，而本表页脚明示口径为“单路（1P）”、est 规则为双路÷1.9，说明该值是把双路分当成了单颗。同表 8180（同 28C，2.5/3.8，205W）= 29,800，8173M 全核频率更低，R23 必须低于 29,800。按全核 2.2/2.55 折算约 25,700，落在 46,739÷1.9 = 24,600 与 8180 折算 27,900 之间，取 26,000；属估算，保留 ~ 前缀。"
+    },
+    {
+      "sheet": "服务器CPU·Intel",
+      "name": "Xeon Platinum 8380",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "40200",
+      "confidence": 0.8,
+      "source": "https://gadgetversus.com/processor/intel-core-i5-4200m-vs-intel-xeon-platinum-8380/",
+      "reason": "已核实同页同 SKU（8380，40C/80T，2.3/3.4，270W）单路 Cinebench R23 多核 = 40,223、单核 926，即同一 SKU、同一指标、单路，符合本表口径。旁证：guru3d 双路 8380 R23 74,630，按本表对其他 StorageReview 双路数据所用的 ÷1.855 反推为 40,232，与 40,223 吻合（本表 8592+ 58,000、6430 36,700 同法均只差 2–3%）。45,000 高出 11.9%，属同方法下的孤立异常，取 40,200。"
+    },
+    {
+      "sheet": "服务器CPU·Intel",
+      "name": "Xeon E5-2697 v2",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "8249",
+      "confidence": 0.75,
+      "source": "https://www.cpu-monkey.com/en/compare_cpu-intel_xeon_e5_2697_v2-vs-intel_xeon_w_3175x ; https://cputronic.com/cpu/intel-xeon-e5-2697-v2",
+      "reason": "口径错位已证实：cputronic 同型号 Geekbench 6 多核 = 5,194，与本表 5,194 逐位一致（该行 R14 的 E5-2650L v2 = 3,038 同样是其 GB6 多核，整行误用 GB6）。CPU-Monkey 的 R23 多核 8,249 与其自报 R15 1,557cb 自洽（1,557×5.3≈8,250），并与本表 R16 另一行对同一 SKU 记的 ~8,000 互证；12C@~3.0GHz 对应 8,249 属合理区间。取 8,249。注：R14/R16 同一 SKU 重复两行仍待合并，另案。"
+    },
+    {
+      "sheet": "服务器CPU·Intel",
+      "name": "Xeon E5-2667",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "4500",
+      "confidence": 0.6,
+      "source": "https://www.cpubenchmark.net/compare/1488vs1223/Intel-Xeon-E5-2667-vs-Intel-Xeon-E5-2690 ; https://pcspecs.io/cpus/xeon-e5-2690",
+      "reason": "已核实 cpubenchmark 同对实测：E5-2667 7,481 vs E5-2690 9,702（−22.9%；6C/12T vs 8C/16T，基频同为 2.9GHz），差值即 2 核 + 5MB L3。本表同格却记 2667=5,866、2690=9,549（仅差 0.6%），与“6 核追平 8 核”直接冲突。锚点取本表 R16 的另一条 E5-2690 ≈5,900（pcspecs 记其 R23 多核 5,800 可互证），5,900×0.76≈4,480，取 4,500。附注：R17 里 2690=9,549 本身即异常值（应≈5,900），两条需一并修正，否则同格仍不协调。"
+    },
+    {
+      "sheet": "服务器CPU·Intel",
+      "name": "Xeon E3-1290 v2",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "4200",
+      "confidence": 0.6,
+      "source": "https://www.zhuangjitang.com/cpu/pk/intel-xeon-e3-1290-v2-vs-intel-i9-14900kf/",
+      "reason": "引站本身只是弱旁证，判据来自表内同口径锚点：E3-1230 v2（同 4C/8T，频率更低 3.3/3.7）已记 ~4,005，E3-1231 v3 记 ~4,198（CPU-Monkey R23 实测 4,207 吻合）。1290 v2 是 E3 v2 中频率最高者（4C/8T，3.7/4.1，8MB），R23 不可能低于 1230 v2，现 2,870 比 1230 v2 低 28%，与频率排序相反。按 CPU-Z 多核 1,842≈1231 v3 的 1,865 折算 ≈4,150，按频率比上限 ≈4,450，取 4,200。"
+    },
+    {
+      "sheet": "服务器CPU·Intel",
+      "name": "Xeon E3-1285L v3",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "4200",
+      "confidence": 0.55,
+      "source": "https://www.zhuangjitang.com/cpu/pk/intel-xeon-e3-1231-v3-vs-intel-xeon-e3-1285l-v3/",
+      "reason": "同族同指标锚点：E3-1231 v3（4C/8T Haswell，3.4/3.8，80W）本表记 ~4,198，CPU-Monkey R23 实测 4,207。1285L v3 同为 Haswell 4C/8T 同插槽，仅基频低 0.3GHz、TDP 65W（多一个 P4600），R23 合理区间 3,900–4,200；现 3,243 比 1231 v3 低 23%，无物理依据。取与 1231 v3 持平的 4,200（在 ±5% 容差内）。"
+    },
+    {
+      "sheet": "服务器CPU·Intel",
+      "name": "Xeon E5-2650L v2",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "4400",
+      "confidence": 0.7,
+      "source": "https://cputronic.com/cpu/intel-xeon-e5-2650l-v2 ; https://cputronic.com/cpu/intel-xeon-e5-2697-v2",
+      "reason": "3,038 与 cputronic 的 E5-2650L v2 Geekbench 6 多核 3,038 完全一致；同行的 E5-2697 v2=5,194 亦等于其 GB6 多核 5,194，两例互证 R14 整行误用 GB6 而非 R23（口径错位，非数值微调）。按同表 E5-2697 v2 的 R23 8,249 折算，10C@全核 1.9–2.0GHz 约 4,350–4,600；本表 E5-2650（8C，2.0/2.8）=4,650 可作上界参考。取 4,400。"
+    },
+    {
+      "sheet": "桌面CPU·AMD",
+      "name": "R9 7900",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "24800",
+      "confidence": 0.9,
+      "source": "https://www.notebookcheck.net/R9-7900-vs-MT6795-vs-MT6737T_15014_6467_8500.247552.0.html ; https://specpicks.com/benchmarks/amd-ryzen-9-7900",
+      "reason": "同 SKU、同指标（桌面 Cinebench R23 多核）、同平台：Notebookcheck 24,776，SpecPicks 汇总 Hardwareluxx/Notebookcheck/Custom PC/TechPowerUp 四家 24,665–25,155。表内自证：7900 记 29,358 而 7900X 记 29,242，65W（PPT 88W）的 7900 高于 105W 的 7900X，等于把 X 的成绩套给了非 X。取 24,800。"
+    },
+    {
+      "sheet": "桌面CPU·AMD",
+      "name": "R7 7800X",
+      "field": "variant",
+      "decision": "apply",
+      "corrected": "R7 7800X3D（17762）",
+      "confidence": 0.8,
+      "source": "https://www.techspot.com/news/96489-geekbench-tricked-ryzen-7-7800x-doesnt-exist.html",
+      "reason": "AMD 从未发布零售 Ryzen 7 7800X：2022-10 Geekbench 出现的 7800X 是 Chips and Cheese 伪造 CPUID 所造（实为 7950X 关 6 核并降 PBO 350MHz），作者已承认，TechSpot 等媒体确认该型号不存在。结构改动：删除该变体，格内只保留同格实测正常的 R7 7800X3D（R23 多核 17,762）。field 仍为 variant。"
+    },
+    {
+      "sheet": "桌面CPU·AMD",
+      "name": "R5 9500F",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "15900",
+      "confidence": 0.85,
+      "source": "https://www.pceva.com.cn/article/7251-5.html ; https://cputronic.com/cpu-ranking/cinebench-r23-multi-core",
+      "reason": "已核实 PCEVA 实测原文：锐龙 5 9500F（6C/12T @3.8GHz，6 核 12 线程）Cinebench R23 多核 15,879 pts、单核 2,033、MP Ratio 7.81×；cputronic R23 多核榜单 15,893。现 12,810 与 Danawa 商品页的 12,803 同源（零售页二手值，非评测），且低于本表 R5 7500F 的 13,809——Zen 5 同 6 核、同 5.0GHz 加速、同 32MB L3 且基频高 100MHz，不可能更慢。取 15,900。"
+    },
+    {
+      "sheet": "桌面CPU·AMD",
+      "name": "R5 5500",
+      "field": "variant",
+      "decision": "apply",
+      "corrected": "GT = 10700",
+      "confidence": 0.85,
+      "source": "https://www.cpu-monkey.com/it/benchmark-amd_ryzen_5_5600g-cinebench_r23_multi_core ; https://www.cpubenchmark.net/compare/4811vs4325vs5885vs5894vs4390/AMD-Ryzen-5-5600-vs-AMD-Ryzen-5-5600G-vs-AMD-Ryzen-5-5600GT-vs-AMD-Ryzen-5-5500GT-vs-AMD-Ryzen-5-5600GE",
+      "reason": "5500GT 与 5600G 同为 Cezanne 6C/12T + 16MB L3，仅基频低 300MHz（3.6 vs 3.9），加速同为 4.4GHz。表内锚点：5600G=10,850、5500（同芯片无核显，加速 4.2）=10,550，故 5500GT 应落 10,600–10,800。现 GT=6,907 与 cpu-monkey 5500GT 条目的 6,905 同源（该库错误条目），且低于 5500 的 10,550，同格自相矛盾。改为 GT = 10700。"
+    },
+    {
+      "sheet": "桌面CPU·AMD",
+      "name": "R7 5600X3D",
+      "field": "name",
+      "decision": "apply",
+      "corrected": "R5 5600X3D",
+      "confidence": 0.95,
+      "source": "https://www.amd.com/zh-cn/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600x3d.html",
+      "reason": "AMD 官方型号为 Ryzen 5 5600X3D（Vermeer，6C/12T，3.3/4.4GHz，96MB L3，2023-07 Micro Center 独占；AnandTech / Engadget / Custom PC 均按 R5 报道），不存在 Ryzen 7 5600X3D。仅改 name，field 保留 name。附注：该行位于 R7 列，实质应与 R5 5600 的 X3D 变体（10,227）合并去重，属另案；分数 10,231 本身合理，不动。"
+    }
+  ]
+}

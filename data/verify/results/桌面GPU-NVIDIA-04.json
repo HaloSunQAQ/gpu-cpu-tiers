@@ -1,0 +1,70 @@
+{
+  "file": "data/verify/桌面GPU-NVIDIA-04.json",
+  "sheet": "桌面GPU·NVIDIA",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "GT 240",
+      "field": "score",
+      "current": 423.0,
+      "suggested": 120.0,
+      "severity": "high",
+      "source": "https://fpsbench.com/gpu/nvidia-geforce-gt-240 ; https://fpsbench.com/gpu/nvidia-geforce-gts-450",
+      "note": "GT 240（GT215，96 SP @1340MHz，FP32 仅 257 GFLOPS，64/128bit 小带宽）算力约为 GTS 450（192 SP @783MHz，601 GFLOPS）的 0.43 倍，本表 GTS 450=246，则 GT 240 应在 ~105–125；现给 423（比 GTS 450 高 72%、比同列 GT 440 156 高 1.7 倍），量级错误。另：GT 240 仅 DX10.1（feature level 10_1），不可能有 Time Spy 实测，est=false 也不成立。"
+    },
+    {
+      "name": "9800 GT",
+      "field": "col",
+      "current": "80",
+      "suggested": "60",
+      "severity": "high",
+      "source": "https://www.techpowerup.com/gpu-specs/geforce-9800-gtx.c237",
+      "note": "9800 GT（G92b，112 SP/600MHz 中端卡）被放进了 2008 行最左的旗舰列 80（同格是 GTX 285 620 / GTX 280 570），档位与真实定位差 2 列；本行 col 70 空置、col 60（GTX 260/9600 GT）才是它该在的中高端位置。根因是把 9800 GTX+ 家族整族提到 col 80，9800 GT 作为其 variant 跟着上移。"
+    },
+    {
+      "name": "GTX 260",
+      "field": "col",
+      "current": "60",
+      "suggested": "70",
+      "severity": "medium",
+      "source": "https://www.techspot.com/specs/gpu/44666-nvidia-geforce-gtx-260.html ; https://www.techpowerup.com/gpu-specs/geforce-9800-gtx.c237",
+      "note": "GTX 260（GT200，192 SP @576MHz）2008 年定位介于 GTX 280 与 98/9800 GTX+ 之间，本表也给了 470 分，高于 col 80 的 9800 GTX+ 437；却排在 col 60 与 9600 GT（347）同格，造成「更快的卡在更弱的列」。本行 col 70 恰好空置，应为其档位。"
+    },
+    {
+      "name": "9800 GT",
+      "field": "variant",
+      "current": "X&#x2B;",
+      "suggested": "X+",
+      "severity": "medium",
+      "source": "https://www.techpowerup.com/gpu-specs/geforce-9800-gtx.c237",
+      "note": "variant 标签是未解码的 HTML 实体「X&#x2B;」（即 X+），源数据 gen_v2/gpu_desktop_nvidia.json 与站点 lib/data.json 里也都是裸实体，页面会原样显示成「9800 GTX&#x2B;」；实际型号为 GeForce 9800 GTX+。"
+    },
+    {
+      "name": "8400 GS",
+      "field": "score",
+      "current": 141.0,
+      "suggested": 60.0,
+      "severity": "medium",
+      "source": "https://www.techpowerup.com/gpuz/details/83n5f",
+      "note": "8400 GS（G86S，16 SP @459MHz，64bit DDR2，TDP 40W）与 8500 GT（同为 16 SP、但 128bit 位宽更高）同档或更低，本表 8500 GT=62、8600 GT（32 SP，双倍流处理器）=128，却给 8400 GS 141，同行内出现 2.3 倍倒挂，明显高了；est=true 但属同架构同行的明确反证（建议改估 ~60 并保留 est）。"
+    }
+  ],
+  "unverifiable": [
+    "GT 640",
+    "8800 GS",
+    "9600 GT",
+    "GT 730",
+    "7800 GTX 512",
+    "GTS 450",
+    "GT 545",
+    "9500 GT",
+    "GT 220",
+    "GT 630",
+    "GT 440",
+    "6800",
+    "8600 GT",
+    "6600",
+    "6200",
+    "FX 5700"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-华为-01.json",
+  "sheet": "手机SoC·华为",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "麒麟 9030 Pro",
+      "field": "score",
+      "current": 4911.0,
+      "suggested": 5510.0,
+      "severity": "medium",
+      "source": "https://www.eet-china.com/mp/a507431.html",
+      "note": "极客湾 Mate 80 Pro 评测（2026-07）实测麒麟 9030 Pro 的 Geekbench 6 单核 1866（9030 为 1808），与本表 4911 所依据的 NanoReview 值（1362/5169，页面自注 Samples “Less than 3”）差了一大截。本表同一列里麒麟 9020 = 5048（极客湾 1616/5314），而 9030 Pro 只有 4911，于是出现「2024 年旗舰高于 2025 年旗舰」的倒挂，与厂商口径（9030 系列整机较 9020 提升 35%/42%）和安兔兔量级（Mate 80 Pro 172 万 vs Mate 70 系列约 125 万）都不符。按极客湾单核比 1866/1616≈1.155 折算，多核应约 5314×1.155≈6137（×0.95≈5830）；另有博主实测多核 5238（经卓易通跑分，作者自述约 10% 损耗，折算≈5760，×0.95≈5470）。故建议至少上调到高于麒麟 9020（5048），取 5470–5510 为稳妥值。根因是跨源混用：9020 用极客湾实测口径，9030 Pro 用 NanoReview 均值口径，两个口径对 Kirin 系统性相差 10%–15%。"
+    },
+    {
+      "name": "麒麟 8000A",
+      "field": "score",
+      "current": 2124.0,
+      "suggested": 2299.0,
+      "severity": "medium",
+      "source": "https://nanoreview.net/en/soc/hisilicon-kirin-8000a",
+      "note": "本表 2124 = 821×0.95+取整，用的是 NanoReview 早前的 GB6 821/2236；NanoReview 现页已更新为单核 904 / 多核 2420（6 核 3×Cortex-A77 2.2GHz + 3×A55，2026-03-23 发布，用于畅享 90 Plus / nova Y74，安兔兔 682743）。按本项目口径 2420×0.95≈2299，本表偏低约 8%。代际行「2026 · 5 颗」与「麒麟 8 系（中高端）」列无误，仅分数需同步更新。"
+    }
+  ],
+  "unverifiable": [
+    "麒麟 9020",
+    "麒麟 9000WL",
+    "麒麟 9000WM"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "sheet": "专业显卡·AMD",
+  "part": 1,
+  "entries": [
+    {
+      "name": "Radeon Pro W7900",
+      "score": 23197.0,
+      "est": false,
+      "row": "RDNA3",
+      "col": "旗舰",
+      "tier": 5,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro W7800",
+      "score": 17000.0,
+      "est": true,
+      "row": "RDNA3",
+      "col": "旗舰",
+      "tier": 5,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro W6800",
+      "score": 15963.0,
+      "est": false,
+      "row": "RDNA2",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro W7600",
+      "score": 9904.0,
+      "est": false,
+      "row": "RDNA3",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro VII",
+      "score": 8776.0,
+      "est": false,
+      "row": "Vega20",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro W5700",
+      "score": 8549.0,
+      "est": false,
+      "row": "RDNA1",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro W6600",
+      "score": 7993.0,
+      "est": false,
+      "row": "RDNA2",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro WX 9100",
+      "score": 7200.0,
+      "est": true,
+      "row": "Vega",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro WX 8200",
+      "score": 6800.0,
+      "est": true,
+      "row": "Vega",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro W7500",
+      "score": 6500.0,
+      "est": true,
+      "row": "RDNA3",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro W5500",
+      "score": 4800.0,
+      "est": true,
+      "row": "RDNA1",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro WX 7100",
+      "score": 4600.0,
+      "est": true,
+      "row": "Polaris",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro W6400",
+      "score": 3534.0,
+      "est": false,
+      "row": "RDNA2",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro W9100",
+      "score": 3400.0,
+      "est": true,
+      "row": "FirePro (2014–2015)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro WX 5100",
+      "score": 2700.0,
+      "est": true,
+      "row": "Polaris",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro W8100",
+      "score": 2450.0,
+      "est": true,
+      "row": "FirePro (2014–2015)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro W9000",
+      "score": 2400.0,
+      "est": true,
+      "row": "FirePro (2010–2013)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro W6300",
+      "score": 2300.0,
+      "est": true,
+      "row": "RDNA2",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro W7100",
+      "score": 2200.0,
+      "est": true,
+      "row": "FirePro (2014–2015)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro W8000",
+      "score": 1950.0,
+      "est": true,
+      "row": "FirePro (2010–2013)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    }
+  ]
+}

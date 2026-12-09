@@ -1,0 +1,206 @@
+{
+  "sheet": "专业显卡·NVIDIA",
+  "part": 1,
+  "entries": [
+    {
+      "name": "RTX PRO 6000 Blackwell",
+      "score": 42269.0,
+      "est": false,
+      "row": "Blackwell",
+      "col": "旗舰",
+      "tier": 6,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX PRO 5000 Blackwell",
+      "score": 33196.0,
+      "est": false,
+      "row": "Blackwell",
+      "col": "旗舰",
+      "tier": 6,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX 6000 Ada",
+      "score": 30711.0,
+      "est": false,
+      "row": "Ada",
+      "col": "旗舰",
+      "tier": 5,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX 5000 Ada",
+      "score": 20000.0,
+      "est": true,
+      "row": "Ada",
+      "col": "旗舰",
+      "tier": 5,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX 4500 Ada",
+      "score": 19844.0,
+      "est": false,
+      "row": "Ada",
+      "col": "旗舰",
+      "tier": 5,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX A6000",
+      "score": 17848.0,
+      "est": false,
+      "row": "Ampere",
+      "col": "旗舰",
+      "tier": 5,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX A5000",
+      "score": 14589.0,
+      "est": false,
+      "row": "Ampere",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX 4000 Ada",
+      "score": 14340.0,
+      "est": false,
+      "row": "Ada",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro RTX 6000",
+      "score": 13758.0,
+      "est": false,
+      "row": "Turing",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro RTX 5000",
+      "score": 11200.0,
+      "est": true,
+      "row": "Turing",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX A4000",
+      "score": 10988.0,
+      "est": false,
+      "row": "Ampere",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro P6000",
+      "score": 10800.0,
+      "est": true,
+      "row": "Pascal",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX PRO 2000 Blackwell",
+      "score": 10654.0,
+      "est": false,
+      "row": "Blackwell",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro RTX 4000",
+      "score": 8300.0,
+      "est": true,
+      "row": "Turing",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX 2000 Ada",
+      "score": 8147.0,
+      "est": false,
+      "row": "Ada",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro P5000",
+      "score": 7700.0,
+      "est": true,
+      "row": "Pascal",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX A2000 12GB",
+      "score": 5995.0,
+      "est": false,
+      "row": "Ampere",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX A2000 6GB",
+      "score": 5834.0,
+      "est": false,
+      "row": "Ampere",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX A1000",
+      "score": 4900.0,
+      "est": true,
+      "row": "Ampere",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro P4000",
+      "score": 4600.0,
+      "est": true,
+      "row": "Pascal",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    }
+  ]
+}

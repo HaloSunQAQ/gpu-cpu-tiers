@@ -1,0 +1,206 @@
+{
+  "sheet": "手机SoC·联发科",
+  "part": 4,
+  "entries": [
+    {
+      "name": "天玑 6300",
+      "score": 1881.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 810",
+      "score": 1846.0,
+      "est": true,
+      "row": "2021 · 8 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G200",
+      "score": 1831.0,
+      "est": true,
+      "row": "2025 · 10 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 800U",
+      "score": 1822.0,
+      "est": true,
+      "row": "2020 · 14 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G95",
+      "score": 1813.0,
+      "est": true,
+      "row": "2020 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 6100 Plus",
+      "score": 1805.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 720",
+      "score": 1752.0,
+      "est": true,
+      "row": "2020 · 14 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 700",
+      "score": 1730.0,
+      "est": true,
+      "row": "2020 · 14 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G96",
+      "score": 1703.0,
+      "est": true,
+      "row": "2021 · 8 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G90T",
+      "score": 1662.0,
+      "est": true,
+      "row": "2019 · 3 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G90",
+      "score": 1657.0,
+      "est": true,
+      "row": "2019 · 3 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 P95",
+      "score": 1464.0,
+      "est": true,
+      "row": "2020 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G80",
+      "score": 1383.0,
+      "est": true,
+      "row": "2020 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G81",
+      "score": 1345.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G91",
+      "score": 1337.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G88",
+      "score": 1306.0,
+      "est": true,
+      "row": "2021 · 8 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 P90",
+      "score": 1304.0,
+      "est": true,
+      "row": "2018 · 6 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 P65",
+      "score": 1124.0,
+      "est": true,
+      "row": "2019 · 3 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G50",
+      "score": 845.0,
+      "est": true,
+      "row": "2025 · 10 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 P35",
+      "score": 787.0,
+      "est": true,
+      "row": "2018 · 6 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "sheet": "移动CPU·AMD",
+  "part": 4,
+  "entries": [
+    {
+      "name": "R3 3300U",
+      "score": 2394.0,
+      "est": false,
+      "row": "2019 · Zen+",
+      "col": "R3",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R3 3250U",
+      "score": 1972.0,
+      "est": false,
+      "row": "2019 · Zen+",
+      "col": "R3",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R3 3200U",
+      "score": 1784.0,
+      "est": false,
+      "row": "2019 · Zen+",
+      "col": "R3",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R3 2200U",
+      "score": 1424.0,
+      "est": false,
+      "row": "2018 · Zen 移动版",
+      "col": "R3",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "FX-7600P",
+      "score": 905.0,
+      "est": true,
+      "row": "2013–2014 · Richland",
+      "col": "R5",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "A10-5750M",
+      "score": 825.0,
+      "est": true,
+      "row": "2013–2014 · Richland",
+      "col": "R5",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "A10-4600M",
+      "score": 794.0,
+      "est": true,
+      "row": "2012 · Trinity",
+      "col": "R5",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "A8-3500M",
+      "score": 479.0,
+      "est": true,
+      "row": "2011 · Llano",
+      "col": "R5",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Turion 64 X2 TL-60",
+      "score": 199.0,
+      "est": true,
+      "row": "2006 · Turion X2",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Turion 64 X2 RM-70",
+      "score": 199.0,
+      "est": true,
+      "row": "2006 · Turion X2",
+      "col": "R5",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Athlon X2 QL-65",
+      "score": 146.0,
+      "est": true,
+      "row": "2007–2008 · Athlon X2 移动版",
+      "col": "R5",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Athlon 64 3000+ Mobile",
+      "score": 127.0,
+      "est": true,
+      "row": "2003–2005 · Turion 64",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Turion 64 ML-37",
+      "score": 126.0,
+      "est": true,
+      "row": "2003–2005 · Turion 64",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "AMD Mobile Athlon 4 1200",
+      "score": 76.0,
+      "est": true,
+      "row": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "AMD Mobile Athlon 4 1000",
+      "score": 63.0,
+      "est": true,
+      "row": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+      "col": "R7",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "AMD Mobile Duron 950",
+      "score": 50.0,
+      "est": true,
+      "row": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+      "col": "R5",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "AMD Mobile Duron 800",
+      "score": 42.0,
+      "est": true,
+      "row": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+      "col": "R5",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "AMD Mobile K6-III+ 550",
+      "score": 15.0,
+      "est": true,
+      "row": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "AMD Mobile K6-2+ 500",
+      "score": 13.0,
+      "est": true,
+      "row": "2000–2001 · Mobile K6 / Duron / Athlon 4",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    }
+  ]
+}

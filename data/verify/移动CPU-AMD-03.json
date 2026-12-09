@@ -1,0 +1,219 @@
+{
+  "sheet": "移动CPU·AMD",
+  "part": 3,
+  "entries": [
+    {
+      "name": "R3 7440U",
+      "score": 8966.0,
+      "est": false,
+      "row": "2023 · Zen 4",
+      "col": "R3",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 5700U",
+      "score": 8959.0,
+      "est": false,
+      "row": "2021 · Zen 3",
+      "col": "R7",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R5 4600H",
+      "score": 7885.0,
+      "est": false,
+      "row": "2020 · Zen 2",
+      "col": "R5",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "U",
+          "score": 8004.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "S",
+          "score": 8931.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R5 5625U",
+      "score": 8061.0,
+      "est": false,
+      "row": "2021 · Zen 3",
+      "col": "R5",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 4700U",
+      "score": 7341.0,
+      "est": false,
+      "row": "2020 · Zen 2",
+      "col": "R7",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R5 5500U",
+      "score": 7059.0,
+      "est": false,
+      "row": "2021 · Zen 3",
+      "col": "R5",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R3 5425U",
+      "score": 6022.0,
+      "est": false,
+      "row": "2021 · Zen 3",
+      "col": "R3",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R5 4500U",
+      "score": 5872.0,
+      "est": false,
+      "row": "2020 · Zen 2",
+      "col": "R5",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R3 7330U",
+      "score": 5066.0,
+      "est": false,
+      "row": "2023 · Zen 4",
+      "col": "R3",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R3 5300U",
+      "score": 4601.0,
+      "est": false,
+      "row": "2021 · Zen 3",
+      "col": "R3",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R3 7320U",
+      "score": 4433.0,
+      "est": false,
+      "row": "2023 · Zen 4",
+      "col": "R3",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R5 3550H",
+      "score": 4108.0,
+      "est": false,
+      "row": "2019 · Zen+",
+      "col": "R5",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 3750H",
+      "score": 4070.0,
+      "est": false,
+      "row": "2019 · Zen+",
+      "col": "R7",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 3700U",
+      "score": 3792.0,
+      "est": false,
+      "row": "2019 · Zen+",
+      "col": "R7",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R3 4300U",
+      "score": 3447.0,
+      "est": false,
+      "row": "2020 · Zen 2",
+      "col": "R3",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R5 3450U",
+      "score": 3181.0,
+      "est": false,
+      "row": "2019 · Zen+",
+      "col": "R5",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R5 2500U",
+      "score": 2861.0,
+      "est": false,
+      "row": "2018 · Zen 移动版",
+      "col": "R5",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R5 3500U",
+      "score": 2752.0,
+      "est": false,
+      "row": "2019 · Zen+",
+      "col": "R5",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R3 2300U",
+      "score": 2637.0,
+      "est": false,
+      "row": "2018 · Zen 移动版",
+      "col": "R3",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "R7 2700U",
+      "score": 2565.0,
+      "est": false,
+      "row": "2018 · Zen 移动版",
+      "col": "R7",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    }
+  ]
+}

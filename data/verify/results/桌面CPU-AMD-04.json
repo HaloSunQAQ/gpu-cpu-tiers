@@ -1,0 +1,69 @@
+{
+  "file": "桌面CPU-AMD-04.json",
+  "sheet": "桌面CPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "A10-7850K",
+      "field": "score",
+      "current": 1227.0,
+      "suggested": 1700.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/AMD-A-Series-A10-7850K-APU-Desktop.112876.0.html",
+      "note": "Notebookcheck 实测该 CPU：Cinebench R20 多核 681 分（R15 多核 318、单核 86）。同一颗芯片的 R20→R23 换算系数约 2.5（可用 i9-9900K R20 5100→R23 12600、i5-9600K R20 2600→R23 6590 交叉验证），故 R23 多核应在 1700 左右。本表 1227 偏低约 28%。旁证：本表同列 i3-2100 记 1710，而 Kaveri A10-7850K 与该档属同一水平（NB 评测原文亦称其性能与 Haswell 桌面 i3 相当）。疑点性质：本批 2006–2014 段整体约为实测口径的 0.6–0.65 倍（下方 Athlon II 三条亦同），像是在拟合标尺上整段偏低，建议按同一系数整段校正，而非只改本条。"
+    },
+    {
+      "name": "Athlon II X4 640",
+      "field": "score",
+      "current": 935.0,
+      "suggested": 1470.0,
+      "severity": "high",
+      "source": "https://www.cpu-monkey.com/en/cpu-amd_athlon_ii_x4_640",
+      "note": "cpu-monkey 该型号 Cinebench R23 多核 1471（单核 389），R20 多核记 582–606；hwbot 记录 Athlon II X4 640 @3770MHz 的 Cinebench R20 为 741cb（https://esports.hwbot.org/benchmarks/cinebench_-_r20/rankings ），按频率折算回 3.0GHz 约 590cb，×2.5≈1475，与 1471 吻合，两条独立数据支持 1450–1500。本表 935 偏低约 36%。同批 645/620 的 R23 值与该型号严格按频率等比（1520/1471=3.1/3.0，1275/1471=2.6/3.0），可互相印证标尺一致。"
+    },
+    {
+      "name": "Athlon II X4 645",
+      "field": "score",
+      "current": 949.0,
+      "suggested": 1520.0,
+      "severity": "medium",
+      "source": "https://www.cpu-monkey.com/en/cpu-amd_athlon_ii_x4_645",
+      "note": "cpu-monkey R23 多核 1520（单核 402）。与同批 Athlon II X4 640（1471 @3.0GHz）之比 1.033 正好等于 3.1/3.0 的频率比，说明该数值与 640 属同一标尺、可采信。本表 949 偏低约 38%；且本表 645 与 640 仅差 1.5%（949 vs 935），而两者实际频率差 3.3%，相对关系也偏平。"
+    },
+    {
+      "name": "Athlon II X4 620",
+      "field": "score",
+      "current": 875.0,
+      "suggested": 1275.0,
+      "severity": "medium",
+      "source": "https://www.cpu-monkey.com/en/cpu-amd_athlon_ii_x4_620",
+      "note": "cpu-monkey R23 多核 1275（单核 337）。与同批 640（1471 @3.0GHz）之比 0.867 恰好等于 2.6/3.0=0.867，标尺自洽。本表 875 偏低约 31%；另外本表 620 与 640 分差仅 6.4%（875 vs 935），而实际频率差 13.3%，相对排序被压得过近。"
+    },
+    {
+      "name": "A10-5800K",
+      "field": "score",
+      "current": 1242.0,
+      "suggested": 1650.0,
+      "severity": "medium",
+      "source": "https://www.cpu-monkey.com/en/cpu-amd_a10_5800k",
+      "note": "证据为同族推断：cpu-monkey 该型号 Cinebench R15 多核 316，与 Notebookcheck 实测 A10-7850K（Kaveri）的 R15 多核 318 基本相等，即 Trinity 顶级 APU 与 Kaveri 顶级 APU 在 Cinebench 中同档；而 NB 实测 A10-7850K R20 多核 681 → R23 约 1700，故 A10-5800K 应在 1650–1700（本表 1242 偏低约 25%，且本表 5800K 反高于 7850K 19 分，方向本身合理，只是整体数值偏低）。因源为间接推断，记 medium。"
+    }
+  ],
+  "unverifiable": [
+    "A8-3850",
+    "FX-4100",
+    "Phenom II X4 965 BE",
+    "Phenom II X4 940",
+    "Phenom II X4 955",
+    "Phenom X4 9950 BE",
+    "Phenom X4 9850 BE",
+    "Phenom X4 9750",
+    "Athlon 64 X2 6400+",
+    "Athlon 64 X2 6000+",
+    "Athlon 64 FX-62",
+    "Athlon 64 FX-60",
+    "Athlon 64 X2 5000+",
+    "Athlon 64 FX-55",
+    "Athlon 64 3800+"
+  ]
+}

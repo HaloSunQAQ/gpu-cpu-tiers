@@ -1,0 +1,260 @@
+{
+  "sheet": "桌面GPU·NVIDIA",
+  "part": 3,
+  "entries": [
+    {
+      "name": "GTX 760",
+      "score": 1660.0,
+      "est": false,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "60",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 660",
+      "score": 1194.0,
+      "est": false,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "60",
+      "tier": 1,
+      "variants": [
+        {
+          "label": "OEM",
+          "score": 1194.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 1616.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 750",
+      "score": 1169.0,
+      "est": false,
+      "row": "Maxwell (GTX 700/900)",
+      "col": "50",
+      "tier": 1,
+      "variants": [
+        {
+          "label": "GM206",
+          "score": 1169.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 1276.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 650",
+      "score": 782.0,
+      "est": true,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "50",
+      "tier": 1,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 1118.0,
+          "est": true,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GT 1030",
+      "score": 1087.0,
+      "est": false,
+      "row": "Pascal (GTX 10)",
+      "col": "30 · GT",
+      "tier": 1,
+      "variants": [
+        {
+          "label": "DDR4",
+          "score": 638.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 580",
+      "score": 1050.0,
+      "est": true,
+      "row": "Fermi (GTX 400/500)",
+      "col": "80",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 480",
+      "score": 948.0,
+      "est": true,
+      "row": "Fermi (GTX 400/500)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 570",
+      "score": 943.0,
+      "est": true,
+      "row": "Fermi (GTX 400/500)",
+      "col": "70",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 590",
+      "score": 935.0,
+      "est": true,
+      "row": "Fermi (GTX 400/500)",
+      "col": "TITAN / 90",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 560",
+      "score": 799.0,
+      "est": true,
+      "row": "Fermi (GTX 400/500)",
+      "col": "60",
+      "tier": 0,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 878.0,
+          "est": true,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 470",
+      "score": 802.0,
+      "est": true,
+      "row": "Fermi (GTX 400/500)",
+      "col": "70",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 295",
+      "score": 700.0,
+      "est": true,
+      "row": "GeForce 9 / GTX 200 (Tesla)",
+      "col": "TITAN / 90",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 465",
+      "score": 661.0,
+      "est": true,
+      "row": "Fermi (GTX 400/500)",
+      "col": "60",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 460",
+      "score": 652.0,
+      "est": true,
+      "row": "Fermi (GTX 400/500)",
+      "col": "60",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 285",
+      "score": 620.0,
+      "est": true,
+      "row": "GeForce 9 / GTX 200 (Tesla)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 550 Ti",
+      "score": 599.0,
+      "est": true,
+      "row": "Fermi (GTX 400/500)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTX 280",
+      "score": 570.0,
+      "est": true,
+      "row": "GeForce 9 / GTX 200 (Tesla)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GT 1010",
+      "score": 543.0,
+      "est": false,
+      "row": "Pascal (GTX 10)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [
+        {
+          "label": "DDR4",
+          "score": 543.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GT 740",
+      "score": 516.0,
+      "est": false,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTS 250",
+      "score": 480.0,
+      "est": true,
+      "row": "GeForce 9 / GTX 200 (Tesla)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    }
+  ]
+}

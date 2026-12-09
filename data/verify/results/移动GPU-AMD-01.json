@@ -1,0 +1,57 @@
+{
+  "file": "data\\verify\\移动GPU-AMD-01.json",
+  "sheet": "移动GPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "RX 7800M",
+      "field": "score",
+      "current": 13420.0,
+      "suggested": 15806,
+      "severity": "high",
+      "source": "https://www.notebookcheck-cn.com/OneXGPU-2-AMD-Radeon-RX-7800M-Nvidia-RTX-4070.886049.0.html",
+      "note": "OneXGPU 2（RX 7800M, 180W, OCuLink eGPU）实测 3DMark Time Spy Graphics 15806，本表低 15.1%。该卡目前只有这一款公开实测；OCuLink 外接本身会掉分，装进笔记本只会更高，故 13420 明显偏低。IT之家同报 15806：https://m.ithome.com/html/793744.htm"
+    },
+    {
+      "name": "RX 7600M",
+      "field": "variant",
+      "current": 8828.0,
+      "suggested": 9856,
+      "severity": "high",
+      "source": "https://www.notebookcheck.com/Mobile-Grafikkarten-Benchmarkliste.735.0.html?3dmark11_gpu=1&3dmark13_cloud_gpu=1&3dmark13_fire_gpu=1&3dmark13_ice_gpu=1&3dmark13_time_spy_gpu=1&architecture=1&archive=1&boostspeed=1&corespeed=1&gpu_fullname=1&memorybus=1&memoryspeed=1&memorytype=1&pixelshaders=1&type=memoryspeed&search=780M+7600",
+      "note": "变体 XT 记 8828，Notebookcheck 的 RX 7600M XT Time Spy Graphics 中位数 9856（n=9），低 10.4%；同一表里 RX 7600M 本体是 9097（本表 8745，-3.9%，可接受）。另外本表内部排序反了：S 变体 9155 > XT 变体 8828，而 7600M XT（2048 SP / 2300 MHz / 更高 TGP）必然快于 7600S 与 7600M。"
+    },
+    {
+      "name": "RX 6850M XT",
+      "field": "score",
+      "current": 10829.0,
+      "suggested": 11837,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/GeForce-RTX-2060-Mobile-vs-Radeon-RX-6800S-vs-Radeon-RX-6850M-XT_9581_11138_11132.247598.0.html",
+      "note": "Notebookcheck 记录 Time Spy Graphics min 11762 / avg 11837 / max 11912（n=2，区间很窄），本表低 8.5%。注意本表 RX 6800S 的 M 变体（RX 6800M）11498 已高于 6850M XT 的 10829，而 6850M XT 实际应略快于 6800M，内部顺序也矛盾。"
+    },
+    {
+      "name": "RX 7900M",
+      "field": "score",
+      "current": 18218.0,
+      "suggested": 19434,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/AMD-Radeon-RX-7900M-GPU-Benchmarks-and-Specs.760883.0.html",
+      "note": "该页 RX 7900M：3DMark Time Spy Graphics 19434，Time Spy 总分为 18114。本表 18218 与“总分”几乎一致（差 0.6%），疑似把 Time Spy Score 当成 Graphics 分填了；按本表 Graphics 口径应约 19434（低 6.3%）。"
+    },
+    {
+      "name": "RX 7600M",
+      "field": "variant",
+      "current": "S（渲染为「RX 7600MS」）",
+      "suggested": "拆成独立型号 RX 7600S（不要挂成 RX 7600M 的后缀变体）",
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Radeon-RX-7600S-vs-NVIDIA-RTX-3000-Ada-Generation-Laptop-GPU-vs-NVIDIA-RTX-4000-Ada-Generation-Laptop-GPU_11556_11603_11607.247598.0.html",
+      "note": "RX 7600S 是独立 SKU（Navi 33, 1792 SP, 游戏频率 1865 MHz, 75W），不是 RX 7600M 的变体；其 Time Spy Graphics 中位数 9203 / avg 9164 与本表该变体 9155 吻合（+0.5%），说明分数对、归属和名字错。app.js 的 variantName 会把 label「S」拼成「RX 7600MS」，别名表里也只有 RX 7600M S / RX 7600MS，搜「RX 7600S」搜不到。同类问题：RX 6800S / 6700S / 6600S 下的「M」变体其实是独立 SKU RX 6800M / 6700M / 6600M，现会渲染成「RX 6800SM」等。"
+    }
+  ],
+  "unverifiable": [
+    "RX 470",
+    "RX 6650M XT",
+    "HD 7970M"
+  ]
+}

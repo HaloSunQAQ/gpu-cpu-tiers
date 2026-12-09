@@ -1,0 +1,213 @@
+{
+  "sheet": "桌面GPU·AMD",
+  "part": 4,
+  "entries": [
+    {
+      "name": "HD 5750",
+      "score": 300.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "600",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 4670",
+      "score": 300.0,
+      "est": true,
+      "row": "2008 · Radeon HD 4000",
+      "col": "600",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 6670",
+      "score": 260.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 3870",
+      "score": 245.0,
+      "est": true,
+      "row": "2006–2007 · Radeon HD 2000/3000",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 3850",
+      "score": 222.0,
+      "est": true,
+      "row": "2006–2007 · Radeon HD 2000/3000",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 6570",
+      "score": 210.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 4650",
+      "score": 190.0,
+      "est": true,
+      "row": "2008 · Radeon HD 4000",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 5570",
+      "score": 160.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "X1600",
+      "score": 142.0,
+      "est": true,
+      "row": "2004–2006 · Radeon X800/X1900",
+      "col": "600",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 4350",
+      "score": 130.0,
+      "est": true,
+      "row": "2008 · Radeon HD 4000",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 3650",
+      "score": 115.0,
+      "est": true,
+      "row": "2006–2007 · Radeon HD 2000/3000",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "X800 GTO",
+      "score": 106.0,
+      "est": true,
+      "row": "2004–2006 · Radeon X800/X1900",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "X1650",
+      "score": 103.0,
+      "est": true,
+      "row": "2004–2006 · Radeon X800/X1900",
+      "col": "600",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "9800",
+      "score": 80.0,
+      "est": true,
+      "row": "2003 · Radeon 9000/9800",
+      "col": "800",
+      "tier": 0,
+      "variants": [
+        {
+          "label": "XT",
+          "score": 97.0,
+          "est": true,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "9550",
+      "score": 48.0,
+      "est": true,
+      "row": "2003 · Radeon 9000/9800",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "Radeon 8500",
+      "score": 42.0,
+      "est": true,
+      "row": "Radeon 7000/8000 (2000–2002)",
+      "col": "900",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 2400",
+      "score": 39.0,
+      "est": true,
+      "row": "2006–2007 · Radeon HD 2000/3000",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "Radeon 8500 LE",
+      "score": 36.0,
+      "est": true,
+      "row": "Radeon 7000/8000 (2000–2002)",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "Radeon 9100",
+      "score": 36.0,
+      "est": true,
+      "row": "Radeon 7000/8000 (2000–2002)",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "Radeon 9000 Pro",
+      "score": 29.0,
+      "est": true,
+      "row": "Radeon 7000/8000 (2000–2002)",
+      "col": "700",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    }
+  ]
+}

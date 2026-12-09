@@ -1,0 +1,61 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/移动CPU-Intel-01.json",
+  "sheet": "移动CPU·Intel",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "Ultra X7 368H",
+      "field": "score",
+      "current": 23725.0,
+      "suggested": 18200.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck-cn.com/Intel-Panther-Lake-Ultra-X7-368H.1202514.0.html",
+      "note": "Notebookcheck 实测 Cinebench R23 多核均值 17,201（n=2）。同代旗舰 386H 的 NB 实测为 20,841–21,186（386H 与 285H 差距不足 5%），368H 只有 4P+8E+4LPE、25W/80W、比 358H 仅高 0.2GHz，不可能比 386H 还快 12%。TopCPU 把 368H(23,725) 排在 386H(17,506) 之上本身自相矛盾。建议 17,200–19,000。"
+    },
+    {
+      "name": "Ultra X7 358H",
+      "field": "score",
+      "current": 21056.0,
+      "suggested": 18100.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck-tr.com/Intel-Panther-Lake-Ultra-X7-358H-Notebook-Processor.1202334.0.html",
+      "note": "Notebookcheck Cinebench R23 多核：均值 18,086、中位 18,932、最大 19,916（戴尔 XPS 14 实测 18,932；Framework 13 Pro 仅 13,204）。21,056 高于所有实测样本约 5.7%（对均值 +16.4%）。建议 ≈18,100。"
+    },
+    {
+      "name": "Ultra 9 275HX",
+      "field": "score",
+      "current": 31244.0,
+      "suggested": 35500.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html",
+      "note": "Notebookcheck 榜单 Cinebench R23 多核均值 35,589（n=31）；其他实测 35,481（专业评测）与 39,375/34,616（10 轮连续）。同表 i9-14900HX=31,592 反而更高，但多源实测显示 275HX 多核领先 14900HX 约 11%（TechPowerUp 报道同结论）。当前值偏低约 12%，建议 ≈35,500。"
+    },
+    {
+      "name": "Ultra 9 290HX",
+      "field": "name",
+      "current": "Ultra 9 290HX",
+      "suggested": "Ultra 9 290HX Plus",
+      "severity": "medium",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/245960/intel-core-ultra-9-processor-290hx-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "note": "Intel 官方型号为 Core Ultra 9 290HX Plus（24C/24T，55W/160W，TSMC N3B，Q1'26 上市），不存在无 Plus 的 290HX。分数 38,581 与公开实测 39,684 仅差 2.8%，只需补 Plus 后缀。"
+    },
+    {
+      "name": "Ultra 7 270HX",
+      "field": "name",
+      "current": "Ultra 7 270HX",
+      "suggested": "Ultra 7 270HX Plus",
+      "severity": "medium",
+      "source": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-launches-core-ultra-200hx-plus-series-mobile-processors.html",
+      "note": "Intel 2026-03 发布的 200HX Plus 系列仅两款：Core Ultra 9 290HX Plus 与 Core Ultra 7 270HX Plus，不存在无 Plus 的 270HX，名称需补后缀。"
+    }
+  ],
+  "unverifiable": [
+    "Ultra 7 265U",
+    "Ultra 7 255U",
+    "i7-14700HX",
+    "i9-13950HX",
+    "i7-13650HX",
+    "Ultra 5 245HX",
+    "i5-13600H"
+  ]
+}

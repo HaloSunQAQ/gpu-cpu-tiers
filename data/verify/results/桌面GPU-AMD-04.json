@@ -1,0 +1,52 @@
+{
+  "file": "data/verify/桌面GPU-AMD-04.json",
+  "sheet": "桌面GPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "HD 5750",
+      "field": "score",
+      "current": "300",
+      "suggested": "450",
+      "severity": "high",
+      "source": "https://www.computerbase.de/artikel/grafikkarten/ati-radeon-hd-5750-test.1106/seite-11 ; https://phavi.umcs.pl/at/attachments/2017/1019/132748-wyniki-testow-dla-kart-graficznych-z-dnia-19-10-2017r.pdf",
+      "note": "本表 HD 5750 与 HD 4670 同为 300，但实测 5750 约为 4670 的 1.9–2.6 倍：ComputerBase 1280×1024 Bioshock 实测 82.1 fps vs 43.2 fps（约 1.9×），PassMark G3D 1425 vs 547（约 2.6×）。同表 HD 5850=544（est=false）按 5850/5750 实测比例也要求 5750 约 380–440。建议 430–470；若坚持保留 HD 4670=300，则 5750 应≈570。"
+    },
+    {
+      "name": "HD 6670",
+      "field": "score",
+      "current": "260",
+      "suggested": "340",
+      "severity": "medium",
+      "source": "https://bip.pb.edu.pl/sendFile.php?inf=10288&z=7 ; https://overclockers.ru/lab/amp/37494/Podvodim_itogi_Radeon_HD_4xxx_protiv_Radeon_HD_5xxx._Odinochnye_videokarty",
+      "note": "本表 HD 6670(260) 反而低于 HD 4670(300)，排序反转。HD 6670 是 HD 5670 的提频版，实测比 HD 4670 快约 20–40%（PassMark 1049 vs 543 给出更大的 1.9×，作上限）。应为 320–360，建议 340。"
+    },
+    {
+      "name": "HD 6570",
+      "field": "score",
+      "current": "210",
+      "suggested": "300",
+      "severity": "medium",
+      "source": "https://bip.pb.edu.pl/sendFile.php?inf=10288&z=7 ; https://ezak.cnpk.cz/document_audit_502424/priloha-c-7-vyzvy_gpu-benchmark_15-8-2021-pdf",
+      "note": "本表 HD 6570(210) 低于 HD 4670(300)；PassMark 6570 为 500–757、4670 为 379–543，即 6570 ≥ 4670（约 1.0–1.4×）。同时 6570（Turks，480 SP）与同批 HD 5570(160) 的差距也不应被压到 1.3× 以外。建议 280–310。"
+    }
+  ],
+  "unverifiable": [
+    "HD 3870",
+    "HD 3850",
+    "HD 4650",
+    "HD 5570",
+    "X1600",
+    "HD 4350",
+    "HD 3650",
+    "X800 GTO",
+    "X1650",
+    "9800",
+    "9550",
+    "Radeon 8500",
+    "HD 2400",
+    "Radeon 8500 LE",
+    "Radeon 9100",
+    "Radeon 9000 Pro"
+  ]
+}

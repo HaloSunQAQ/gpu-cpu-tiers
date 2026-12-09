@@ -1,0 +1,57 @@
+{
+  "file": "移动GPU-Intel-01.json",
+  "sheet": "移动GPU·Intel",
+  "checked": 10,
+  "findings": [
+    {
+      "name": "Iris Xe MAX (DG1, 移动独显)",
+      "field": "variant",
+      "current": "variants = [Arc 130T (Arrow Lake-H 核显, 7 Xe) 3448, Arc 140T (Arrow Lake-H 核显, 8 Xe) 3790]",
+      "suggested": "variants = []",
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/Intel-Iris-Xe-MAX-DG1-Mobile-GPU.439516.0.html",
+      "note": "DG1(Xe-LP, 96EU/4GB LPDDR4x) 与 Arrow Lake-H 核显(Xe-LPG+) 无任何同芯片关系，不能作为其变体；且这两条本身已是本批独立条目(Arc 140T 3790 / Arc 130T 3448)，构成重复。应清空 variants。"
+    },
+    {
+      "name": "Arc A370M (移动独显)",
+      "field": "score",
+      "current": 3440.0,
+      "suggested": 3885.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+      "note": "3DMark Time Spy Graphics 中位数 Notebookcheck 3885(n=3)、LaptopMedia 3881、zhuangjitang 3885，三家一致；当前值低约 11.4%（3440 vs 3885）。"
+    },
+    {
+      "name": "Arc A730M (移动独显)",
+      "field": "score",
+      "current": 7485.0,
+      "suggested": 8351.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/A730M-vs-Nvidia-RTX-1000-Ada-Generation-Laptop-GPU-vs-NVIDIA-RTX-3500-Ada-Generation-Laptop-GPU_11311_12424_11605.247598.0.html",
+      "note": "Time Spy Graphics 中位数 Notebookcheck 各页面为 7923 / 8351 / 8813（样本量增加后上升）；当前 7485 反而等于 NB 的 Time Spy 总分中位数 7484，疑为把总分当图形分。按 8351 计低 10.4%。"
+    },
+    {
+      "name": "Arc A550M (移动独显)",
+      "field": "score",
+      "current": 5235.0,
+      "suggested": 5638.5,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.com/Arc-A380-vs-GeForce-RTX-2060-Max-Q-vs-A550M_12461_9631_11309.247532.0.html",
+      "note": "NB 实测平均 5637 / 中位 5638.5(n=4)，当前值低 7.1%；注：聚合站 cpudb 亦标 5235，故只判 medium。"
+    },
+    {
+      "name": "Iris Xe MAX (DG1, 移动独显)",
+      "field": "col",
+      "current": "独显 旗舰",
+      "suggested": "独显 入门",
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Intel-Iris-Xe-MAX-DG1-Mobile-GPU.439516.0.html",
+      "note": "DG1 是入门级移动独显(96EU/4GB LPDDR4x，Time Spy 约 1.7k)，本表 1743 分被标为“独显 旗舰”，与同列 A770M(10649, tier4) 冲突，也与自身 tier=2 不符；应改为“独显 入门”。"
+    }
+  ],
+  "unverifiable": [
+    "Iris Xe MAX (DG1, 移动独显)",
+    "Arc A350M (移动独显)",
+    "Arc 130V (Lunar Lake 核显, 7 Xe2)"
+  ]
+}

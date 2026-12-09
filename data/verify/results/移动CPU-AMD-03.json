@@ -1,0 +1,56 @@
+{
+  "file": "data/verify/移动CPU-AMD-03.json",
+  "sheet": "移动CPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "R7 5700U",
+      "field": "row",
+      "current": "2021 · Zen 3",
+      "suggested": "2021 · Zen 2",
+      "severity": "high",
+      "source": "https://www.techpowerup.com/cpu-specs/ryzen-7-5700u.c2744 ; https://www.notebookcheck.net/AMD-Ryzen-7-5700U-Processor-Benchmarks-and-Specs.510416.0.html ; https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html?&type=cpu_fullname&deskornote=2&cinebench_r23_single=1&cinebench_r23_multi=1",
+      "note": "5700U 属 Lucienne（Ryzen 4000 移动硅片改名），是 Zen 2 而非 Zen 3。TechPowerUp 规格页写「using the Zen 2 (Lucienne) architecture」；Notebookcheck 机型页明确写「In spite of what its name may suggest, Ryzen 7 5700U is not a Zen 3 part, meaning this is a Ryzen 4000 series mobile processor in disguise」；NBC 天梯亦标 Lucienne-U (Zen 2)。真正的 Zen 3 U 系列是 5600U/5800U（本工作簿 part 2 已正确标 2021 · Zen 3），说明此处是按 5000 型号序列误推架构。分数 8,959 与 NBC 的 8,650（n=20）仅差 3.6%，本身无误，只需改行标签。同批 R5 5500U（Lucienne，Zen 2）与 R3 5300U（Lucienne，Zen 2）的行标签同样误标为 Zen 3，建议三行统一改为 2021 · Zen 2。"
+    },
+    {
+      "name": "R3 7320U",
+      "field": "row",
+      "current": "2023 · Zen 4",
+      "suggested": "2022 · Zen 2",
+      "severity": "high",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-3-7320u.html ; https://www.techpowerup.com/cpu-specs/ryzen-3-7320u.c3045 ; https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html?&type=cpu_fullname&deskornote=2&cinebench_r23_single=1&cinebench_r23_multi=1",
+      "note": "AMD 官方产品页：7320U 前代号 Mendocino，Processor Architecture = Zen 2，Launch Date = 09/20/2022，4C/8T + 4MB L3 + RDNA2 核显，是 Zen 2 + RDNA2 的入门级 SoC，与 Zen 4 无关；TechPowerUp 写「Zen 2 (Mendocino)」，NBC 天梯标「Mendocino-U (Zen 2)」。年份也应改 2022（本表其余条目均按发布年记，如 5700U=2021、5425U=2021）。另：同批 R3 7330U 也标 2023 · Zen 4，但 AMD 官方页写明其 Former Codename = Barcelo R、Processor Architecture = Zen 3（4C/8T，2.3–4.3GHz，8MB L3，Q1 2023 发布），应为 2023 · Zen 3 —— 7000 系 U 系列并非统一 Zen 4：7020=Mendocino(Zen 2)、7030=Barcelo-R(Zen 3)、7035=Rembrandt-R(Zen 3+)。附带：7320U 分值 4,433 也略低于 NBC 的 4,809（-7.8%），可一并上调。"
+    },
+    {
+      "name": "R7 2700U",
+      "field": "score",
+      "current": "2565",
+      "suggested": "≈3450",
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html?&type=cpu_fullname&deskornote=2&cinebench_r23_single=1&cinebench_r23_multi=1",
+      "note": "NBC 天梯给出 2700U 的 Cinebench R23 多核 3,603（单核 886），本值低 29%，远超 10% 容差。三条独立佐证同样指向偏低：(1) 本批内部倒挂 —— 无 SMT、频率更低的 R3 2300U（4C/4T，2.0–3.4GHz）被写成 2,637，反而高于 4C/8T、2.2–3.8GHz 的 R7 2700U；NBC 同口径下 2300U 为 2,360、2700U 为 3,603（比值 1.53，符合 SMT+频率差）。(2) 同为 4C/8T 的 Zen+ 后继 R7 3700U 在本表写 3,792，与 2700U 形成 48% 代际差，而 Zen→Zen+ 实际仅约 5–10%（3700U 2.3–4.0GHz vs 2700U 2.2–3.8GHz）。(3) 该数字与 chipdb 等聚合库的 2,565 同源，属典型的二手库错值。建议 3,400–3,600（至少不低于 3700U 的 90%）。同类问题：R5 3500U 写 2,752 低于 R5 2500U 的 2,861（Zen+ 不可能慢于 Zen），NBC 3500U 中位数 2,926.5（2658–3195）、cpu-monkey 3,544，建议上调至 ~2,930；R3 2300U 的 2,637 亦高于 NBC 的 2,360（+12%），建议复核。"
+    },
+    {
+      "name": "R3 5300U",
+      "field": "score",
+      "current": "4601",
+      "suggested": "≈5250",
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html?&type=cpu_fullname&deskornote=2&cinebench_r23_single=1&cinebench_r23_multi=1 ; https://www.notebookcheck.net/AMD-Ryzen-3-7330U-Processor-Benchmarks-and-Specs.681729.0.html",
+      "note": "NBC 天梯：Ryzen 3 5300U（Lucienne-U，Zen 2，4C/8T，2.6–3.8GHz）R23 多核 5,341（n=3 汇总，同页单核 1,115），本值低 13.9%。本表内部的 R3 代际梯度可交叉验证：R3 5425U（Barcelo，Zen 3，4C/8T）写 6,022，5300U 仅为其 76%；而 6 核一侧 5625U→5500U（Zen 3→Zen 2）的代际差只有 14%（8,061→7,059），按同比例 R3 应为 5,200 左右；若 5300U 真为 4,601，则其 4C/8T 反而不及 4C/4T 的 4300U（3,447）的 1.33 倍，SMT 收益偏低得不合理。故建议 5,200–5,340。注：NBC 该行 TDP 标 25W，若数据源取的是 15W 限功耗机型样本，4,600–4,900 亦可接受，故定 medium。"
+    },
+    {
+      "name": "R5 4600H",
+      "field": "variant",
+      "current": "U = 8004",
+      "suggested": "U ≈ 7050",
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html?&type=cpu_fullname&deskornote=2&cinebench_r23_single=1&cinebench_r23_multi=1",
+      "note": "变体 U 即 Ryzen 5 4600U（Renoir-U，6C/12T，15W，2.1–4.0GHz）。同硅片的 R5 4680U（15W，2.2–4.0GHz，频率略高）NBC R23 多核 7,073，因此 4600U 不应高于约 7,100；本条 8,004 比它高 13%，且高于同型号 45W 的 4600H 本体（本表 7,885，NBC 8,072）—— 15W 部件反超 45W 同硅片在物理上不成立，应是被错配成了 H/HS 档分数。变体 S（4600HS，35W，官方确有该 SKU）的 8,931 与 8,072×1.06 吻合，可保留。建议 U = 7,000–7,100。"
+    }
+  ],
+  "unverifiable": [
+    "R3 7440U（8,966 无实测源可核：NBC 天梯该型号无任何 R23 样本，其机型页仅为推断「约等于 6 核 Ryzen 4000U」；该值与 chipdb 聚合值同源。4C/8T（2×Zen4+2×Zen4c）在 28W 下与 6C/12T 的 5625U（8,290）持平偏高，疑为高估，但无实测/榜单可证伪，故不报，建议标 est=true 另行复核）",
+    "R7 3700U（NBC 仅有 R15 数据，无 R23 实测样本，无法判定 3,792 是否偏差）"
+  ]
+}

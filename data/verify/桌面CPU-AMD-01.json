@@ -1,0 +1,294 @@
+{
+  "sheet": "桌面CPU·AMD",
+  "part": 1,
+  "entries": [
+    {
+      "name": "R9 9950X3D",
+      "score": 42369.0,
+      "est": true,
+      "row": "2025–2026 · Zen 5 刷新",
+      "col": "R9",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "R9 9950X3D2",
+          "score": 44500.0,
+          "est": true,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R9 9950X",
+      "score": 42074.0,
+      "est": false,
+      "row": "2024 · Zen 5 (Ryzen 9000)",
+      "col": "R9",
+      "tier": 6,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R9 7950X",
+      "score": 38165.0,
+      "est": false,
+      "row": "2022 · Zen 4",
+      "col": "R9",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "R9 7950X3D",
+          "score": 38581.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R9 9900X3D",
+      "score": 34524.0,
+      "est": false,
+      "row": "2025–2026 · Zen 5 刷新",
+      "col": "R9",
+      "tier": 6,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R9 9900X",
+      "score": 32626.0,
+      "est": false,
+      "row": "2024 · Zen 5 (Ryzen 9000)",
+      "col": "R9",
+      "tier": 6,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R9 7900",
+      "score": 29358.0,
+      "est": false,
+      "row": "2022 · Zen 4",
+      "col": "R9",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "X3D",
+          "score": 27084.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "X",
+          "score": 29242.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R9 5950X",
+      "score": 28782.0,
+      "est": false,
+      "row": "2020 · Zen 3",
+      "col": "R9",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R9 3950X",
+      "score": 24396.0,
+      "est": false,
+      "row": "2019 · Zen 2",
+      "col": "R9",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 9800X3D",
+      "score": 23349.0,
+      "est": false,
+      "row": "2024 · Zen 5 (Ryzen 9000)",
+      "col": "R7",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 9850X3D",
+      "score": 23192.0,
+      "est": false,
+      "row": "2025–2026 · Zen 5 刷新",
+      "col": "R7",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 7800X3D",
+      "score": 17762.0,
+      "est": false,
+      "row": "2022 · Zen 4",
+      "col": "R7",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "R7 7800X",
+          "score": 22550.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R9 5900",
+      "score": 20887.0,
+      "est": false,
+      "row": "2020 · Zen 3",
+      "col": "R9",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "X",
+          "score": 22046.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 9700F",
+      "score": 20598.0,
+      "est": false,
+      "row": "2025–2026 · Zen 5 刷新",
+      "col": "R7",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 7700",
+      "score": 19910.0,
+      "est": false,
+      "row": "2022 · Zen 4",
+      "col": "R7",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "X",
+          "score": 20001.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 9700X",
+      "score": 19539.0,
+      "est": false,
+      "row": "2024 · Zen 5 (Ryzen 9000)",
+      "col": "R7",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R9 3900XT",
+      "score": 18437.0,
+      "est": false,
+      "row": "2019 · Zen 2",
+      "col": "R9",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "R9 3900X",
+          "score": 18454.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 8700F",
+      "score": 17614.0,
+      "est": false,
+      "row": "2022 · Zen 4",
+      "col": "R7",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "G",
+          "score": 17858.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 9600X",
+      "score": 16284.0,
+      "est": false,
+      "row": "2024 · Zen 5 (Ryzen 9000)",
+      "col": "R5",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 5800",
+      "score": 14000.0,
+      "est": false,
+      "row": "2020 · Zen 3",
+      "col": "R7",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "X3D",
+          "score": 14514.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "X",
+          "score": 15228.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 7600",
+      "score": 14389.0,
+      "est": false,
+      "row": "2022 · Zen 4",
+      "col": "R5",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "X3D",
+          "score": 13469.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "X",
+          "score": 15204.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    }
+  ]
+}

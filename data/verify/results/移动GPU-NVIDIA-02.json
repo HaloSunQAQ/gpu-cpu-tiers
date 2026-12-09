@@ -1,0 +1,66 @@
+{
+  "file": "移动GPU-NVIDIA-02.json",
+  "sheet": "移动GPU·NVIDIA",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "GTX 980M",
+      "field": "score",
+      "current": 3916.0,
+      "suggested": 2805.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/GeForce-RTX-2070-Max-Q-vs-GeForce-GTX-980M-vs-GeForce-GTX-965M_9611_5964_6150.247598.0.html",
+      "note": "Notebookcheck 实测 Time Spy Graphics 2805（Time Spy 2949）。规格 GM204 1536 SP @1038–1127MHz，按每 TFLOPS 分值折算约为桌面 GTX 980 的 68%，本表桌面 GTX 980=4362，折算≈2970；同批 GTX 970M(2274)/GTX 965M(1800) 的 每 TFLOPS 分值彼此一致，唯独 980M 偏高约 40%，且会反超桌面 GTX 970(3646)，不合物理。建议 2805（或 2850–2970 区间）。"
+    },
+    {
+      "name": "GTX 1050",
+      "field": "score",
+      "current": 2085.0,
+      "suggested": 1672.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/GeForce-GTX-1070-Ti-Desktop-vs-GeForce-GT-540M-vs-GeForce-GTX-1050-Mobile_8258_2054_7503.247598.0.html",
+      "note": "Notebookcheck GTX 1050 Mobile：Time Spy Graphics min 1416 / avg 1672 / median 1610 / max 2130。2085 已接近极值，比中位数高 29%。同表桌面 GTX 1050=1734，移动版无法反超桌面版 20%；而 GTX 1050 Ti 移动版 2345 与实测 median 2326 吻合，说明该格误取了高功耗极限样本。"
+    },
+    {
+      "name": "GTX 1050",
+      "field": "variant",
+      "current": "Max Q 2214",
+      "suggested": "Max Q 1615",
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/HD-Graphics-Skylake-vs-GeForce-GTX-1050-Ti-Desktop-vs-GeForce-GTX-1050-Max-Q_6474_7582_8482.247598.0.html",
+      "note": "GTX 1050 Max-Q 实测 Time Spy Graphics min 1596 / avg 1615 / median 1615 / max 1634。表中 2214 与 “Ti Max Q 2212” 几乎同值，疑为串值；且 Max-Q 版(2214) 竟高于标准版 GTX 1050(2085)，与本表 GTX 1060/1650 系列 Max-Q 低于标准版的方向相反。对照 GTX 1050 Ti Max-Q 实测 2245/2261，与表中 2212 吻合。"
+    },
+    {
+      "name": "RTX 2050",
+      "field": "row",
+      "current": "Turing RTX 20 Mobile",
+      "suggested": "Ampere (RTX 30 Mobile)",
+      "severity": "medium",
+      "source": "https://www.techpowerup.com/gpu-specs/geforce-rtx-2050-mobile.c3859",
+      "note": "RTX 2050 Mobile 实为 GA107（8nm / Ampere / 2048 SP，2021-12-17 发布，支持 DX12 Ultimate 光追），仅沿用 RTX 20 命名；ComputerBase 亦明确 “entgegen der Bezeichnung RTX 2050 auf Ampere”。建议移入 Ampere 行，或在 Turing 行标注“RTX 2050 为 Ampere GA107”。"
+    },
+    {
+      "name": "RTX 2050",
+      "field": "score",
+      "current": 3904.0,
+      "suggested": 3220.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/GeForce-RTX-2050-Mobile-vs-Pro-A30M-vs-GeForce-RTX-2080-Super-Max-Q_11108_13399_10305.247598.0.html",
+      "note": "Notebookcheck RTX 2050 Mobile：Time Spy Graphics min 1072 / avg 3155 / median 3220.5（另一页 median 3192.5、avg 3074），max 3938 为 45W 极限档。3904 取到极值，会使 2050 反超实测中位数 3580 的 GTX 1060 移动版（表内 3686），与实测顺序相反；表内 RTX 3050(4879)、GTX 1650(3443) 均取中位数口径，建议同口径取 ~3220。"
+    }
+  ],
+  "unverifiable": [
+    "GT 755M",
+    "GT 750M",
+    "GT 745M",
+    "GT 650M",
+    "GT 645M",
+    "GT 740M",
+    "GeForce GTX 680M",
+    "GeForce GTX 580M",
+    "GeForce GTX 480M",
+    "GeForce GTX 460M",
+    "9700M GT",
+    "GT 330M"
+  ]
+}

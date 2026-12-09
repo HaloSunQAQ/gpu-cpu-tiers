@@ -1,0 +1,62 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/服务器CPU-AMD-01.json",
+  "sheet": "服务器CPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "EPYC 7B12",
+      "field": "score",
+      "current": 129660,
+      "suggested": 55635,
+      "severity": "high",
+      "source": "https://gadgetversus.com/processor/amd-epyc-7b12-vs-amd-epyc-7h12/",
+      "note": "偏高超 130%。7B12 为 64 核 Zen 2（Rome，2.25/3.3GHz），与同芯片的 7742（本批 54063）同量级；12.9 万分会反超 96 核 Genoa 9654 与 128 核 Bergamo 9754，不可能成立。修正后 col 应从「旗舰」降为「高端」。"
+    },
+    {
+      "name": "EPYC 7R32",
+      "field": "score",
+      "current": 100496,
+      "suggested": 49000,
+      "severity": "high",
+      "source": "https://www.cpubenchmark.net/compare/AMD-EPYC-7742-vs-AMD-EPYC-7R32/3547vs3894",
+      "note": "偏高超 100%。7R32 为 48 核 Zen 2（2.8/3.3GHz），PassMark 多线程比 7742 低约 8%，按本批 7742=54063 折算单路 R23 多核约 4.9 万（合理区间 4.1–5.0 万）；现值反超 9654/9754，属明显错值，建议按实测重填。"
+    },
+    {
+      "name": "EPYC 9474F",
+      "field": "score",
+      "current": 23699,
+      "suggested": 86790,
+      "severity": "high",
+      "source": "https://fpsbench.com/compare/cpu/amd-epyc-9474f-vs-amd-epyc-9654p",
+      "note": "偏低约 73%。9474F 为 48 核 Genoa（3.6/4.1GHz，360W），多核实测约 8.6 万；现值与同批 24 核 9274F（23051）几乎相同，同架构下 24→48 核不可能零增益，也明显低于 32 核 9354。"
+    },
+    {
+      "name": "EPYC 9375F",
+      "field": "row",
+      "current": "EPYC Genoa (Zen 4)",
+      "suggested": "EPYC Turin (Zen 5)",
+      "severity": "high",
+      "source": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9375f.html",
+      "note": "9375F 属 EPYC 9005 系列（Turin，Zen 5，32C/64T，3.8/4.8GHz，320W），2024-10-10 上市，非 9004 Genoa。代际行需改；同批 9335 属同一情况。"
+    },
+    {
+      "name": "EPYC 9335",
+      "field": "row",
+      "current": "EPYC Genoa (Zen 4)",
+      "suggested": "EPYC Turin (Zen 5)",
+      "severity": "high",
+      "source": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9335.html",
+      "note": "9335 属 EPYC 9005 系列（Turin，Zen 5，32C/64T，3.0/4.4GHz，210W），2024-10-10 上市，非 Genoa。"
+    }
+  ],
+  "unverifiable": [
+    "EPYC 9965（192 核 Turin；未找到公开单路 Cinebench R23 多核实测，110000 无法核对）",
+    "EPYC 7773X",
+    "EPYC 7713",
+    "EPYC 8534P",
+    "EPYC 7601",
+    "EPYC 7551P",
+    "EPYC 9654（95000 与公开实测 98875/115315 差 4%–18%，未定论，未计入 findings）",
+    "EPYC 9354（37500 低于 StorageReview 实测 52401 约 28%，单一来源且为双路平台，待复核）"
+  ]
+}

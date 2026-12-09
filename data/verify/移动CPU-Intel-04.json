@@ -1,0 +1,206 @@
+{
+  "sheet": "移动CPU·Intel",
+  "part": 4,
+  "entries": [
+    {
+      "name": "i9-9880H",
+      "score": 8673.0,
+      "est": false,
+      "row": "2019 · Coffee Lake Refresh 移动版",
+      "col": "9 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-9980HK",
+      "score": 8333.0,
+      "est": false,
+      "row": "2019 · Coffee Lake Refresh 移动版",
+      "col": "9 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-10850H",
+      "score": 7392.0,
+      "est": false,
+      "row": "2020 · Comet Lake 移动版",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-9850H",
+      "score": 6912.0,
+      "est": false,
+      "row": "2019 · Coffee Lake Refresh 移动版",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-8950HK",
+      "score": 6912.0,
+      "est": false,
+      "row": "2018 · Coffee Lake 移动版",
+      "col": "9 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-9750H",
+      "score": 6866.0,
+      "est": false,
+      "row": "2019 · Coffee Lake Refresh 移动版",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-10500H",
+      "score": 6772.0,
+      "est": false,
+      "row": "2020 · Comet Lake 移动版",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-8750H",
+      "score": 6297.0,
+      "est": false,
+      "row": "2018 · Coffee Lake 移动版",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-10200H",
+      "score": 5320.0,
+      "est": false,
+      "row": "2020 · Comet Lake 移动版",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-10400H",
+      "score": 5031.0,
+      "est": false,
+      "row": "2020 · Comet Lake 移动版",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-8850H",
+      "score": 4984.0,
+      "est": false,
+      "row": "2018 · Coffee Lake 移动版",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-9300H",
+      "score": 4732.0,
+      "est": false,
+      "row": "2019 · Coffee Lake Refresh 移动版",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-8569U",
+      "score": 4727.0,
+      "est": false,
+      "row": "2018 · Coffee Lake 移动版",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-8279U",
+      "score": 4440.0,
+      "est": false,
+      "row": "2018 · Coffee Lake 移动版",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-8300H",
+      "score": 4417.0,
+      "est": false,
+      "row": "2018 · Coffee Lake 移动版",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-6700HQ",
+      "score": 4239.0,
+      "est": false,
+      "row": "2016 · Skylake 移动版",
+      "col": "7 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-8400H",
+      "score": 4035.0,
+      "est": false,
+      "row": "2018 · Coffee Lake 移动版",
+      "col": "5 系",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-7700HQ",
+      "score": 3958.0,
+      "est": false,
+      "row": "2017 · Kaby Lake 移动版",
+      "col": "7 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-4700MQ",
+      "score": 3330.0,
+      "est": true,
+      "row": "2013–2014 · Haswell 移动版",
+      "col": "7 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-7300HQ",
+      "score": 3125.0,
+      "est": false,
+      "row": "2017 · Kaby Lake 移动版",
+      "col": "5 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动 CPU"
+    }
+  ]
+}

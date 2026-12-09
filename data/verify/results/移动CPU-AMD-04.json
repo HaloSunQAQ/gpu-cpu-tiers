@@ -1,0 +1,22 @@
+{
+  "file": "data/verify/移动CPU-AMD-04.json",
+  "sheet": "移动CPU·AMD",
+  "checked": 19,
+  "findings": [],
+  "unverifiable": [
+    "A10-5750M",
+    "A10-4600M",
+    "A8-3500M",
+    "Turion 64 X2 TL-60",
+    "Turion 64 X2 RM-70",
+    "Athlon X2 QL-65",
+    "Athlon 64 3000+ Mobile",
+    "Turion 64 ML-37",
+    "AMD Mobile Athlon 4 1200",
+    "AMD Mobile Athlon 4 1000",
+    "AMD Mobile Duron 950",
+    "AMD Mobile Duron 800",
+    "AMD Mobile K6-III+ 550",
+    "AMD Mobile K6-2+ 500"
+  ]
+}

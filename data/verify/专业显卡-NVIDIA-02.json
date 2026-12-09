@@ -1,0 +1,206 @@
+{
+  "sheet": "专业显卡·NVIDIA",
+  "part": 2,
+  "entries": [
+    {
+      "name": "T2000",
+      "score": 4500.0,
+      "est": true,
+      "row": "Turing",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "T1000",
+      "score": 3700.0,
+      "est": true,
+      "row": "Turing",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro P2000",
+      "score": 2973.0,
+      "est": false,
+      "row": "Pascal",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro K6000",
+      "score": 2809.0,
+      "est": false,
+      "row": "Quadro Kepler (2012–2013)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "T600",
+      "score": 2400.0,
+      "est": true,
+      "row": "Turing",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro M4000",
+      "score": 2305.0,
+      "est": false,
+      "row": "Quadro Maxwell (2014–2015)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "RTX A400",
+      "score": 2091.0,
+      "est": false,
+      "row": "Ampere",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro P1000",
+      "score": 1572.0,
+      "est": false,
+      "row": "Pascal",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "T400",
+      "score": 1421.0,
+      "est": false,
+      "row": "Turing",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro P620",
+      "score": 1300.0,
+      "est": true,
+      "row": "Pascal",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro P600",
+      "score": 1105.0,
+      "est": false,
+      "row": "Pascal",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro K2200",
+      "score": 1100.0,
+      "est": true,
+      "row": "Quadro Maxwell (2014–2015)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro 6000",
+      "score": 1100.0,
+      "est": true,
+      "row": "Quadro Fermi (2010–2011)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro FX 5800",
+      "score": 800.0,
+      "est": true,
+      "row": "Quadro FX Tesla (2008–2009)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro P400",
+      "score": 612.0,
+      "est": false,
+      "row": "Pascal",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro K2000",
+      "score": 500.0,
+      "est": true,
+      "row": "Quadro Kepler (2012–2013)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro K620",
+      "score": 450.0,
+      "est": true,
+      "row": "Quadro Maxwell (2014–2015)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro 2000",
+      "score": 450.0,
+      "est": true,
+      "row": "Quadro Fermi (2010–2011)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro FX 5600",
+      "score": 330.0,
+      "est": true,
+      "row": "Quadro FX (2003–2007)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro K420",
+      "score": 240.0,
+      "est": true,
+      "row": "Quadro Kepler (2012–2013)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    }
+  ]
+}

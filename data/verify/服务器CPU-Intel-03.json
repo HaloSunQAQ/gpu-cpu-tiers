@@ -1,0 +1,146 @@
+{
+  "sheet": "服务器CPU·Intel",
+  "part": 3,
+  "entries": [
+    {
+      "name": "Xeon X5550 (Nehalem-EP, 4C/8T, 2.66GHz)",
+      "score": 2450.0,
+      "est": true,
+      "row": "Xeon Nehalem/Westmere (2009–2011)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon X5492 (Harpertown, 4C, 3.40GHz)",
+      "score": 2300.0,
+      "est": true,
+      "row": "Xeon Core (2006–2008)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon X5460 (Harpertown, 4C, 3.16GHz)",
+      "score": 2150.0,
+      "est": true,
+      "row": "Xeon Core (2006–2008)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5520 (Nehalem-EP, 4C/8T, 2.26GHz)",
+      "score": 2100.0,
+      "est": true,
+      "row": "Xeon Nehalem/Westmere (2009–2011)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon X5355 (Clovertown, 4C, 2.66GHz)",
+      "score": 1750.0,
+      "est": true,
+      "row": "Xeon Core (2006–2008)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2603 (Sandy-EP, 4C/4T, 1.80GHz)",
+      "score": 1550.0,
+      "est": true,
+      "row": "Sandy/Ivy Bridge-EP (2012–2013)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon 5160 (Woodcrest, 2C, 3.0GHz)",
+      "score": 980.0,
+      "est": true,
+      "row": "Xeon Core (2006–2008)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon 5080 (Dempsey, 2C/4T, 3.73GHz)",
+      "score": 780.0,
+      "est": true,
+      "row": "Xeon NetBurst (2002–2005)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon 3.8 (Irwindale, 2MB L2)",
+      "score": 540.0,
+      "est": true,
+      "row": "Xeon NetBurst (2002–2005)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon 3.6 (Nocona, 1MB L2, EM64T)",
+      "score": 500.0,
+      "est": true,
+      "row": "Xeon NetBurst (2002–2005)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon 3.06 (Prestonia, HT)",
+      "score": 420.0,
+      "est": true,
+      "row": "Xeon NetBurst (2002–2005)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon 2.8 (Prestonia, 512KB L2)",
+      "score": 390.0,
+      "est": true,
+      "row": "Xeon NetBurst (2002–2005)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Pentium III Xeon 900 (Cascades, 2MB L2)",
+      "score": 70.0,
+      "est": true,
+      "row": "Pentium III Xeon (2000)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Pentium III Xeon 700 (Cascades, 2MB L2)",
+      "score": 55.0,
+      "est": true,
+      "row": "Pentium III Xeon (2000)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "服务器 CPU"
+    }
+  ]
+}

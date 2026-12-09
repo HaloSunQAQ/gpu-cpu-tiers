@@ -1,0 +1,196 @@
+{
+  "sheet": "桌面GPU·国产",
+  "part": 1,
+  "entries": [
+    {
+      "name": "砺算 LX 7G100",
+      "score": 7582.0,
+      "est": false,
+      "row": "2026 · 1 张",
+      "col": "主流 4000–8000",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "摩尔线程 MTT S80",
+      "score": 3452.0,
+      "est": false,
+      "row": "2022 · 3 张",
+      "col": "入门 <4000",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "摩尔线程 MTT S70",
+      "score": 3011.0,
+      "est": true,
+      "row": "2023 · 3 张",
+      "col": "入门 <4000",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "摩尔线程 MTT S5000",
+      "score": null,
+      "est": false,
+      "row": "2025 · 2 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "景嘉微 JM11 系列",
+      "score": null,
+      "est": false,
+      "row": "2025 · 2 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "摩尔线程 MTT X300",
+      "score": null,
+      "est": false,
+      "row": "2024 · 1 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "摩尔线程 MTT S30",
+      "score": null,
+      "est": false,
+      "row": "2023 · 3 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "摩尔线程 MTT S4000",
+      "score": null,
+      "est": false,
+      "row": "2023 · 3 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "格兰菲 Arise 1020",
+      "score": null,
+      "est": false,
+      "row": "2022 · 3 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "芯动 风华 2 号",
+      "score": null,
+      "est": false,
+      "row": "2022 · 3 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "景嘉微 JH920",
+      "score": null,
+      "est": false,
+      "row": "2021 · 5 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "景嘉微 JH920M",
+      "score": null,
+      "est": false,
+      "row": "2021 · 5 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "景嘉微 JM9231",
+      "score": null,
+      "est": false,
+      "row": "2021 · 5 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "景嘉微 JM9271",
+      "score": null,
+      "est": false,
+      "row": "2021 · 5 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "芯动 风华 1 号",
+      "score": null,
+      "est": false,
+      "row": "2021 · 5 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "天数智芯 BI-V100",
+      "score": null,
+      "est": false,
+      "row": "2021 · 5 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "兆芯 C960 核显",
+      "score": null,
+      "est": false,
+      "row": "2019 · 1 张",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "摩尔线程 MTT S60",
+      "score": null,
+      "est": false,
+      "row": "年份未公开",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "摩尔线程 MTT S90（传闻）",
+      "score": null,
+      "est": false,
+      "row": "年份未公开",
+      "col": "无 Time Spy 成绩",
+      "tier": null,
+      "variants": [],
+      "platform": "桌面显卡"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "sheet": "专业显卡·AMD",
+  "part": 2,
+  "entries": [
+    {
+      "name": "FirePro W7000",
+      "score": 1850.0,
+      "est": true,
+      "row": "FirePro (2010–2013)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro V9800",
+      "score": 1700.0,
+      "est": true,
+      "row": "FirePro (2010–2013)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro WX 4100",
+      "score": 1600.0,
+      "est": true,
+      "row": "Polaris",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro V8800",
+      "score": 1600.0,
+      "est": true,
+      "row": "FirePro (2010–2013)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro WX 3200",
+      "score": 1450.0,
+      "est": true,
+      "row": "Polaris",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro V8700",
+      "score": 1400.0,
+      "est": true,
+      "row": "FireGL/FirePro (2006–2009)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro W5100",
+      "score": 1250.0,
+      "est": true,
+      "row": "FirePro (2014–2015)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro W5000",
+      "score": 1250.0,
+      "est": true,
+      "row": "FirePro (2010–2013)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro WX 3100",
+      "score": 1200.0,
+      "est": true,
+      "row": "Polaris",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Radeon Pro WX 2100",
+      "score": 1000.0,
+      "est": true,
+      "row": "Polaris",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro V5800",
+      "score": 950.0,
+      "est": true,
+      "row": "FirePro (2010–2013)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro W4100",
+      "score": 630.0,
+      "est": true,
+      "row": "FirePro (2014–2015)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro V5700",
+      "score": 630.0,
+      "est": true,
+      "row": "FireGL/FirePro (2006–2009)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FireGL V7600",
+      "score": 620.0,
+      "est": true,
+      "row": "FireGL/FirePro (2006–2009)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro W2100",
+      "score": 260.0,
+      "est": true,
+      "row": "FirePro (2014–2015)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FirePro V3700",
+      "score": 200.0,
+      "est": true,
+      "row": "FireGL/FirePro (2006–2009)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FireGL V7350",
+      "score": 130.0,
+      "est": true,
+      "row": "FireGL/FirePro (2006–2009)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FireGL X3-256",
+      "score": 120.0,
+      "est": true,
+      "row": "FireGL (2000–2005)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FireGL X1",
+      "score": 70.0,
+      "est": true,
+      "row": "FireGL (2000–2005)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "FireGL 8700",
+      "score": 7.0,
+      "est": true,
+      "row": "FireGL (2000–2005)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    }
+  ]
+}

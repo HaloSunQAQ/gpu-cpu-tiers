@@ -1,0 +1,51 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/桌面CPU-Intel-06.json",
+  "sheet": "桌面CPU·Intel",
+  "checked": 17,
+  "findings": [
+    {
+      "name": "Core 2 Duo E8400",
+      "field": "row",
+      "current": "2006 · Core 2 Duo",
+      "suggested": "2008–2009 段（新增 Wolfdale/Penryn 双核行，或把 2008–2009 行扩为 “Core 2 (Wolfdale) / Core i7 (Nehalem)”）",
+      "severity": "medium",
+      "source": "https://www.techpowerup.com/cpu-specs/core-2-duo-e8400.c467",
+      "note": "E8400 是 45nm Wolfdale（6MB L2 / 1333MHz FSB，65W），2008-01-20 上市，属 Penryn 一代；本行 sub 明写 “Intel Conroe”（65nm、2006-07）。ARK 条目同样标 代号 Wolfdale、发行日期 Q1'08：https://ark.intel.com/content/www/cn/zh/ark/products/33910/intel-core2-duo-processor-e8400-6m-cache-3-00-ghz-1333-mhz-fsb.html 。同一错误连带 batch 05 的 Core 2 Duo E8600（3.33GHz Wolfdale，2008-08），两者应一起挪到 2008 段；本行其余 X6800（2006-07，Conroe XE）、E6700（2006-07，Conroe）年份正确。另：本条 score 366 未改——Cinebench R23 于 2020 年才发布，Core 2 时代无公开实测（CPU-Monkey/cpu-compare 的 E8400 条目只有 Geekbench 5 473/841 与 PassMark 1129，无 R23 数据；gadgetversus 的 R23 854 属推算值，与 fpsbench 的 6,107 自相矛盾），按“无源不判分”处理。"
+    },
+    {
+      "name": "Pentium D 945",
+      "field": "row",
+      "current": "2004–2005 · Pentium 4",
+      "suggested": "2006 段（新增 “2006 · Pentium D (Presler)” 行，或把本行标签扩为 2004–2006）",
+      "severity": "low",
+      "source": "https://www.techpowerup.com/cpu-specs/pentium-d-945.c1106",
+      "note": "Pentium D 945 是 Presler（65nm，3.4GHz，2×2MB L2，95W），2006-07-23 上市；ARK 标 代号 Presler / 推出日期 Q3'06：https://ark.intel.com/content/www/tw/zh/ark/products/27520/intel-pentium-d-processor-945-4m-cache-3-40-ghz-800-mhz-fsb.html 。同行的 Pentium D 840 是 90nm Smithfield、Q2'05（3.2GHz），确属 2004–2005，所以只是 9xx 这一条超出行年份区间。因为本行 sub 已含 “Pentium D”、家族口径不算错，故只给 low。"
+    },
+    {
+      "name": "Pentium D 945",
+      "field": "col",
+      "current": "5 系",
+      "suggested": "7 系",
+      "severity": "low",
+      "source": "https://ark.intel.com/content/www/tw/zh/ark/products/27520/intel-pentium-d-processor-945-4m-cache-3-40-ghz-800-mhz-fsb.html",
+      "note": "同一行内 5 系放 337 分、7 系放 328 分（Pentium D 840），与本表脚注“列自左向右由强而弱”相反；且 D 945（Presler 3.4GHz，2006-07）在型号编号、频率、年份上都高于/新于 D 840（Smithfield 3.2GHz，2005-05，https://ark.intel.com/content/www/tw/zh/ark/products/27514/intel-pentium-d-processor-840-2m-cache-3-20-ghz-800-mhz-fsb.html ），同列不同档的分法解释不了分数倒挂。若列原意是“价格档位（$163 主流 vs $241 高端）”则本条可不动，但那样两列就不再是可比的强弱刻度。分数本身（337/328）与实机对比一致，不建议改；只调列或把 D 840 一并降到 5 系。"
+    }
+  ],
+  "unverifiable": [
+    "Core 2 Extreme X6800",
+    "Core 2 Duo E6700",
+    "Pentium D 840",
+    "Pentium 4 3.8",
+    "Pentium 4 EE 3.73",
+    "Pentium 4 3.0E",
+    "Pentium 4 3.06",
+    "Celeron D 335",
+    "Pentium 4 2.53",
+    "Pentium 4 2.0",
+    "Celeron 2.0",
+    "Pentium III 1133",
+    "Pentium III 1000EB",
+    "Celeron 1000A",
+    "Celeron 733"
+  ]
+}

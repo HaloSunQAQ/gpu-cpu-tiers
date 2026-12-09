@@ -1,0 +1,156 @@
+{
+  "sheet": "手机SoC·紫光展锐",
+  "part": 1,
+  "entries": [
+    {
+      "name": "展锐 T9100",
+      "score": 2328.0,
+      "est": true,
+      "row": "2025 · 3 颗",
+      "col": "T9 / T8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T820",
+      "score": 2272.0,
+      "est": true,
+      "row": "2022 · 2 颗",
+      "col": "T9 / T8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T760",
+      "score": 2202.0,
+      "est": true,
+      "row": "2021 · 4 颗",
+      "col": "T7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T9300",
+      "score": 2033.0,
+      "est": true,
+      "row": "2025 · 3 颗",
+      "col": "T9 / T8 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T8300",
+      "score": 1969.0,
+      "est": true,
+      "row": "2025 · 3 颗",
+      "col": "T9 / T8 系 （旗舰）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T765",
+      "score": 1874.0,
+      "est": true,
+      "row": "2024 · 3 颗",
+      "col": "T7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T620",
+      "score": 1464.0,
+      "est": true,
+      "row": "2024 · 3 颗",
+      "col": "T6 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T612",
+      "score": 1435.0,
+      "est": true,
+      "row": "2022 · 2 颗",
+      "col": "T6 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T616",
+      "score": 1416.0,
+      "est": true,
+      "row": "2021 · 4 颗",
+      "col": "T6 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T618",
+      "score": 1348.0,
+      "est": true,
+      "row": "2019 · 2 颗",
+      "col": "T6 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T615",
+      "score": 1317.0,
+      "est": true,
+      "row": "2024 · 3 颗",
+      "col": "T6 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T606",
+      "score": 1268.0,
+      "est": true,
+      "row": "2021 · 4 颗",
+      "col": "T6 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T700",
+      "score": 1245.0,
+      "est": true,
+      "row": "2021 · 4 颗",
+      "col": "T7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 T610",
+      "score": 1240.0,
+      "est": true,
+      "row": "2019 · 2 颗",
+      "col": "T6 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "展锐 SC9863A",
+      "score": 804.0,
+      "est": true,
+      "row": "2018 · 1 颗",
+      "col": "SC 系 （其他）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

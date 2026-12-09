@@ -1,0 +1,16 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/专业显卡-NVIDIA-03.json",
+  "sheet": "专业显卡·NVIDIA",
+  "checked": 8,
+  "findings": [],
+  "unverifiable": [
+    "Quadro K600",
+    "NVS 510",
+    "Quadro 400",
+    "Quadro FX 4500",
+    "Quadro FX 380",
+    "Quadro FX 1400",
+    "Quadro4 900 XGL",
+    "Quadro2 Pro"
+  ]
+}

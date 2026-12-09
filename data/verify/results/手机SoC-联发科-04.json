@@ -1,0 +1,22 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-联发科-04.json",
+  "sheet": "手机SoC·联发科",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "曦力 G50",
+      "field": "row",
+      "current": "2025 · 10 颗",
+      "suggested": "2024 · 14 颗",
+      "severity": "medium",
+      "source": "https://www.gadgets360.com/mobiles/news/tecno-pop-9-4g-price-india-launch-sale-date-availability-specifications-features-7079429",
+      "note": "代际行错一年。TECNO Pop 9 4G 于 2024-11-22 在印度发布，是该芯片首发机型（同期 fonearena/smartprix 报道一致），故 Helio G50 的发布不可能晚于 2024 年 11 月；cputronic 记为 2024-10（MT6765V）、gadgetversus 记为 2024 Q4，两家独立数据库均为 2024。NanoReview 标的 2025-02-10 更像其入库/补录日期，不构成 2025 年发布的证据。建议改挂 2024 行（若按行内“颗数”统计，则 2024 行 14→15、2025 行 10→9，具体以表格实际计数为准）。分数本身无误：NanoReview GB6 多核 889×0.95=844.6≈当前 845（来源类型：跑分聚合站；极客湾 SOCPK 仅提供能效曲线图、无可提取数值表）。"
+    }
+  ],
+  "unverifiable": [
+    "天玑 810",
+    "曦力 G81",
+    "曦力 G91",
+    "曦力 P35"
+  ]
+}

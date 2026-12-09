@@ -1,0 +1,46 @@
+{
+  "sheet": "手机SoC·联发科",
+  "part": 5,
+  "entries": [
+    {
+      "name": "曦力 G36",
+      "score": 742.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 P60",
+      "score": 740.0,
+      "est": true,
+      "row": "2018 · 6 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 P70",
+      "score": 740.0,
+      "est": true,
+      "row": "2018 · 6 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "MT6737",
+      "score": 564.0,
+      "est": true,
+      "row": "2016 · 1 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "data/verify/移动GPU-NVIDIA-03.json",
+  "sheet": "移动GPU·NVIDIA",
+  "checked": 16,
+  "findings": [
+    {
+      "name": "GeForce Go 7600",
+      "field": "score",
+      "current": 44,
+      "suggested": 34,
+      "severity": "high",
+      "source": "https://www.notebookcheck.pl/NVIDIA-GeForce-Go-7600.46111.0.html ; https://www.notebookcheck.net/GeForce-8600M-GT-vs-HD-Graphics-405-Braswell-vs-GeForce-8600M-GT-SLI_81_7348_510.247598.0.html ; https://www.notebookcheck.net/NVIDIA-GeForce-Go-7600.2144.0.html",
+      "note": "Notebookcheck 3DMark06 1280x1024 中位值：Go 7600 = 1900，GeForce 8600M GT = 3174，8600M GT 快约 67%；本表却给 8600M GT 43、Go 7600 44，顺序相反。Notebookcheck 对两卡的定性也一致：8600M GT 性能介于 7600 GT 与 7900 GS 之间，而 Go 7600 只有 8 条像素管线（桌面 7600 为 12 条），明显弱于 7600 GT。取最保守区间（8600M GT 最低 2671 / Go 7600 最高 2366，仍快 13%）推算 Go 7600 应 ≤38 分，按中位值推算约 26 分，故取 34（区间 26–38）。(44-34)/34 ≈ 29%。"
+    },
+    {
+      "name": "GT 445M",
+      "field": "col",
+      "current": "30 · GT",
+      "suggested": "50",
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/GeForce-GT-445M-vs-UHD-Graphics-605_1945_8270.247598.0.html ; https://www.notebookcheck.net/GeForce-GT-555M-vs-GeForce-GT-550M-vs-GeForce-GT-540M_2055_2060_2054.247598.0.html",
+      "note": "3DMark 11 Performance GPU 实测中位值：GT 445M 1148、GT 555M 1146、GT 550M 973.5、GT 540M 888。GT 445M 与 GT 555M 实测持平（差 0.2%），仅比 GT 550M 高 18%；而表中 GT 555M(193)/GT 550M(170) 都在「50」列，187 分的 GT 445M 却被放进更弱的「30 · GT」列，且分数反超 170 分的 GT 550M，与「列 = 档位、自左向右由强到弱」冲突。分数 187 与 3DMark 11 实测吻合，只需改列，无需改分。"
+    },
+    {
+      "name": "GeForce 8800M GTX",
+      "field": "row",
+      "current": "GeForce 9M / GTX 200M (Tesla)",
+      "suggested": "GeForce 8M 高端 (2007)",
+      "severity": "low",
+      "source": "https://cdrinfo.com/d7/content/nvidia-geforce-8800m-gtx-gpu-comes-notebooks ; https://www.digitimes.com/photogallery/showphoto.asp?ID=2629",
+      "note": "8800M GTX 是 2007-11-19 发布的 GeForce 8M 系列最上位（G92，96 SP @500/1250 MHz、256-bit GDDR3），既不属于 9M 也不属于 GTX 200M。桌面表已分设「GeForce 8 (Tesla G80)」与「GeForce 9 / GTX 200 (Tesla)」两行，移动表把 2007 年的 8M 旗舰塞进「GeForce 9M / GTX 200M」行，同列还与 9800M GTX（2008）、GTX 280M（2009）混装，代际不平行；建议拆出 GeForce 8M 高端行（或把行名扩为 GeForce 8M/9M/GTX 200M）。另注：本表标题仍写「2008–2026」，与新增的 2001–2006 行不符。"
+    }
+  ],
+  "unverifiable": [
+    "GeForce GTX 280M",
+    "GeForce GTX 260M",
+    "GeForce 9800M GTX",
+    "GeForce Go 7950 GTX",
+    "GeForce Go 7900 GTX",
+    "GeForce Go 6800 Ultra",
+    "GeForce4 4200 Go",
+    "GeForce FX Go 5700"
+  ]
+}

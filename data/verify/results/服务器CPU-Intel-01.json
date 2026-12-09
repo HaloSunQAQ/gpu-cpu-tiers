@@ -1,0 +1,49 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/服务器CPU-Intel-01.json",
+  "sheet": "服务器CPU·Intel",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "Xeon Platinum 8173M",
+      "field": "score",
+      "current": 46739.0,
+      "suggested": 26000.0,
+      "severity": "high",
+      "source": "https://cpubenchmark.magex.hu/cpu.php?cpu=Intel+Xeon+Platinum+8173M+%40+2.00GHz&cpuCount=2&id=3182",
+      "note": "46739 明显是“双路”口径被当成了单颗：PassMark 数据库里 [Dual CPU] 8173M 的多线程分为 46,389（本表 46739 与之仅差 0.75%），而单颗 8173M 的 PassMark 仅 28,025（cpubenchmark 主表 https://www.cpubenchmark.net/cpu-list/CPU_mega_page.html ；镜像 https://cpu.bmcx.com/2582__cpu/ 同为 27,377–28,025）。无论按本表主口径 Cinebench R23（相邻 Skylake-SP 表中 8180=29,800、6148=20,500，canonical 单颗 R23 多核约 2.6–3.0 万）还是按 PassMark 口径，单颗 8173M 都不可能到 4.6 万。硬件层面也不支持：8173M 是 OEM SKU，28C/56T、2.0GHz/3.5GHz、165W、38.5MB L3（https://gadgetversus.com/processor/amd-ryzen-3-3000-vs-intel-xeon-platinum-8173m/ 规格行：28 核 56 线程 2.0/3.5GHz 165W），而同为 28C 的 8180 是 2.5GHz/3.8GHz、205W，8173M 全核频率必然更低，R23 多核只能低于 8180 的 29,800。按 2.3/2.7 的全核频率比折算约 25,000–27,000，建议取 26,000。"
+    },
+    {
+      "name": "Xeon Platinum 8380",
+      "field": "score",
+      "current": 45000.0,
+      "suggested": 40200.0,
+      "severity": "high",
+      "source": "https://gadgetversus.com/processor/intel-core-i5-4200m-vs-intel-xeon-platinum-8380/",
+      "note": "单颗 8380 的 Cinebench R23 多核公开值约 40,223（同页 single-thread 926；多核 40,223），当前 45,000 高出 11.9%。第二个来源互相印证：guru3d 记录双路 8380 的 R23 多核为 74,630（https://www.guru3d.com/story/amd-epyc-7763-cpus-break-cinebench-world-record-and-crush-intel-xeon-in-performance ，中文同源报道 https://m.expreview.com/exp_new/exp4_search.php?action=search&category=all&keyword=EPYC+7763 ；gadgetversus 双路条目同为 74,6xx：https://gadgetversus.com/processor/intel-core-ultra-7-165h-vs-dual-intel-xeon-platinum-8380/ ），74,630/1.855≈40,232，与单路值吻合。更关键的是本表自身的折算系数：同样来自 StorageReview 的双路数据的 8592+（110,498/1.855≈59,566 vs 表内 58,000，-2.6%）和 6430（69,663/1.855≈37,554 vs 表内 36,700，-2.3%）都成立，唯独 8380 偏离 +11.9%，属同一套方法下的孤立异常。建议 40,200。"
+    },
+    {
+      "name": "Xeon Platinum 8173M",
+      "field": "col",
+      "current": "高端",
+      "suggested": "主流",
+      "severity": "medium",
+      "source": "https://gadgetversus.com/processor/amd-ryzen-3-3000-vs-intel-xeon-platinum-8173m/",
+      "note": "档位列应与分数带一致：本表 tier6/高端 实际落在 ≥45,000（8592+ 58,000、8490H 55,000、8480+ 52,000、8380 45,000），tier5/主流 落在 29,000–31,000（8280 30,600、8180 29,800、6148 20,500）。8173M 是 8180 的低频 OEM 版（2.0GHz/3.5GHz、165W vs 2.5GHz/3.8GHz、205W，同为 28C/38.5MB，规格见上引 gadgetversus 行），单颗 R23 多核应低于 8180 的 29,800，因此只能进 tier5/主流，被放进 tier6/高端 与同表 8180/8280 的分档直接冲突。只要按上一条把 score 改到 ≈26,000，本列必须同步改为“主流”（tier 6→5）。"
+    }
+  ],
+  "unverifiable": [
+    "Xeon Platinum 8490H",
+    "Xeon Platinum 8480+",
+    "Xeon Gold 6338",
+    "Xeon Platinum 8280",
+    "Xeon Platinum 8180",
+    "Xeon Gold 6148",
+    "Xeon E5-2699 v3",
+    "Xeon E5-2680 v4",
+    "Xeon E5-2690",
+    "Xeon E5-1660 v3",
+    "Xeon E5-2686 v3",
+    "Xeon E5-2697 v2 (Ivy-EP, 12C/24T, 2.70GHz)",
+    "Xeon E5-2680 v2 (Ivy-EP, 10C/20T, 2.80GHz)"
+  ]
+}

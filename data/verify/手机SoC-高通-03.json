@@ -1,0 +1,206 @@
+{
+  "sheet": "手机SoC·高通",
+  "part": 3,
+  "entries": [
+    {
+      "name": "骁龙 695",
+      "score": 2042.0,
+      "est": true,
+      "row": "2021 · 12 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 4 Gen 1",
+      "score": 1983.0,
+      "est": true,
+      "row": "2022 · 6 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 4s Gen 2",
+      "score": 1804.0,
+      "est": true,
+      "row": "2024 · 7 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 690",
+      "score": 1802.0,
+      "est": true,
+      "row": "2020 · 9 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 750G",
+      "score": 1788.0,
+      "est": true,
+      "row": "2020 · 9 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 730",
+      "score": 1744.0,
+      "est": true,
+      "row": "2019 · 7 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 765G",
+      "score": 1744.0,
+      "est": true,
+      "row": "2019 · 7 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 732G",
+      "score": 1728.0,
+      "est": true,
+      "row": "2020 · 9 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 480 Plus",
+      "score": 1725.0,
+      "est": true,
+      "row": "2021 · 12 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 730G",
+      "score": 1719.0,
+      "est": true,
+      "row": "2019 · 7 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 720G",
+      "score": 1674.0,
+      "est": true,
+      "row": "2020 · 9 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 675",
+      "score": 1610.0,
+      "est": true,
+      "row": "2018 · 7 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 480",
+      "score": 1517.0,
+      "est": true,
+      "row": "2021 · 12 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 678",
+      "score": 1498.0,
+      "est": true,
+      "row": "2020 · 9 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 6s 4G Gen 2",
+      "score": 1480.0,
+      "est": true,
+      "row": "2025 · 9 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 680",
+      "score": 1381.0,
+      "est": true,
+      "row": "2021 · 12 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 835",
+      "score": 1379.0,
+      "est": true,
+      "row": "2017 · 4 颗",
+      "col": "骁龙 8 系 （旗舰）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 712",
+      "score": 1364.0,
+      "est": true,
+      "row": "2019 · 7 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 685",
+      "score": 1326.0,
+      "est": true,
+      "row": "2023 · 6 颗",
+      "col": "6 系 / 4 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "骁龙 710",
+      "score": 1254.0,
+      "est": true,
+      "row": "2018 · 7 颗",
+      "col": "骁龙 7 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

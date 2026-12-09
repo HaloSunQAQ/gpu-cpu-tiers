@@ -1,0 +1,70 @@
+{
+  "sheet": "桌面GPU·Intel",
+  "part": 1,
+  "entries": [
+    {
+      "name": "Arc B580",
+      "score": 14701.0,
+      "est": false,
+      "row": "Battlemage (BMG-G21)",
+      "col": "旗舰 70 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "Arc A770",
+      "score": 13560.0,
+      "est": false,
+      "row": "Alchemist (DG2)",
+      "col": "旗舰 70 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "Arc B570",
+      "score": 12600.0,
+      "est": false,
+      "row": "Battlemage (BMG-G21)",
+      "col": "主流 50 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "Arc A580",
+      "score": 10855.0,
+      "est": false,
+      "row": "Alchemist (DG2)",
+      "col": "主流 50 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "Arc A750",
+          "score": 12453.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "Arc A310",
+      "score": 3061.0,
+      "est": false,
+      "row": "Alchemist (DG2)",
+      "col": "入门 30 系",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "Arc A380",
+          "score": 4235.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    }
+  ]
+}

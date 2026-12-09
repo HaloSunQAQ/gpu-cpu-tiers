@@ -1,0 +1,17 @@
+{
+  "file": "data/verify/手机SoC-小米-01.json",
+  "sheet": "手机SoC·小米",
+  "checked": 2,
+  "findings": [
+    {
+      "name": "玄戒 O3",
+      "field": "score",
+      "current": 13502,
+      "suggested": 14263,
+      "severity": "medium",
+      "source": "https://www.socpk.com/geekbench-6 ; https://www.kocpc.com.tw/archives/666405 ; https://en.kocpc.com.tw/archives/24759 ; https://nanoreview.net/en/soc/xiaomi-xring-o3",
+      "note": "本项目口径是「极客湾 GB6 多核 × 0.95」，而本行当前 13502 = NanoReview 快照 14213 × 0.95，未用首选源极客湾。极客湾（Geekerwan）开发板实测 GB6 多核峰值 15,014 分（约 20W，见 SOCPK 能效曲线 gb6_multi_peak），×0.95 = 14,263；小米官方 Geekbench 6.5 多核 15,221、NanoReview 现页已更新为 15,219（×0.95 = 14,458），小白测评工程机 15,096。当前值偏低 5.6%–7.1%。另注意与同表玄戒 O1 的取数基准不一致：O1 用的是极客湾台架峰值（9,671，零售机均值仅 8,431），O3 却用了低于台架峰值的汇总值，两行不在同一基准上。零售机复测（2026-10，LPDDR6 版）GB6 多核峰值 14,481、Xiaomi Pad 9 Pro Max 零售机 14,350（×0.95 ≈ 13,633–13,757），即当前 13,502 处在「零售机最保守」一端，改到 14,263 才与 O1 的台架口径自洽。"
+    }
+  ],
+  "unverifiable": []
+}

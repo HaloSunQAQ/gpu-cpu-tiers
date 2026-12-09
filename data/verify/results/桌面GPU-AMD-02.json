@@ -1,0 +1,39 @@
+{
+  "file": "data/verify/桌面GPU-AMD-02.json",
+  "sheet": "桌面GPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "HD 7990",
+      "field": "score",
+      "current": 2246,
+      "suggested": 3900,
+      "severity": "medium",
+      "source": "https://www.cpudb.cc/compare/amd-radeon-hd-7990-vs-amd-radeon-r9-390",
+      "note": "Malta 双芯（2×HD 7970 GHz）旗舰。chipdb/topcpu/pcpartdb 均给 2,210–2,246，与单芯 HD 7970(2,310)、R9 280X(2,348) 持平甚至更低，说明 Time Spy 下 CrossFire 实际未生效（UL 官方论坛亦承认未验证过该卡的多芯路径）；cpudb 双芯口径约 3,964。天梯里双芯旗舰排在同芯单卡之下不合理，建议按约 3,900 估算，或保留原值但在图中明确标注“CF 未生效”。"
+    },
+    {
+      "name": "RX 590",
+      "field": "row",
+      "current": "2016–2017 · Polaris",
+      "suggested": "2016–2018 · Polaris",
+      "severity": "low",
+      "source": "http://www.geeks3d.com/20181115/amd-radeon-rx-590-launched-the-return-of-polaris/",
+      "note": "RX 590（Polaris 30）2018-11-15 上市，落在本行年份跨度 2016–2017 之外；同格变体 RX 590 GME 更晚（2020 年中国特供）。架构归行 Polaris 没错，建议把行标签年份延到 2018，或单列一行。分数 4,775 与实测 4,759 一致，无需改动。"
+    },
+    {
+      "name": "RX 5300",
+      "field": "row",
+      "current": "2019 · RDNA 1",
+      "suggested": "2019–2020 · RDNA 1",
+      "severity": "low",
+      "source": "https://www.techpowerup.com/gpu-specs/radeon-rx-5300-oem.c3584",
+      "note": "RX 5300（OEM，Navi 14）2020-05-28 发布（Wikipedia 记 2020-08-28 OEM 上架），不在本行 2019 年内。RDNA 1 架构与 500·400 档位均正确，只需扩年份或单列；分数 3,653 与榜单值一致。"
+    }
+  ],
+  "unverifiable": [
+    "RX 560 XT",
+    "RX 590 GME",
+    "HD 7870 XT"
+  ]
+}

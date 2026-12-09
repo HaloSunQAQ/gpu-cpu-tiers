@@ -1,0 +1,61 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/移动CPU-Intel-02.json",
+  "sheet": "移动CPU·Intel",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "Ultra 9 386H",
+      "field": "score",
+      "current": 17506.0,
+      "suggested": 20841.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/Core-Ultra-9-386H-is-barely-any-faster-than-the-Core-Ultra-9-285H-in-first-benchmark-tests.1284894.0.html",
+      "note": "Notebookcheck 实测（2026-04，Lenovo Pro 9 16IPH11）Cinebench R23 多核 20841 分，仅比 Ultra 9 285H 的 20191 高约 3%；表中 17506 偏低约 16%。est=false 的 2026 新平台，属实际测数据区段。"
+    },
+    {
+      "name": "Ultra 5 135U",
+      "field": "variant",
+      "current": "H（Ultra 5 135H）= 13888",
+      "suggested": "H（Ultra 5 135H）≈ 11876",
+      "severity": "high",
+      "source": "https://www.notebookcheck-tr.com/Intel-Intel-Meteor-Lake-H-Ultra-5-135H-Notebook-Processor.783485.0.html",
+      "note": "Notebookcheck 135H 的 R23 多核 min 10951 / avg 11876 / median 11875.5 / max 12800（n>20），表中 13888 高出约 17%。同相对比：表中 Ultra 7 155H = 15052，与 Notebookcheck 的 15028 完全吻合，说明是 135H 一项偏高而非系列整体偏低。"
+    },
+    {
+      "name": "i5-13450HX",
+      "field": "score",
+      "current": 14791.0,
+      "suggested": 16797.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck-ru.com/Intel-i5-13450HX.846492.0.html",
+      "note": "Notebookcheck 的 R23 多核 min 16575 / avg 16869 / median 16797 / max 17234，表中 14791 低于其最小值约 11%。55W HX 件应明显高于 i5-13500H（实测 14081），当前数值仅与 13500H 持平。"
+    },
+    {
+      "name": "Core 7 250H",
+      "field": "row",
+      "current": "2025–2026 · Ultra 200 Plus / Ultra 300",
+      "suggested": "2025 · Core 200H（Raptor Lake Refresh）",
+      "severity": "medium",
+      "source": "https://www.notebookcheck-ru.com/Intel-Core-7-240H.942184.0.html",
+      "note": "Core 7 250H 属 Core 200H 系列，是 Raptor Lake-H（Alder Lake 血脉）的改名版，14C/20T、L3 24MB、45W，2024 年底/2025 年初发布，与 Ultra 200/300 是不同产品线；归入“Ultra 200 Plus / Ultra 300”行错误。TechPowerUp 数据库同样标注 Raptor Lake-H、Dec 2024。"
+    },
+    {
+      "name": "Core 7 240H",
+      "field": "row",
+      "current": "2025–2026 · Ultra 200 Plus / Ultra 300",
+      "suggested": "2025 · Core 200H（Raptor Lake Refresh）",
+      "severity": "medium",
+      "source": "https://www.notebookcheck-ru.com/Intel-Core-7-240H.942184.0.html",
+      "note": "同 Core 7 250H：Core 7 240H 为 Raptor Lake-H 改名版（6P+4E，10C/16T，L3 24MB，45W，2024 年底发布），不是 Ultra 200 Plus / Ultra 300 架构。"
+    }
+  ],
+  "unverifiable": [
+    "Ultra 5 235U（Arrow Lake-U；Notebookcheck 仅有 GB6/GB7 数据，未收录 Cinebench R23 多核，无法核对 11331）",
+    "Ultra 5 235U · H（Ultra 5 235H；无 R23 多核实测源）",
+    "Ultra 5 235U · HX（Ultra 5 235HX；无 R23 多核实测源）",
+    "Core 7 240H（无可用 Cinebench R23 多核实测源）",
+    "Ultra 5 336H（Panther Lake-H，2026-01 上市，缺可靠 R23 多核数据）",
+    "i5-14450HX（来源分散：Notebookcheck 单样本 13881 vs 汇总站 24234，无法定论，表中 16374 落在两者之间）",
+    "i7-12800HX（变体 X；Notebookcheck/fpsbench 均给 22456，与同表 i7-13700HX 20227 的排序相冲突，判为源数据不可靠，不判错）"
+  ]
+}

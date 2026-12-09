@@ -1,0 +1,247 @@
+{
+  "sheet": "移动GPU·AMD",
+  "part": 1,
+  "entries": [
+    {
+      "name": "RX 7900M",
+      "score": 18218.0,
+      "est": false,
+      "row": "2023–2024 · RDNA 3 移动版",
+      "col": "900",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 7800M",
+      "score": 13420.0,
+      "est": false,
+      "row": "2023–2024 · RDNA 3 移动版",
+      "col": "800",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 6800S",
+      "score": 8796.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2 移动版",
+      "col": "800",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "M",
+          "score": 11498.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 6850M XT",
+      "score": 10829.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2 移动版",
+      "col": "800",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 7700S",
+      "score": 10341.0,
+      "est": false,
+      "row": "2023–2024 · RDNA 3 移动版",
+      "col": "700",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 6700S",
+      "score": 7826.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2 移动版",
+      "col": "700",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "M",
+          "score": 9493.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 6650M",
+      "score": 8306.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2 移动版",
+      "col": "600",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "XT",
+          "score": 9244.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 7600M",
+      "score": 8745.0,
+      "est": false,
+      "row": "2023–2024 · RDNA 3 移动版",
+      "col": "600",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "XT",
+          "score": 8828.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "S",
+          "score": 9155.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 6600S",
+      "score": 7700.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2 移动版",
+      "col": "600",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "M",
+          "score": 8030.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 5600M",
+      "score": 6045.0,
+      "est": false,
+      "row": "2019 · RDNA 1 移动版",
+      "col": "600",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 6550M",
+      "score": 4452.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2 移动版",
+      "col": "500 · 400",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 5500M",
+      "score": 4304.0,
+      "est": false,
+      "row": "2019 · RDNA 1 移动版",
+      "col": "500 · 400",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 6500M",
+      "score": 4124.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2 移动版",
+      "col": "500 · 400",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 5300M",
+      "score": 3653.0,
+      "est": false,
+      "row": "2019 · RDNA 1 移动版",
+      "col": "500 · 400",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 580",
+      "score": 3553.0,
+      "est": false,
+      "row": "2016–2017 · Polaris 移动版",
+      "col": "800",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 470",
+      "score": 3229.0,
+      "est": false,
+      "row": "2016–2017 · Polaris 移动版",
+      "col": "700",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX Vega M GH",
+      "score": 2907.0,
+      "est": false,
+      "row": "2018–2019 · Vega 移动版",
+      "col": "500 · 400",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX Vega M GL",
+      "score": 2104.0,
+      "est": false,
+      "row": "2018–2019 · Vega 移动版",
+      "col": "500 · 400",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RX 560X",
+      "score": 1847.0,
+      "est": false,
+      "row": "2016–2017 · Polaris 移动版",
+      "col": "600",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "HD 7970M",
+      "score": 1436.0,
+      "est": false,
+      "row": "2012–2014 · GCN 1.0/2.0 移动版",
+      "col": "900",
+      "tier": 1,
+      "variants": [],
+      "platform": "移动显卡"
+    }
+  ]
+}

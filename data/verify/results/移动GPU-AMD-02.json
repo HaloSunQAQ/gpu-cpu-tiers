@@ -1,0 +1,76 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/移动GPU-AMD-02.json",
+  "sheet": "移动GPU·AMD",
+  "part": 2,
+  "checked": 18,
+  "findings": [
+    {
+      "name": "HD 7850M",
+      "field": "score",
+      "current": 148.0,
+      "suggested": 600.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/Radeon-HD-7870M-vs-Radeon-HD-7850M_3072_3140.247532.0.html",
+      "note": "HD 7850M 与 HD 7870M 同为 Cape Verde / Heathrow、640 SP、40 TMU、128-bit GDDR5，唯一差别是核心 675 MHz vs 800 MHz（Notebookcheck 规格页原文：7850M 为 640 @ 0.68 GHz，7870M 为 640 @ 0.8 GHz）。Notebookcheck 实测 3DMark 11 Performance：7870M 3037 分、7850M 2760 分，比值 0.909；按本表 HD 7870M 的 707 折算，7850M 应约 640。PCPartDB（数据源 Notebookcheck）给出 HD 7850M 的 3DMark Time Spy Graphics 约 500–630（Fire Strike Standard Graphics ≈1600）。库内 148 只相当于 Mobility HD 3870(151) 的水平，比同芯片的 7870M 低 79%，与「同芯片 × 91% 频率」的硬件关系根本矛盾，属明显漏掉一位数/取错芯片，判 high。若采纳，列 700 恰好与其 600 分相符，无需改列。"
+    },
+    {
+      "name": "HD 7750M",
+      "field": "score",
+      "current": 309.0,
+      "suggested": 515.0,
+      "severity": "high",
+      "source": "https://pcpartdb.com/gpus/compare/amd-radeon-hd-7750m--vs--amd-radeon-610m/",
+      "note": "PCPartDB 引用 Notebookcheck 实测：Radeon HD 7750M（Chelsea/GCN 1.0，512 SP @575 MHz，128-bit GDDR5 4000 MHz，28 W，Q2 2012）= 3DMark Time Spy Graphics 515 / Time Spy Score 590 / Fire Strike Graphics 1653 / Cloud Gate Graphics 13981 / 3DMark 11 Performance 2382。库内 309 比该值低 40%，且低于同代 512 SP 但只配 DDR3 的 HD 7730M(408)——7750M 显存带宽 64 GB/s vs 7730M 28.8 GB/s，不该倒挂。交叉印证：7870M/7750M 的 3DM11 比值为 3037/2382=1.275，707/1.275≈554，也落在 500 上方。建议 515（并列 700 列）。"
+    },
+    {
+      "name": "RX 540",
+      "field": "score",
+      "current": 1014.0,
+      "suggested": 790.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/GeForce-GTX-1080-Mobile-vs-Radeon-RX-540-vs-GeForce-GTX-1050-Desktop_7376_7952_7583.247598.0.html",
+      "note": "型号/规格无误：RX 540 = Polaris 12、512 SP @1219 MHz、128-bit GDDR5 6000 MHz、2017-03-21 发布（Notebookcheck 规格页）。分数存疑：Notebookcheck 实测 3DMark Time Spy Graphics min 566 / median 787 / max 1008（Time Spy Score min 643 / median 869 / max 1095），库内 1014 高于中位数 29%、并略超最高单次样本(1008)，看起来是取了最好样本而非典型值；topcpu 同为 1014，疑为同源取max。若本表口径是「典型实测」，应取 ~790（median）至 ~870（TS Score 口径）；若有意保留峰值样本则 1014 可接受，故只判 medium、不判 high。行 2016–2017·Polaris 移动版 与 2017 年发布自洽。"
+    },
+    {
+      "name": "HD 7650M",
+      "field": "row",
+      "current": "2012–2014 · GCN 1.0/2.0 移动版",
+      "suggested": "HD 6000M (2010–2011) 段 / 或新增「HD 7000M · TeraScale 2 (2012)」行",
+      "severity": "medium",
+      "source": "https://laptopmedia.com/cn/video-card/amd-radeon-hd-7650m-1gb-ddr3/",
+      "note": "HD 7650M（Thames，2012 Q1）是 TeraScale 2 / VLIW5 架构、480 SP、24 TMU、128-bit DDR3、21 W，本质是 HD 6700M 系列的换名卡，不属于 GCN——把它放进「GCN 1.0/2.0 移动版」行属架构归属错误（同批 HD 7730M/7750M/7850M/7870M 才是 GCN 1.0 的 Cape Verde/Chelsea）。行名里同时写 GCN 1.0/2.0 也不覆盖 TeraScale 2。其 470 分无 Time Spy 实测可证，故该卡同时列入 unverifiable。"
+    }
+  ],
+  "unverifiable": [
+    "Radeon HD 6990M",
+    "Radeon HD 6970M",
+    "HD 7650M",
+    "HD 7730M",
+    "Mobility Radeon HD 5870",
+    "Mobility Radeon HD 4870",
+    "Mobility Radeon HD 3870",
+    "Mobility Radeon HD 2600 XT",
+    "Mobility Radeon X1800",
+    "Mobility Radeon X800",
+    "Mobility Radeon 9800",
+    "Mobility Radeon 9700",
+    "Mobility Radeon 9000",
+    "Mobility Radeon 7500"
+  ],
+  "verified_consistent": [
+    {
+      "name": "HD 7870M",
+      "field": "score",
+      "current": 707.0,
+      "source": "https://www.notebookcheck.net/AMD-Radeon-HD-7870M.81018.0.html",
+      "note": "707 与 topcpu 一致，Notebookcheck 未收录该卡的 Time Spy 数据（只有 3DM11 Performance 3037 / GPU 2702、Vantage 13065），无法直接对证。间接折算：以 HD 7750M（3DM11 2382 ↔ Time Spy Graphics 515）线性外推，7870M ≈ 657，与 707 相差 7.6%，落在 5–10% 的 medium 带内、尚可接受，故不报 finding。行「2012–2014 · GCN 1.0/2.0 移动版」（2012-04-24 发布，Cape Verde/Heathrow XT，640 SP @800 MHz）与列 800 均自洽。"
+    },
+    {
+      "name": "HD 7730M",
+      "field": "score",
+      "current": 408.0,
+      "source": "https://www.notebookcheck.net/Radeon-HD-7730M-vs-HD-Graphics-6000-vs-HD-Graphics-Skylake_2962_5943_6474.247598.0.html",
+      "note": "型号/行无误（Chelsea/GCN 1.0，512 SP 575–675 MHz，128-bit DDR3 1800，2012-04-24）。408 与 topcpu 一致；Notebookcheck 该页的 Time Spy 数值（374/334）无法确认归属到 7730M（同页还有 Intel HD Graphics 6000），故不据此改分，只列入 unverifiable。与 7750M(建议 515) 的 DDR3/GDDR5 差距方向上合理。"
+    }
+  ]
+}

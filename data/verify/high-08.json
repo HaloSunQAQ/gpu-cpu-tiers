@@ -1,0 +1,38 @@
+[
+  {
+    "sheet": "移动GPU·NVIDIA",
+    "name": "GTX 1050",
+    "field": "score",
+    "current": 2085.0,
+    "suggested": 1672.0,
+    "source": "https://www.notebookcheck.net/GeForce-GTX-1070-Ti-Desktop-vs-GeForce-GT-540M-vs-GeForce-GTX-1050-Mobile_8258_2054_7503.247598.0.html",
+    "note": "Notebookcheck GTX 1050 Mobile：Time Spy Graphics min 1416 / avg 1672 / median 1610 / max 2130。2085 已接近极值，比中位数高 29%。同表桌面 GTX 1050=1734，移动版无法反超桌面版 20%；而 GTX 1050 Ti 移动版 2345 与实测 median 2326 吻合，说明该格误取了高功耗极限样本。"
+  },
+  {
+    "sheet": "移动GPU·NVIDIA",
+    "name": "GTX 1050",
+    "field": "variant",
+    "current": "Max Q 2214",
+    "suggested": "Max Q 1615",
+    "source": "https://www.notebookcheck.net/HD-Graphics-Skylake-vs-GeForce-GTX-1050-Ti-Desktop-vs-GeForce-GTX-1050-Max-Q_6474_7582_8482.247598.0.html",
+    "note": "GTX 1050 Max-Q 实测 Time Spy Graphics min 1596 / avg 1615 / median 1615 / max 1634。表中 2214 与 “Ti Max Q 2212” 几乎同值，疑为串值；且 Max-Q 版(2214) 竟高于标准版 GTX 1050(2085)，与本表 GTX 1060/1650 系列 Max-Q 低于标准版的方向相反。对照 GTX 1050 Ti Max-Q 实测 2245/2261，与表中 2212 吻合。"
+  },
+  {
+    "sheet": "移动GPU·NVIDIA",
+    "name": "RTX 2050",
+    "field": "score",
+    "current": 3904.0,
+    "suggested": 3220.0,
+    "source": "https://www.notebookcheck.net/GeForce-RTX-2050-Mobile-vs-Pro-A30M-vs-GeForce-RTX-2080-Super-Max-Q_11108_13399_10305.247598.0.html",
+    "note": "Notebookcheck RTX 2050 Mobile：Time Spy Graphics min 1072 / avg 3155 / median 3220.5（另一页 median 3192.5、avg 3074），max 3938 为 45W 极限档。3904 取到极值，会使 2050 反超实测中位数 3580 的 GTX 1060 移动版（表内 3686），与实测顺序相反；表内 RTX 3050(4879)、GTX 1650(3443) 均取中位数口径，建议同口径取 ~3220。"
+  },
+  {
+    "sheet": "移动GPU·NVIDIA",
+    "name": "GeForce Go 7600",
+    "field": "score",
+    "current": 44,
+    "suggested": 34,
+    "source": "https://www.notebookcheck.pl/NVIDIA-GeForce-Go-7600.46111.0.html ; https://www.notebookcheck.net/GeForce-8600M-GT-vs-HD-Graphics-405-Braswell-vs-GeForce-8600M-GT-SLI_81_7348_510.247598.0.html ; https://www.notebookcheck.net/NVIDIA-GeForce-Go-7600.2144.0.html",
+    "note": "Notebookcheck 3DMark06 1280x1024 中位值：Go 7600 = 1900，GeForce 8600M GT = 3174，8600M GT 快约 67%；本表却给 8600M GT 43、Go 7600 44，顺序相反。Notebookcheck 对两卡的定性也一致：8600M GT 性能介于 7600 GT 与 7900 GS 之间，而 Go 7600 只有 8 条像素管线（桌面 7600 为 12 条），明显弱于 7600 GT。取最保守区间（8600M GT 最低 2671 / Go 7600 最高 2366，仍快 13%）推算 Go 7600 应 ≤38 分，按中位值推算约 26 分，故取 34（区间 26–38）。(44-34)/34 ≈ 29%。"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "file": "data\\verify\\桌面GPU-NVIDIA-02.json",
+  "sheet": "桌面GPU·NVIDIA",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "GTX TITAN BLACK",
+      "field": "score",
+      "current": 3970,
+      "suggested": 3450,
+      "severity": "medium",
+      "source": "https://fpsbench.com/gpu/nvidia-geforce-gtx-titan-black",
+      "note": "同芯片内推不成立：GTX TITAN BLACK 为 GK110B、2880 SP、889/980 MHz（fpsbench/TechPowerUp 规格：https://fpsbench.com/gpu/nvidia-geforce-gtx-titan-black），本表 GTX 780 Ti 同为 2880 SP、875/928 MHz，两者实测时钟只差约 5.6%，分数却差 21.5%（3269 → 3970），明显偏大。以本表 est=false 的 GTX TITAN（2688 SP、837/876 MHz、2881 分）为锚点按核心数×频率折算，Titan Black 应在 2881×(2880/2688)×(980/876) ≈ 3450，与按 780 Ti 折算的 3269×1.05 ≈ 3430 一致，故现 3970 偏高约 13-15%（幅度按规则属 high，因原值 est=true 且仅靠规格内推、无直接 Time Spy 实测数值，保守降为 medium）。另注：Titan Black 于 2014-02 发布，属 2013 年后型号，但源站 TopCPU 的累计样本常混入 1176 MHz 超频成绩（3DMark 上确有 stock 卡跑到 Time Spy 总分 3557 的记录），是估值偏高的可能来源。"
+    }
+  ],
+  "unverifiable": [
+    "GTX 1070",
+    "GTX TITAN X",
+    "GTX TITAN",
+    "GTX TITAN Z",
+    "GTX 780",
+    "GTX 780 Ti",
+    "GTX 770",
+    "GTX 680",
+    "GTX 670",
+    "GTX 980",
+    "GTX 970",
+    "RTX 3050 6 GB"
+  ]
+}

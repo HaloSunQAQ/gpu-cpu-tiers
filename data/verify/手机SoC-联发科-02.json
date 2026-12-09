@@ -1,0 +1,206 @@
+{
+  "sheet": "手机SoC·联发科",
+  "part": 2,
+  "entries": [
+    {
+      "name": "天玑 8350",
+      "score": 4097.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8300",
+      "score": 4006.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8200",
+      "score": 3619.0,
+      "est": true,
+      "row": "2022 · 10 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8100",
+      "score": 3535.0,
+      "est": true,
+      "row": "2022 · 10 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8020",
+      "score": 3482.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7450",
+      "score": 3182.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 1100",
+      "score": 3155.0,
+      "est": true,
+      "row": "2021 · 8 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8000",
+      "score": 3144.0,
+      "est": true,
+      "row": "2022 · 10 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 1300",
+      "score": 3117.0,
+      "est": true,
+      "row": "2022 · 10 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7500",
+      "score": 3112.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 1200",
+      "score": 3089.0,
+      "est": true,
+      "row": "2021 · 8 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7400",
+      "score": 3026.0,
+      "est": true,
+      "row": "2025 · 10 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7300e",
+      "score": 2951.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 1000+",
+      "score": 2900.0,
+      "est": true,
+      "row": "2020 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7100",
+      "score": 2779.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7300",
+      "score": 2772.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7360",
+      "score": 2738.0,
+      "est": true,
+      "row": "2025 · 10 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7350",
+      "score": 2530.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7200 Ultra",
+      "score": 2490.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7200",
+      "score": 2448.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

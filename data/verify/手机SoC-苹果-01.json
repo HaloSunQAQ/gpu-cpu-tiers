@@ -1,0 +1,206 @@
+{
+  "sheet": "手机SoC·苹果",
+  "part": 1,
+  "entries": [
+    {
+      "name": "M4 (4+6)",
+      "score": 14160.0,
+      "est": true,
+      "row": "2024 · 4 颗",
+      "col": "M 系 （Mac）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "M4 (3+6)",
+      "score": 12915.0,
+      "est": true,
+      "row": "2024 · 4 颗",
+      "col": "M 系 （Mac）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A20 Pro",
+      "score": 12194.0,
+      "est": true,
+      "row": "2026 · 1 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A19 Pro",
+      "score": 10539.0,
+      "est": true,
+      "row": "2025 · 2 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A19",
+      "score": 9792.0,
+      "est": true,
+      "row": "2025 · 2 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "M2",
+      "score": 9717.0,
+      "est": true,
+      "row": "2022 · 2 颗",
+      "col": "M 系 （Mac）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A18 Pro",
+      "score": 8907.0,
+      "est": true,
+      "row": "2024 · 4 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A18",
+      "score": 8567.0,
+      "est": true,
+      "row": "2024 · 4 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "M1",
+      "score": 8364.0,
+      "est": true,
+      "row": "2020 · 4 颗",
+      "col": "M 系 （Mac）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A17 Pro",
+      "score": 7508.0,
+      "est": true,
+      "row": "2023 · 1 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A16",
+      "score": 6907.0,
+      "est": true,
+      "row": "2022 · 2 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A15 (4核GPU)",
+      "score": 6131.0,
+      "est": true,
+      "row": "2021 · 2 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A15 (5核GPU)",
+      "score": 6131.0,
+      "est": true,
+      "row": "2021 · 2 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A14",
+      "score": 4845.0,
+      "est": true,
+      "row": "2020 · 4 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A14 (iPad)",
+      "score": 4845.0,
+      "est": true,
+      "row": "2020 · 4 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A12Z",
+      "score": 4540.0,
+      "est": true,
+      "row": "2020 · 4 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A13",
+      "score": 3886.0,
+      "est": true,
+      "row": "2019 · 1 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A12",
+      "score": 2761.0,
+      "est": true,
+      "row": "2018 · 2 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A12 (iPad)",
+      "score": 2761.0,
+      "est": true,
+      "row": "2018 · 2 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A10X",
+      "score": 2238.0,
+      "est": true,
+      "row": "2017 · 2 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

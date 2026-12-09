@@ -1,0 +1,67 @@
+{
+  "file": "服务器CPU-Intel-02.json",
+  "sheet": "服务器CPU·Intel",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "Xeon E5-2697 v2",
+      "field": "score",
+      "current": 5194.0,
+      "suggested": 8249.0,
+      "severity": "high",
+      "source": "https://www.cpu-monkey.com/en/compare_cpu-intel_xeon_e5_2697_v2-vs-intel_xeon_w_3175x",
+      "note": "E5-2697 v2（Ivy-EP，12C/24T，2.70/3.50GHz，30MB L3）CPU-Monkey 实测 Cinebench R23 多核 8,249 分（同页 R15 多核 1,557cb、GB6 多核 5,167 可交叉印证），本表 5,194 偏低约 37%。更直接的是本表自身矛盾：另一行「Sandy/Ivy Bridge-EP (2012–2013)」对同一 SKU 记 8,000，与本行 5,194 差 35%。5,194 应上调到 8,000–8,250。注：这种「同一 SKU 在两条行里各记一个分」的重复行问题本表还有 E5-2690（5,900 对 9,549）、X5680（4,650 对 4,212）、X5690（4,850 对 4,495），建议合并重复行。"
+    },
+    {
+      "name": "Xeon E5-2667",
+      "field": "score",
+      "current": 5866.0,
+      "suggested": 4500.0,
+      "severity": "high",
+      "source": "https://www.cpubenchmark.net/compare/Intel-Xeon-E5-2667-vs-Intel-Xeon-E5-2690/1488vs1223",
+      "note": "E5-2667 是 6C/12T、2.90/3.50GHz、15MB L3（对比 E5-2690 的 8C/16T、2.90/3.80GHz、20MB L3）。PassMark 多核实测 E5-2667 比 E5-2690 低 23%（另一来源 10,717 对 14,663，−27%）。本表却记 5,866，与 8 核 E5-2690 的 5,900 只差 0.6%——同样基础频率下 6 核不可能追平 8 核（单核同为 2.9GHz 起，多核差的就是 2 个核 + 5MB L3）。按 23%–27% 差距折算应为 ~4,300–4,550，建议记 4,500 左右。"
+    },
+    {
+      "name": "Xeon E3-1290 v2",
+      "field": "score",
+      "current": 2870.0,
+      "suggested": 4200.0,
+      "severity": "high",
+      "source": "https://www.zhuangjitang.com/cpu/pk/intel-xeon-e3-1290-v2-vs-intel-i9-14900kf/",
+      "note": "E3-1290 v2 是 E3 v2 里频率最高的（4C/8T，3.70/4.10GHz，8MB L3，87W），本表却记 2,870，比同代同核数、频率更低的 E3-1230 v2（3.3GHz，记 4,005）低 28%，与频率高低完全相反。CPU-Z 多核实测 1,842，与 E3-1231 v3 的 1,865 基本持平；而 E3-1231 v3 本表记 4,198、CPU-Monkey 实测 R23 多核 4,207，两者吻合。据此 1290 v2 应在 ~4,200，2,870 偏低约 32%（疑似把 v2 低压型号的估算值串到了本行）。"
+    },
+    {
+      "name": "Xeon E3-1285L v3",
+      "field": "score",
+      "current": 3243.0,
+      "suggested": 4200.0,
+      "severity": "high",
+      "source": "https://www.zhuangjitang.com/cpu/pk/intel-xeon-e3-1231-v3-vs-intel-xeon-e3-1285l-v3/",
+      "note": "E3-1285L v3（4C/8T，3.10/3.90GHz，8MB L3，65W）与 E3-1231 v3（4C/8T，3.40/3.80GHz，80W）同插槽同工艺，仅多一个核显 P4600、TDP 更低；CPU-Z 多核实测 2,083 对 1,865（1285L v3 反而高 12%）。本表却记 3,243，比 1231 v3 的 4,198 低 23%。既然 1231 v3 的 4,198 与 CPU-Monkey 实测 4,207 吻合，1285L v3 不应低于它，建议记 4,200 左右（偏低约 30%）。"
+    },
+    {
+      "name": "Xeon E5-2650L v2",
+      "field": "score",
+      "current": 3038.0,
+      "suggested": 4400.0,
+      "severity": "high",
+      "source": "https://cputronic.com/cpu/intel-xeon-e5-2650l-v2",
+      "note": "本表 3,038 与该型号 Geekbench 6 多核 3,038 完全一致（CpuTronic 记录），高度疑似误取 Geekbench 而非 Cinebench R23，属口径错位。E5-2650L v2 为 10C/20T、1.70/2.10GHz、25MB L3；同表 E5-2650（8C/16T，2.00/2.80GHz）记 4,650，10 核的 2650L v2 反而低 35%。按 cpu-monkey 的 E5-2697 v2（12C，全核约 3.1GHz）= 8,249 折算，10C/2.0GHz 应在 ~4,300–4,500，建议记 4,400。"
+    }
+  ],
+  "unverifiable": [
+    "Xeon E5-2670 (Sandy-EP, 8C/16T, 2.60GHz)",
+    "Xeon X5690 (Westmere-EP, 6C/12T, 3.46GHz)",
+    "Xeon X5680 (Westmere-EP, 6C/12T, 3.33GHz)",
+    "Xeon X5690",
+    "Xeon X5680",
+    "Xeon E3-1260L v5",
+    "Xeon E5-2650 (Sandy-EP, 8C/16T, 2.00GHz)",
+    "Xeon E3-1230 v2",
+    "Xeon E3-1230 v5",
+    "Xeon X5650 (Westmere-EP, 6C/12T, 2.66GHz)",
+    "Xeon L5640 (Westmere-EP, 6C/12T, 2.26GHz, 60W)",
+    "Xeon E5-2620 (Sandy-EP, 6C/12T, 2.00GHz)",
+    "Xeon X7460 (Dunnington, 6C, 2.66GHz, 16MB L3)"
+  ]
+}

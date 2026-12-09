@@ -1,0 +1,206 @@
+{
+  "sheet": "服务器CPU·Intel",
+  "part": 2,
+  "entries": [
+    {
+      "name": "Xeon E5-2690 (Sandy-EP, 8C/16T, 2.90GHz)",
+      "score": 5900.0,
+      "est": true,
+      "row": "Sandy/Ivy Bridge-EP (2012–2013)",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2667",
+      "score": 5866.0,
+      "est": true,
+      "row": "Sandy Bridge-EP",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2670 (Sandy-EP, 8C/16T, 2.60GHz)",
+      "score": 5400.0,
+      "est": true,
+      "row": "Sandy/Ivy Bridge-EP (2012–2013)",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2697 v2",
+      "score": 5194.0,
+      "est": true,
+      "row": "Ivy Bridge-EP",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon X5690 (Westmere-EP, 6C/12T, 3.46GHz)",
+      "score": 4850.0,
+      "est": true,
+      "row": "Xeon Nehalem/Westmere (2009–2011)",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E3-1260L v5",
+      "score": 4745.0,
+      "est": true,
+      "row": "Xeon E3 (入门服务器)",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2650 (Sandy-EP, 8C/16T, 2.00GHz)",
+      "score": 4650.0,
+      "est": true,
+      "row": "Sandy/Ivy Bridge-EP (2012–2013)",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon X5680 (Westmere-EP, 6C/12T, 3.33GHz)",
+      "score": 4650.0,
+      "est": true,
+      "row": "Xeon Nehalem/Westmere (2009–2011)",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon X5690",
+      "score": 4495.0,
+      "est": true,
+      "row": "Westmere-EP",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon X5680",
+      "score": 4212.0,
+      "est": true,
+      "row": "Westmere-EP",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E3-1231 v3",
+      "score": 4198.0,
+      "est": true,
+      "row": "Xeon E3 (入门服务器)",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E3-1230 v2",
+      "score": 4005.0,
+      "est": true,
+      "row": "Xeon E3 (入门服务器)",
+      "col": "入门",
+      "tier": 3,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E3-1230 v5",
+      "score": 3842.0,
+      "est": true,
+      "row": "Xeon E3 (入门服务器)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon X5650 (Westmere-EP, 6C/12T, 2.66GHz)",
+      "score": 3750.0,
+      "est": true,
+      "row": "Xeon Nehalem/Westmere (2009–2011)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E3-1285L v3",
+      "score": 3243.0,
+      "est": true,
+      "row": "Xeon E3 (入门服务器)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon L5640 (Westmere-EP, 6C/12T, 2.26GHz, 60W)",
+      "score": 3200.0,
+      "est": true,
+      "row": "Xeon Nehalem/Westmere (2009–2011)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2620 (Sandy-EP, 6C/12T, 2.00GHz)",
+      "score": 3100.0,
+      "est": true,
+      "row": "Sandy/Ivy Bridge-EP (2012–2013)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E5-2650L v2",
+      "score": 3038.0,
+      "est": true,
+      "row": "Ivy Bridge-EP",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon E3-1290 v2",
+      "score": 2870.0,
+      "est": true,
+      "row": "Xeon E3 (入门服务器)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Xeon X7460 (Dunnington, 6C, 2.66GHz, 16MB L3)",
+      "score": 2700.0,
+      "est": true,
+      "row": "Xeon Core (2006–2008)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    }
+  ]
+}

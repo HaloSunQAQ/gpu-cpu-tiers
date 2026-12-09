@@ -1,0 +1,53 @@
+{
+  "file": "data\\verify\\移动GPU-NVIDIA-01.json",
+  "sheet": "移动GPU·NVIDIA",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "RTX 2060",
+      "field": "variant",
+      "current": "Max Q: 7968",
+      "suggested": "Max Q: 约 5638（Notebookcheck 3DMark Time Spy Graphics 均值 5638.5，n=4）",
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+      "note": "2060 Max Q 的 7968 与 RTX 2080 Max Q 的 7968 完全相同，应为复制粘贴串值。降频版 Max Q 反而比本体的 5962 高 34%，逻辑上不可能；实测 2060 Max-Q 明显低于标准版 2060（6141）。差值 +41%。"
+    },
+    {
+      "name": "RTX 3080",
+      "field": "score",
+      "current": "12010",
+      "suggested": "约 10752（Notebookcheck 3DMark Time Spy Graphics 均值，n=45）",
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+      "note": "高 11.7%。12010 已逼近本行 RTX 3080 Ti 的实测均值 12269，而表内 Ti 又记为 12905，两条都偏高约 5%~12%。表中变体 Mobile 16 GB=11991 存在同样问题（+11.5%），3080 Ti 变体 12905 偏高 5.2%（medium）。"
+    },
+    {
+      "name": "RTX 3070",
+      "field": "score",
+      "current": "10480",
+      "suggested": "约 9619（Notebookcheck 3DMark Time Spy Graphics 均值，n=53）",
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+      "note": "高 9.0%。10480 与 RTX 3070 Ti 的实测均值 10462 几乎相等，与其本行 Ti 变体 11345 矛盾；Ti 变体本身也偏高 8.4%（medium）。同代 2080（+2.0%）、3060（+1.3%）均正常，说明是 30 系这几条整体上浮。"
+    },
+    {
+      "name": "RTX 5050",
+      "field": "score",
+      "current": "9466",
+      "suggested": "约 8941（Notebookcheck 3DMark Time Spy Graphics 均值，n=10）",
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+      "note": "高 5.9%。样本量较小（n=10），误差方向一致偏高；同批 5060（-0.3%）、5070（+0.1%）均与榜单吻合，故 50 系里只有 5050 这条偏离。"
+    },
+    {
+      "name": "GTX 1660 Ti Max Q",
+      "field": "name",
+      "current": "条目名 \"GTX 1660 Ti Max Q\"（4973），满血版作为变体 \"GTX 1660 Ti\"（5597）",
+      "suggested": "主条目改为 \"GTX 1660 Ti\"（约 5659），变体改为 \"Max Q\"（约 5084.5）",
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+      "note": "命名层级倒置：全表约定主条目为满血版（RTX 2080、GTX 1080、GTX 1070、RTX 2060 都是如此），只有这一条把降频 Max Q 当主体、让更高分的满血版当变体。两点分值本身与榜单一致（-2.2% / -1.1%），属结构性命名问题。"
+    }
+  ],
+  "unverifiable": []
+}

@@ -1,0 +1,61 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/桌面GPU-国产-01.json",
+  "sheet": "桌面GPU·国产",
+  "part": 1,
+  "checked": 19,
+  "findings": [
+    {
+      "name": "摩尔线程 MTT S60",
+      "field": "row",
+      "current": "年份未公开",
+      "suggested": "2022",
+      "severity": "medium",
+      "source": "https://mp.weixin.qq.com/s/Wyw1zTt55VHekPT9JUz0Vg",
+      "note": "摩尔线程 2022-03-30「元动力 创无限」春季发布会正式发布 MTT S60（MUSA 架构、苏堤核心、12nm、2048 MUSA 核心、8GB 显存、6 TFLOPS）。同场发布 MTT S2000；wccftech 2022-03-30 与 chip.pl 2022-04 均报道该卡首次公开亮相，故年份并非未公开。"
+    },
+    {
+      "name": "2021 行（景嘉微 JH920 / JH920M / JM9231 / JM9271、芯动 风华 1 号、天数智芯 BI-V100）",
+      "field": "row",
+      "current": "2021 · 5 张",
+      "suggested": "2021 · 6 张",
+      "severity": "low",
+      "source": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/桌面GPU-国产-01.json",
+      "note": "行内计数与实际条目数不符：本批次标为「2021 · 5 张」的记录共 6 条。其余各行计数自洽（2026·1、2024·1、2019·1、2022·3、2023·3、2025·2）。各条目年份本身可证（JH920 2021-12-11 发布、风华 1 号 2021-11-29 发布、JM9 系列 2021 年底推出），故应为行标签计数有误。"
+    }
+  ],
+  "unverifiable": [
+    "摩尔线程 MTT S70",
+    "摩尔线程 MTT S5000",
+    "景嘉微 JM11 系列",
+    "摩尔线程 MTT X300",
+    "摩尔线程 MTT S30",
+    "摩尔线程 MTT S4000",
+    "格兰菲 Arise 1020",
+    "芯动 风华 2 号",
+    "景嘉微 JH920",
+    "景嘉微 JH920M",
+    "景嘉微 JM9231",
+    "景嘉微 JM9271",
+    "芯动 风华 1 号",
+    "天数智芯 BI-V100",
+    "兆芯 C960 核显",
+    "摩尔线程 MTT S60",
+    "摩尔线程 MTT S90（传闻）"
+  ],
+  "verified_consistent": [
+    {
+      "name": "砺算 LX 7G100",
+      "field": "score",
+      "current": 7582.0,
+      "source": "https://m.mydrivers.com/newsview/1124640_3.html",
+      "note": "首发评测 3DMark Time Spy Graphics = 7301（Fire Strike Graphics 9118），与 7582 相差 3.8%（<5%，判一致）；超能网/PCGH 亦落在 7300–7950 区间。行 2026（2026-05 上市）与列 主流 4000–8000 均与成绩自洽。"
+    },
+    {
+      "name": "摩尔线程 MTT S80",
+      "field": "score",
+      "current": 3452.0,
+      "source": "https://overclockers.ru/blog/RoadToKnowledge/show/185878/Kitajskaya-videokarta-Moore-Threads-MTT-S80-poluchila-podderzhku-DirectX-12-i-500-novyh-igr",
+      "note": "270.90 DX12 驱动实测 3DMark Time Spy 总分 3783、Graphics 3452，与库内 3452 完全一致；行 2022（2022-11 上市）正确。"
+    }
+  ]
+}

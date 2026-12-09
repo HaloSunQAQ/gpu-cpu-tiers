@@ -1,0 +1,258 @@
+{
+  "sheet": "桌面GPU·NVIDIA",
+  "part": 4,
+  "entries": [
+    {
+      "name": "GTX 260",
+      "score": 470.0,
+      "est": true,
+      "row": "GeForce 9 / GTX 200 (Tesla)",
+      "col": "60",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "9800 GT",
+      "score": 394.0,
+      "est": true,
+      "row": "GeForce 9 / GTX 200 (Tesla)",
+      "col": "80",
+      "tier": 0,
+      "variants": [
+        {
+          "label": "X&#x2B;",
+          "score": 437.0,
+          "est": true,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GT 240",
+      "score": 423.0,
+      "est": false,
+      "row": "GeForce 9 / GTX 200 (Tesla)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GT 640",
+      "score": 409.0,
+      "est": false,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "8800 GS",
+      "score": 278.0,
+      "est": true,
+      "row": "GeForce 8 (Tesla G80)",
+      "col": "80",
+      "tier": 0,
+      "variants": [
+        {
+          "label": "T",
+          "score": 329.0,
+          "est": true,
+          "note": ""
+        },
+        {
+          "label": "TX",
+          "score": 347.0,
+          "est": true,
+          "note": ""
+        },
+        {
+          "label": "Ultra",
+          "score": 386.0,
+          "est": true,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "9600 GT",
+      "score": 347.0,
+      "est": false,
+      "row": "GeForce 9 / GTX 200 (Tesla)",
+      "col": "60",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GT 730",
+      "score": 310.0,
+      "est": false,
+      "row": "Kepler (GTX 600/700/TITAN)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "7800 GTX 512",
+      "score": 248.0,
+      "est": true,
+      "row": "GeForce 6/7 (Curie)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GTS 450",
+      "score": 246.0,
+      "est": false,
+      "row": "Fermi (GTX 400/500)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GT 545",
+      "score": 237.0,
+      "est": false,
+      "row": "Fermi (GTX 400/500)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "9500 GT",
+      "score": 230.0,
+      "est": true,
+      "row": "GeForce 9 / GTX 200 (Tesla)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GT 220",
+      "score": 174.0,
+      "est": false,
+      "row": "GeForce 9 / GTX 200 (Tesla)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GT 630",
+      "score": 173.0,
+      "est": false,
+      "row": "Fermi (GTX 400/500)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GT 440",
+      "score": 156.0,
+      "est": false,
+      "row": "Fermi (GTX 400/500)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "8400 GS",
+      "score": 141.0,
+      "est": true,
+      "row": "GeForce 8 (Tesla G80)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "6800",
+      "score": 127.0,
+      "est": true,
+      "row": "GeForce 6/7 (Curie)",
+      "col": "80",
+      "tier": 0,
+      "variants": [
+        {
+          "label": "GS",
+          "score": 130.0,
+          "est": true,
+          "note": ""
+        },
+        {
+          "label": "GT",
+          "score": 137.0,
+          "est": true,
+          "note": ""
+        },
+        {
+          "label": "Ultra",
+          "score": 137.0,
+          "est": true,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "8600 GT",
+      "score": 128.0,
+      "est": true,
+      "row": "GeForce 8 (Tesla G80)",
+      "col": "60",
+      "tier": 0,
+      "variants": [
+        {
+          "label": "S",
+          "score": 128.0,
+          "est": true,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "6600",
+      "score": 111.0,
+      "est": true,
+      "row": "GeForce 6/7 (Curie)",
+      "col": "60",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "6200",
+      "score": 92.0,
+      "est": true,
+      "row": "GeForce 6/7 (Curie)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "FX 5700",
+      "score": 67.0,
+      "est": true,
+      "row": "GeForce FX (Rankine)",
+      "col": "70",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    }
+  ]
+}

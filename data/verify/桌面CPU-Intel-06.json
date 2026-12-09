@@ -1,0 +1,176 @@
+{
+  "sheet": "桌面CPU·Intel",
+  "part": 6,
+  "entries": [
+    {
+      "name": "Core 2 Duo E8400",
+      "score": 366.0,
+      "est": true,
+      "row": "2006 · Core 2 Duo",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Core 2 Extreme X6800",
+      "score": 362.0,
+      "est": true,
+      "row": "2006 · Core 2 Duo",
+      "col": "9 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Core 2 Duo E6700",
+      "score": 346.0,
+      "est": true,
+      "row": "2006 · Core 2 Duo",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Pentium D 945",
+      "score": 337.0,
+      "est": true,
+      "row": "2004–2005 · Pentium 4",
+      "col": "5 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Pentium D 840",
+      "score": 328.0,
+      "est": true,
+      "row": "2004–2005 · Pentium 4",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Pentium 4 3.8",
+      "score": 221.0,
+      "est": true,
+      "row": "2004–2005 · Pentium 4",
+      "col": "9 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Pentium 4 EE 3.73",
+      "score": 219.0,
+      "est": true,
+      "row": "2004–2005 · Pentium 4",
+      "col": "9 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Pentium 4 3.0E",
+      "score": 198.0,
+      "est": true,
+      "row": "2004–2005 · Pentium 4",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Pentium 4 3.06",
+      "score": 170.0,
+      "est": true,
+      "row": "2002–2003 · Pentium 4",
+      "col": "9 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Celeron D 335",
+      "score": 131.0,
+      "est": true,
+      "row": "2004–2005 · Pentium 4",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Pentium 4 2.53",
+      "score": 106.0,
+      "est": true,
+      "row": "2002–2003 · Pentium 4",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Pentium 4 2.0",
+      "score": 95.0,
+      "est": true,
+      "row": "2002–2003 · Pentium 4",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Celeron 2.0",
+      "score": 95.0,
+      "est": true,
+      "row": "2002–2003 · Pentium 4",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Pentium III 1133",
+      "score": 79.0,
+      "est": true,
+      "row": "2000–2001 · Pentium III",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Pentium III 1000EB",
+      "score": 75.0,
+      "est": true,
+      "row": "2000–2001 · Pentium III",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Celeron 1000A",
+      "score": 75.0,
+      "est": true,
+      "row": "2000–2001 · Pentium III",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Celeron 733",
+      "score": 65.0,
+      "est": true,
+      "row": "2000–2001 · Pentium III",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    }
+  ]
+}

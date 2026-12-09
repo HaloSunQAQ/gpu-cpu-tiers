@@ -1,0 +1,86 @@
+{
+  "sheet": "专业显卡·Intel",
+  "part": 1,
+  "entries": [
+    {
+      "name": "Arc Pro B70",
+      "score": 19196.0,
+      "est": false,
+      "row": "Battlemage",
+      "col": "旗舰",
+      "tier": 5,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Arc Pro B65 Super",
+      "score": 15000.0,
+      "est": true,
+      "row": "Battlemage",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Arc Pro B65",
+      "score": 13400.0,
+      "est": true,
+      "row": "Battlemage",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Arc Pro B60",
+      "score": 13113.0,
+      "est": false,
+      "row": "Battlemage",
+      "col": "高端",
+      "tier": 4,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Arc Pro B50",
+      "score": 7900.0,
+      "est": true,
+      "row": "Battlemage",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Arc Pro A60",
+      "score": 7434.0,
+      "est": false,
+      "row": "Alchemist",
+      "col": "主流",
+      "tier": 3,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Arc Pro A50",
+      "score": 3800.0,
+      "est": true,
+      "row": "Alchemist",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Arc Pro A40",
+      "score": 3300.0,
+      "est": true,
+      "row": "Alchemist",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "专业显卡"
+    }
+  ]
+}

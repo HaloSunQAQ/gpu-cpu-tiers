@@ -1,0 +1,27 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-高通-01.json",
+  "sheet": "手机SoC·高通",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "骁龙 888",
+      "field": "score",
+      "current": 3776.0,
+      "suggested": 3360.0,
+      "severity": "medium",
+      "source": "https://nanoreview.net/en/soc/qualcomm-snapdragon-888",
+      "note": "本表 888 = 3776，几乎等于 888+ 的 3796（差 0.5%）。但 888+ 只是 888 的超大核从 2.84GHz 提到 2.995GHz，任何来源都不支持两颗核心同分：NanoReview 的 Geekbench 6 多核均值为 888 = 3537、888+ = 3996（本表 888+ 的 3796 正好等于 3996×0.95，说明该行是按这条口径算的，唯独 888 漏算了）。Geekbench Browser 实测样本也偏低：Galaxy S21（888）3472、OnePlus 9 Pro（888）3234、Surface Duo 2（888）3322（https://browser.geekbench.com/android_devices/samsung-galaxy-s21-5g-qualcomm-snapdragon-888 、https://browser.geekbench.com/android_devices/oneplus-9-pro ）。按 NR 均值 3537×0.95≈3360，本表高约 12%；但 888 的 GB6 多核样本离散极大（另有个别评测给出 3794，https://g.pconline.com.cn/x/itbk/6996.html ），所以取 medium 而不判 high：建议下调到 3360 左右，以恢复 888 / 888+ 约 10% 的合理梯度。"
+    }
+  ],
+  "unverifiable": [
+    "骁龙 8 Elite",
+    "骁龙 8 Gen5",
+    "骁龙 8 Gen2",
+    "骁龙 8s Gen3",
+    "骁龙 7+ Gen3",
+    "骁龙 7+ Gen2",
+    "骁龙 870",
+    "骁龙 7s Gen 3",
+    "骁龙 865"
+  ]
+}

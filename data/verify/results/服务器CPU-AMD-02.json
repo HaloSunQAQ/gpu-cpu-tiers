@@ -1,0 +1,63 @@
+{
+  "file": "data/verify/服务器CPU-AMD-02.json",
+  "sheet": "服务器CPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "EPYC 7J13",
+      "field": "score",
+      "current": 13812.0,
+      "suggested": 70000.0,
+      "severity": "high",
+      "source": "https://fpsbench.com/compare/cpu/amd-epyc-7713-vs-amd-epyc-7j13 ; https://fpsbench.com/compare/cpu/amd-epyc-7j13-vs-amd-epyc-9454",
+      "note": "64C/128T Milan(Zen 3)，2.55/3.5GHz，256MB L3，280W。Cinebench R23 多核 72,068（聚合实测），与同硅片的 7713（70,401）一致，PassMark CPU Mark 84,786 亦同量级。现值 13,812 低估约 81%。另有表内反证：本表第 1 部分 EPYC 7713=54,000、EPYC 7763=61,455（均为 64C Milan），同架构同核心数的 7J13 不可能只有 13,812；且该值使 64C 的 7J13 排在 32C 的 75F3 之下，天梯顺序被颠倒。tier 4 亦应随 score 升至 6。"
+    },
+    {
+      "name": "EPYC 75F3",
+      "field": "score",
+      "current": 16249.0,
+      "suggested": 53200.0,
+      "severity": "high",
+      "source": "https://fpsbench.com/compare/cpu/amd-epyc-74f3-vs-amd-epyc-75f3 ; https://fpsbench.com/compare/cpu/amd-epyc-75f3-vs-amd-epyc-9354p ; https://m.ithome.com/html/524458.htm",
+      "note": "32C/64T Milan(Zen 3)，2.95/4.0GHz，280W，Zen 3 世代唯一 32 核 SKU。Cinebench R23 多核 51,566–54,829（两个页面均给出 54,829，故取 5.3 万档）。旁证：IT之家所引 64C Milan（全核 3.7GHz）R23 多核 87,878，按核心数与全核频率折算 32C 约 4.6–5.2 万。现值 16,249 低估约 69%，且不到本表 7742（54,063）、7713（54,000）的三分之一，与同为 Milan 的第 1 部分数据自相矛盾。tier 5 应升至 6。"
+    },
+    {
+      "name": "EPYC 7J13",
+      "field": "col",
+      "current": "入门",
+      "suggested": "高端",
+      "severity": "high",
+      "source": "https://fpsbench.com/compare/cpu/amd-epyc-7713-vs-amd-epyc-7j13 ; 本表第 1 部分 服务器CPU-AMD-01.json",
+      "note": "真实多核约 72,068，高于本表标为「高端」的 7763（61,455），低于标为「旗舰」的 9684X（93,720），故应落「高端」。现标「入门」是由偏低 score（13,812）反推出来的连带错误；同理 tier 4 应改 6，并应移入第 1 部分的天梯位置。"
+    },
+    {
+      "name": "EPYC 75F3",
+      "field": "col",
+      "current": "入门",
+      "suggested": "高端",
+      "severity": "medium",
+      "source": "https://fpsbench.com/compare/cpu/amd-epyc-74f3-vs-amd-epyc-75f3 ; 本表第 1 部分 服务器CPU-AMD-01.json",
+      "note": "本表第 1 部分中 7742=54,063、7713=54,000、7773X=57,000 均为「高端」，75F3 真实多核约 5.3 万，与之同级应标「高端」；「主流」当前下界约 23,051，16,249 才被误划入「入门」。属 score 修正后的连带项，建议与 score 一并改。"
+    }
+  ],
+  "unverifiable": [
+    "Opteron 6386 SE",
+    "Opteron 6338P",
+    "Opteron 6282 SE",
+    "Opteron 6380",
+    "Opteron 6276",
+    "Opteron 6272",
+    "Opteron 6366 HE",
+    "Opteron 6180 SE",
+    "Opteron 6348",
+    "Opteron 6344",
+    "Opteron 6238",
+    "Opteron 6176 SE",
+    "Opteron 6172",
+    "Opteron 6168",
+    "Opteron 6220",
+    "Opteron 6320",
+    "Opteron 6136",
+    "Opteron 6128"
+  ]
+}

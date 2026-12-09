@@ -1,0 +1,206 @@
+{
+  "sheet": "手机SoC·联发科",
+  "part": 3,
+  "entries": [
+    {
+      "name": "天玑 820",
+      "score": 2445.0,
+      "est": true,
+      "row": "2020 · 14 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7030",
+      "score": 2348.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 1050",
+      "score": 2328.0,
+      "est": true,
+      "row": "2022 · 10 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 900",
+      "score": 2302.0,
+      "est": true,
+      "row": "2021 · 8 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7050",
+      "score": 2278.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7060",
+      "score": 2267.0,
+      "est": true,
+      "row": "2025 · 10 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8050",
+      "score": 2219.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 7025",
+      "score": 2205.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "天玑 7 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 920",
+      "score": 2189.0,
+      "est": true,
+      "row": "2021 · 8 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 930",
+      "score": 2184.0,
+      "est": true,
+      "row": "2022 · 10 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 1080",
+      "score": 2157.0,
+      "est": true,
+      "row": "2022 · 10 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 800",
+      "score": 2110.0,
+      "est": true,
+      "row": "2020 · 14 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 6500",
+      "score": 2036.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 6400",
+      "score": 1945.0,
+      "est": true,
+      "row": "2025 · 10 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G99 Plus",
+      "score": 1935.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 6020",
+      "score": 1930.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 6080",
+      "score": 1919.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G100",
+      "score": 1913.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 6360",
+      "score": 1890.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "曦力 G99",
+      "score": 1885.0,
+      "est": true,
+      "row": "2022 · 10 颗",
+      "col": "6 系 / 曦力 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

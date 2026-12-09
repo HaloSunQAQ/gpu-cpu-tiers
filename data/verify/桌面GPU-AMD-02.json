@@ -1,0 +1,255 @@
+{
+  "sheet": "桌面GPU·AMD",
+  "part": 2,
+  "entries": [
+    {
+      "name": "RX 6500 XT",
+      "score": 4953.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2",
+      "col": "500 · 400",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 5500 XT",
+      "score": 4858.0,
+      "est": false,
+      "row": "2019 · RDNA 1",
+      "col": "500 · 400",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "R9 FURY",
+      "score": 4858.0,
+      "est": false,
+      "row": "2014–2015 · GCN 3.0",
+      "col": "900",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 590",
+      "score": 4775.0,
+      "est": false,
+      "row": "2016–2017 · Polaris",
+      "col": "800",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "GME",
+          "score": 4432.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "R9 Nano",
+      "score": 4677.0,
+      "est": false,
+      "row": "2014–2015 · GCN 3.0",
+      "col": "900",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 580",
+      "score": 4347.0,
+      "est": false,
+      "row": "2016–2017 · Polaris",
+      "col": "800",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "RX 580 2048SP",
+          "score": 3826.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 480",
+      "score": 4137.0,
+      "est": false,
+      "row": "2016–2017 · Polaris",
+      "col": "800",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "R9 290",
+      "score": 3694.0,
+      "est": true,
+      "row": "2012–2013 · GCN 1.0/2.0",
+      "col": "900",
+      "tier": 2,
+      "variants": [
+        {
+          "label": "X",
+          "score": 3900.0,
+          "est": true,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 570",
+      "score": 3851.0,
+      "est": false,
+      "row": "2016–2017 · Polaris",
+      "col": "700",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 470",
+      "score": 3679.0,
+      "est": false,
+      "row": "2016–2017 · Polaris",
+      "col": "700",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 5300",
+      "score": 3653.0,
+      "est": false,
+      "row": "2019 · RDNA 1",
+      "col": "500 · 400",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 6400",
+      "score": 3585.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2",
+      "col": "500 · 400",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 560",
+      "score": 1855.0,
+      "est": false,
+      "row": "2016–2017 · Polaris",
+      "col": "600",
+      "tier": 2,
+      "variants": [
+        {
+          "label": "XT",
+          "score": 3561.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "R9 380",
+      "score": 2757.0,
+      "est": false,
+      "row": "2014–2015 · GCN 3.0",
+      "col": "800",
+      "tier": 2,
+      "variants": [
+        {
+          "label": "X",
+          "score": 3011.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "R9 280",
+      "score": 2009.0,
+      "est": false,
+      "row": "2012–2013 · GCN 1.0/2.0",
+      "col": "800",
+      "tier": 2,
+      "variants": [
+        {
+          "label": "X",
+          "score": 2348.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 7970",
+      "score": 2310.0,
+      "est": false,
+      "row": "2012–2013 · GCN 1.0/2.0",
+      "col": "900",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 7990",
+      "score": 2246.0,
+      "est": false,
+      "row": "2012–2013 · GCN 1.0/2.0",
+      "col": "900",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 7950",
+      "score": 1969.0,
+      "est": false,
+      "row": "2012–2013 · GCN 1.0/2.0",
+      "col": "800",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 7870 XT",
+      "score": 1773.0,
+      "est": false,
+      "row": "2012–2013 · GCN 1.0/2.0",
+      "col": "800",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "R9 270",
+      "score": 1603.0,
+      "est": false,
+      "row": "2012–2013 · GCN 1.0/2.0",
+      "col": "700",
+      "tier": 1,
+      "variants": [
+        {
+          "label": "X",
+          "score": 1769.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    }
+  ]
+}

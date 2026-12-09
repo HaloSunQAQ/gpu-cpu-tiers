@@ -1,0 +1,46 @@
+{
+  "sheet": "桌面GPU·AMD",
+  "part": 5,
+  "entries": [
+    {
+      "name": "Radeon 9000",
+      "score": 25.0,
+      "est": true,
+      "row": "Radeon 7000/8000 (2000–2002)",
+      "col": "700",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "Radeon 7500",
+      "score": 20.0,
+      "est": true,
+      "row": "Radeon 7000/8000 (2000–2002)",
+      "col": "700",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "Radeon 7200",
+      "score": 14.0,
+      "est": true,
+      "row": "Radeon 7000/8000 (2000–2002)",
+      "col": "600",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "Radeon 7000",
+      "score": 6.0,
+      "est": true,
+      "row": "Radeon 7000/8000 (2000–2002)",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-华为-02.json",
+  "sheet": "手机SoC·华为",
+  "checked": 6,
+  "findings": [
+    {
+      "name": "麒麟 960",
+      "field": "score",
+      "current": 1090.0,
+      "suggested": 1311.0,
+      "severity": "high",
+      "source": "https://www.neoteo.com/en/huawei/p10 + https://www.cpu-monkey.com/en/cpu-hisilicon_kirin_960",
+      "note": "NanoReview 该页 GB6 多核仅 1147（样本少于 3，唯一来源是 2023 年华为 Mate 9 单次跑分，明显偏低的受限样本），项目取其 ×0.95=1090。但多家独立数据源对麒麟960给出 GB6 多核 1377-1393（NeoTeo 华为P10页 406/1380、cpu-monkey 1393、cpudb 1385），×0.95 应约 1311，当前值偏低约 20%。且麒麟960与麒麟970 同为 4×A73 2.36G + 4×A53 1.84G，970 记 1536、960 仅 1090 差距 41%（单核 403 vs 420 仅差 4%），内部比例不合理。tier 仍为 1（1000-2000 档），无需改行/列。"
+    }
+  ],
+  "unverifiable": []
+}

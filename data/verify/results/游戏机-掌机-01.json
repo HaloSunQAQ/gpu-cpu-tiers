@@ -1,0 +1,30 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/游戏机-掌机-01.json",
+  "sheet": "游戏机·掌机",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "AYANEO",
+      "field": "score",
+      "current": 1163,
+      "suggested": 1000,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/HD-Graphics-Braswell-vs-Vega-6-vs-HD-Graphics-2000_6273_10311_1958.247598.0.html",
+      "note": "初代 AYANEO（2021，Ryzen 5 4500U / Radeon RX Vega 6 6CU）。Notebookcheck 收录的 Vega 6 (Ryzen 4000/5000) 3DMark Time Spy Graphics 为 min 650 / avg 821 / median 852 / max 996（n=4），本行 1163 高于最高实测 16.8%、高于中位数 36.5%。整机 35W 持续功耗比笔记本更高，取实测上界 ~1000 更稳妥；因样本仅 4 例、功耗档位不同，按 medium 报，可仅下调至 1000 附近。"
+    }
+  ],
+  "unverifiable": [
+    "PS5 Pro",
+    "PS5 Slim",
+    "PS5",
+    "Xbox Series X",
+    "Xbox Series S",
+    "Xbox One X",
+    "Xbox One S",
+    "Xbox One",
+    "PS4 Pro",
+    "PS4",
+    "Nintendo Switch 2",
+    "Nintendo Switch"
+  ]
+}

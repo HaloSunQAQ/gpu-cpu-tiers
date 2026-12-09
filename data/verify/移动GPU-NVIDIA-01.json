@@ -1,0 +1,330 @@
+{
+  "sheet": "移动GPU·NVIDIA",
+  "part": 1,
+  "entries": [
+    {
+      "name": "RTX 5090",
+      "score": 25023.0,
+      "est": false,
+      "row": "Blackwell (RTX 50 Mobile)",
+      "col": "TITAN / 90",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 5080",
+      "score": 22025.0,
+      "est": false,
+      "row": "Blackwell (RTX 50 Mobile)",
+      "col": "80",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 4090",
+      "score": 21498.0,
+      "est": false,
+      "row": "Ada (RTX 40 Mobile)",
+      "col": "TITAN / 90",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 4080",
+      "score": 18875.0,
+      "est": false,
+      "row": "Ada (RTX 40 Mobile)",
+      "col": "80",
+      "tier": 5,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 5070",
+      "score": 13576.0,
+      "est": false,
+      "row": "Blackwell (RTX 50 Mobile)",
+      "col": "70",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 17384.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 3080",
+      "score": 12010.0,
+      "est": false,
+      "row": "Ampere (RTX 30 Mobile)",
+      "col": "80",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "Mobile 16 GB",
+          "score": 11991.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Ti",
+          "score": 12905.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 4070",
+      "score": 12517.0,
+      "est": false,
+      "row": "Ada (RTX 40 Mobile)",
+      "col": "70",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 5060",
+      "score": 12021.0,
+      "est": false,
+      "row": "Blackwell (RTX 50 Mobile)",
+      "col": "60",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 3070",
+      "score": 10480.0,
+      "est": false,
+      "row": "Ampere (RTX 30 Mobile)",
+      "col": "70",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 11345.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 2080",
+      "score": 10054.0,
+      "est": false,
+      "row": "Turing RTX 20 Mobile",
+      "col": "80",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "Max Q",
+          "score": 7968.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "SUPER Max Q",
+          "score": 8540.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "SUPER",
+          "score": 10487.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 4060",
+      "score": 10402.0,
+      "est": false,
+      "row": "Ada (RTX 40 Mobile)",
+      "col": "60",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 5050",
+      "score": 9466.0,
+      "est": false,
+      "row": "Blackwell (RTX 50 Mobile)",
+      "col": "50",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 2070",
+      "score": 7568.0,
+      "est": false,
+      "row": "Turing RTX 20 Mobile",
+      "col": "70",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "Max Q Refresh",
+          "score": 6774.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Max Q",
+          "score": 6924.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "SUPER Max Q",
+          "score": 7575.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Mobile Refresh",
+          "score": 7705.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "SUPER",
+          "score": 8409.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 3060",
+      "score": 8325.0,
+      "est": false,
+      "row": "Ampere (RTX 30 Mobile)",
+      "col": "60",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 4050",
+      "score": 8223.0,
+      "est": false,
+      "row": "Ada (RTX 40 Mobile)",
+      "col": "50",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 2060",
+      "score": 5962.0,
+      "est": false,
+      "row": "Turing RTX 20 Mobile",
+      "col": "60",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "Mobile Refresh",
+          "score": 6254.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Max Q",
+          "score": 7968.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GTX 1080",
+      "score": 7093.0,
+      "est": false,
+      "row": "Pascal (GTX 10 Mobile)",
+      "col": "80",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "Max Q",
+          "score": 6036.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GTX 1660 Ti Max Q",
+      "score": 4973.0,
+      "est": false,
+      "row": "GTX 16 Mobile（无光追）",
+      "col": "60",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "GTX 1660 Ti",
+          "score": 5597.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "RTX 3050",
+      "score": 4879.0,
+      "est": false,
+      "row": "Ampere (RTX 30 Mobile)",
+      "col": "50",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "Ti",
+          "score": 5369.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "A",
+          "score": 5558.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GTX 1070",
+      "score": 5536.0,
+      "est": false,
+      "row": "Pascal (GTX 10 Mobile)",
+      "col": "70",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "Max Q",
+          "score": 4879.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    }
+  ]
+}

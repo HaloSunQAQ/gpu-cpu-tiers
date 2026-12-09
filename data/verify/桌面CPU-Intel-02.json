@@ -1,0 +1,404 @@
+{
+  "sheet": "桌面CPU·Intel",
+  "part": 2,
+  "entries": [
+    {
+      "name": "i5-14490F",
+      "score": 17100.0,
+      "est": true,
+      "row": "2023 · Raptor Lake Refresh",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-14400",
+      "score": 16900.0,
+      "est": false,
+      "row": "2023 · Raptor Lake Refresh",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "F",
+          "score": 16124.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-13490F",
+      "score": 16572.0,
+      "est": false,
+      "row": "2022 · Raptor Lake",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i9-10850K",
+      "score": 16234.0,
+      "est": false,
+      "row": "2020 · Comet Lake",
+      "col": "9 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i9-11900",
+      "score": 13236.0,
+      "est": false,
+      "row": "2021 · Rocket Lake",
+      "col": "9 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "T",
+          "score": 11874.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "F",
+          "score": 13150.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 14197.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 16211.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-11700",
+      "score": 11018.0,
+      "est": false,
+      "row": "2021 · Rocket Lake",
+      "col": "7 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "F",
+          "score": 11029.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 15011.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 15011.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i9-10900",
+      "score": 13293.0,
+      "est": false,
+      "row": "2020 · Comet Lake",
+      "col": "9 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "F",
+          "score": 10677.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "T",
+          "score": 12454.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 13761.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 13761.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i9-9900",
+      "score": 12084.0,
+      "est": false,
+      "row": "2019 · Coffee Lake Refresh",
+      "col": "9 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "T",
+          "score": 10202.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 12496.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 12606.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KS",
+          "score": 13343.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-10700",
+      "score": 10429.0,
+      "est": false,
+      "row": "2020 · Comet Lake",
+      "col": "7 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "T",
+          "score": 10151.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "F",
+          "score": 12149.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 12665.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 12983.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-12500",
+      "score": 12471.0,
+      "est": false,
+      "row": "2021 · Alder Lake",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-12490F",
+      "score": 12400.0,
+      "est": true,
+      "row": "2021 · Alder Lake",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-12400",
+      "score": 12344.0,
+      "est": false,
+      "row": "2021 · Alder Lake",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "F",
+          "score": 12344.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Core 5 120F",
+      "score": 12236.0,
+      "est": false,
+      "row": "2025–2026 · Ultra 200S Plus",
+      "col": "入门",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-11600",
+      "score": 11158.0,
+      "est": false,
+      "row": "2021 · Rocket Lake",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "K",
+          "score": 11277.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 11277.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-10600",
+      "score": 8925.0,
+      "est": false,
+      "row": "2020 · Comet Lake",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "T",
+          "score": 7797.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 9816.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 10477.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-11400",
+      "score": 9558.0,
+      "est": false,
+      "row": "2021 · Rocket Lake",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "F",
+          "score": 10168.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-8086K",
+      "score": 10110.0,
+      "est": false,
+      "row": "2018 · Coffee Lake",
+      "col": "7 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-11500",
+      "score": 9787.0,
+      "est": false,
+      "row": "2021 · Rocket Lake",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-9700",
+      "score": 8524.0,
+      "est": false,
+      "row": "2019 · Coffee Lake Refresh",
+      "col": "7 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "F",
+          "score": 8461.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 9090.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 9416.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-14100",
+      "score": 9077.0,
+      "est": false,
+      "row": "2023 · Raptor Lake Refresh",
+      "col": "3 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "F",
+          "score": 8756.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "sheet": "手机SoC·谷歌",
+  "part": 1,
+  "entries": [
+    {
+      "name": "Tensor G6",
+      "score": 7185.0,
+      "est": true,
+      "row": "2026 · 1 颗",
+      "col": "Tensor 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Tensor G5",
+      "score": 5751.0,
+      "est": true,
+      "row": "2025 · 1 颗",
+      "col": "Tensor 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Tensor G3",
+      "score": 4435.0,
+      "est": true,
+      "row": "2023 · 1 颗",
+      "col": "Tensor 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Tensor G4",
+      "score": 4406.0,
+      "est": true,
+      "row": "2024 · 1 颗",
+      "col": "Tensor 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Tensor G2",
+      "score": 3674.0,
+      "est": true,
+      "row": "2021 · 2 颗",
+      "col": "Tensor 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Tensor G1",
+      "score": 3009.0,
+      "est": true,
+      "row": "2021 · 2 颗",
+      "col": "Tensor 系 （旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

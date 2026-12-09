@@ -102,7 +102,7 @@
           "arch": "Ada",
           "year": "2022–2023",
           "model": "RTX 5000 Ada",
-          "score": 20000,
+          "score": 27518,
           "est": true
         },
         {
@@ -291,14 +291,14 @@
           "arch": "Turing",
           "year": 2019,
           "model": "T1000",
-          "score": 3700,
+          "score": 3073,
           "est": true
         },
         {
           "arch": "Turing",
           "year": 2019,
           "model": "T2000",
-          "score": 4500,
+          "score": 3284,
           "est": true
         },
         {
@@ -354,7 +354,7 @@
           "arch": "Blackwell",
           "year": 2025,
           "model": "RTX PRO 6000 Blackwell",
-          "score": 42269,
+          "score": 51776,
           "est": false
         }
       ],
@@ -387,7 +387,7 @@
           "arch": "Polaris",
           "year": 2016,
           "model": "Radeon Pro WX 7100",
-          "score": 4600,
+          "score": 3781,
           "est": true
         },
         {
@@ -443,7 +443,7 @@
           "arch": "RDNA3",
           "year": 2023,
           "model": "Radeon Pro W7800",
-          "score": 17000,
+          "score": 19600,
           "est": true
         },
         {
@@ -818,7 +818,7 @@
           "arch": "Ice Lake-SP",
           "year": "2021",
           "model": "Xeon Platinum 8380",
-          "score": 45000,
+          "score": 40200,
           "est": true
         },
         {
@@ -839,7 +839,7 @@
           "arch": "Skylake-SP",
           "year": "2017",
           "model": "Xeon Platinum 8173M",
-          "score": 46739,
+          "score": 26000,
           "est": true
         },
         {
@@ -895,14 +895,14 @@
           "arch": "Ivy Bridge-EP",
           "year": "2012",
           "model": "Xeon E5-2697 v2",
-          "score": 5194,
+          "score": 8249,
           "est": true
         },
         {
           "arch": "Ivy Bridge-EP",
           "year": "2012",
           "model": "Xeon E5-2650L v2",
-          "score": 3038,
+          "score": 4400,
           "est": true
         },
         {
@@ -916,7 +916,7 @@
           "arch": "Sandy Bridge-EP",
           "year": "2011",
           "model": "Xeon E5-2667",
-          "score": 5866,
+          "score": 4500,
           "est": true
         },
         {
@@ -937,7 +937,7 @@
           "arch": "Xeon E3 (入门服务器)",
           "year": "2012–2016",
           "model": "Xeon E3-1285L v3",
-          "score": 3243,
+          "score": 4200,
           "est": true
         },
         {
@@ -958,7 +958,7 @@
           "arch": "Xeon E3 (入门服务器)",
           "year": "2012–2016",
           "model": "Xeon E3-1290 v2",
-          "score": 2870,
+          "score": 4200,
           "est": true
         },
         {
@@ -1278,28 +1278,28 @@
           "arch": "EPYC Milan / Milan-X",
           "year": "2021–2022",
           "model": "EPYC 75F3",
-          "score": 16249,
+          "score": 53200,
           "est": true
         },
         {
           "arch": "EPYC Milan / Milan-X",
           "year": "2021–2022",
           "model": "EPYC 7J13",
-          "score": 13812,
+          "score": 72068,
           "est": true
         },
         {
           "arch": "EPYC Rome (Zen 2)",
           "year": "2019",
           "model": "EPYC 7R32",
-          "score": 100496,
+          "score": 49000,
           "est": true
         },
         {
           "arch": "EPYC Rome (Zen 2)",
           "year": "2019",
           "model": "EPYC 7B12",
-          "score": 129660,
+          "score": 55635,
           "est": true
         },
         {

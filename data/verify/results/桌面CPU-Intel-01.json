@@ -1,0 +1,42 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/桌面CPU-Intel-01.json",
+  "sheet": "桌面CPU·Intel",
+  "part": 1,
+  "checked": 20,
+  "findings": [
+    {
+      "name": "Ultra 5 250K",
+      "field": "score",
+      "current": 28965.0,
+      "suggested": 31330.0,
+      "severity": "medium",
+      "source": "https://m.ithome.com/html/931902.htm",
+      "note": "IT之家 2026-03-23 首测：酷睿 Ultra 5 250K Plus（18C，6P+12E，125W/159W）Cinebench R23 多核 31,330（单核 2,357）；同一平台 245K 多核 25,398，而本表 245K 记 25,099，两者仅差 1.2%，说明口径一致、可直接比较。据此本表 250K Plus 的 28,965 偏低 7.6%（5–10% → medium）；同格变体 250KF Plus 29,012 同理偏低（同芯片、仅少核显，应与 250K Plus 同分）。建议上调至 ~31,300。注：分数以外的 name 问题见下一条同名 finding。"
+    },
+    {
+      "name": "Ultra 7 270K",
+      "field": "name",
+      "current": "Ultra 7 270K",
+      "suggested": "Ultra 7 270K Plus",
+      "severity": "medium",
+      "source": "https://arstechnica.com/gadgets/2026/03/intel-shores-up-its-desktop-cpu-lineup-with-boosted-core-ultra-200s-plus-chips/",
+      "note": "零售型号是「Core Ultra 7 270K Plus」，没有非 Plus 的 270K：Intel 2026-03-11 发布、03-26 上市的 Arrow Lake Refresh 首发只有 270K Plus / 250K Plus / 250KF Plus 三款（IT之家首测同证：24C，8P+16E，125W/250W）。本表原始表（gen_v2/cpu_desktop_intel.json）family 写作「Intel Core Ultra 7 270K Plus」，说明是导出校验清单时把「Plus」当后缀剥掉了；按现行匹配规则，用户搜「270K Plus」无法命中此条。分数 43,070 与实测 43,501（IT之家）/43,844（泡泡网）/41,982（ZOL）一致，无需改。"
+    },
+    {
+      "name": "Ultra 5 250K",
+      "field": "name",
+      "current": "Ultra 5 250K",
+      "suggested": "Ultra 5 250K Plus",
+      "severity": "medium",
+      "source": "https://m.ithome.com/html/931902.htm",
+      "note": "同为 Arrow Lake Refresh 首发 SKU，正式名是「Core Ultra 5 250K Plus」，无「250K」这一型号；本格内的 F 变体实际是 250KF Plus，同样漏掉 Plus。原始表 family 亦为「Intel Core Ultra 5 250K Plus / 250KF Plus」，属导出剥后缀所致；建议两处名字都补「Plus」，以免按正式型号搜索搜不到。"
+    }
+  ],
+  "unverifiable": [
+    "Ultra 5 235",
+    "Ultra 7 265F",
+    "i5-14500",
+    "i5-13500",
+    "i5-13600"
+  ]
+}

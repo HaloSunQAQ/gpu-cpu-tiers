@@ -1,0 +1,206 @@
+{
+  "sheet": "手机SoC·联发科",
+  "part": 1,
+  "entries": [
+    {
+      "name": "天玑 9600 Pro",
+      "score": 12488.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9500M",
+      "score": 10483.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9500",
+      "score": 10180.0,
+      "est": true,
+      "row": "2025 · 10 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9600M",
+      "score": 9728.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9400",
+      "score": 8851.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9500s",
+      "score": 8485.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9400 Plus",
+      "score": 8009.0,
+      "est": true,
+      "row": "2025 · 10 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9300",
+      "score": 7464.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9400e",
+      "score": 7104.0,
+      "est": true,
+      "row": "2025 · 10 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9300 Plus",
+      "score": 6984.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8400-MAX",
+      "score": 6561.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8500",
+      "score": 6085.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8550",
+      "score": 5969.0,
+      "est": true,
+      "row": "2026 · 13 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8400",
+      "score": 5927.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8450",
+      "score": 5900.0,
+      "est": true,
+      "row": "2025 · 10 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9200",
+      "score": 4863.0,
+      "est": true,
+      "row": "2022 · 10 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 8300Ultra",
+      "score": 4830.0,
+      "est": true,
+      "row": "2024 · 14 颗",
+      "col": "天玑 8 系 （次旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9200 Plus",
+      "score": 4825.0,
+      "est": true,
+      "row": "2023 · 14 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9000 Plus",
+      "score": 4584.0,
+      "est": true,
+      "row": "2022 · 10 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "天玑 9000",
+      "score": 4424.0,
+      "est": true,
+      "row": "2021 · 8 颗",
+      "col": "天玑 9 系 （旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/专业显卡-NVIDIA-02.json",
+  "sheet": "专业显卡·NVIDIA",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "T2000",
+      "field": "score",
+      "current": 4500.0,
+      "suggested": 3284.0,
+      "severity": "high",
+      "source": "https://laptopmedia.com/cn/video-card/nvidia-quadro-t2000-4gb-gddr5/",
+      "note": "Quadro T2000（TU117，1024 SP，1575/1785 MHz，60W，4GB GDDR5）实测 3DMark Time Spy Graphics = 3284；topcpu 的 Quadro T2000 条目为 3220（https://www.topcpu.net/gpu-c/quadro-t2000-mobile-vs-radeon-pro-w7900 ）。本表 4500 高出约 37%，已达 high。旁证：同芯片家族的桌面 T1000（896 SP，1395 MHz）实测仅 3073，T2000 相对它只有约 1.07–1.1 倍，不可能达到 4500。建议 3284（或保守 3300）。est=true 但该卡为 2019 年 Turing 产品、有明确实测反证，故照常出报。"
+    },
+    {
+      "name": "T1000",
+      "field": "score",
+      "current": 3700.0,
+      "suggested": 3073.0,
+      "severity": "high",
+      "source": "https://www.topcpu.net/gpu-c/t1000-vs-t400",
+      "note": "T1000（TU117，896 SP，1065/1395 MHz，50W）3DMark Time Spy = 3073；Notebookcheck 的 T1000 桌面/移动条目 Time Spy Graphics 也在 3000 上下（https://www.notebookcheck.com/T1000-vs-Radeon-Graphics-Ryzen-7000-vs-Quadro-T2000-Laptop_12782_11422_9858.247532.0.html ）。本表 3700 高出约 20%，且会导致同芯片体系失衡：T400（384 SP）1421、T600（640 SP）≈2200、T1000（896 SP）若为 3700 则单位核心效率明显跳变。建议 3073。est=true 但属 2019 年 Turing、有实测来源，故出报。"
+    },
+    {
+      "name": "T600",
+      "field": "score",
+      "current": 2400.0,
+      "suggested": 2200.0,
+      "severity": "medium",
+      "source": "https://www.topcpu.net/zh-hk/gpu-c/quadro-p620-vs-t600",
+      "note": "T600（TU117，640 SP，735/1335 MHz，40W，4GB GDDR6）3DMark Time Spy = 2208；pcpartdb 的 T600 条目 Time Spy Graphics = 2195（https://pcpartdb.com/gpus/compare/nvidia-t600--vs--nvidia-quadro-k2200/ ），两源一致取 ≈2200。本表 2400 高出约 9%，落在 5–10% 的 medium 区间。建议 2200。"
+    }
+  ],
+  "unverifiable": [
+    "Quadro K2200",
+    "Quadro 6000",
+    "Quadro FX 5800",
+    "Quadro K2000",
+    "Quadro K620",
+    "Quadro 2000",
+    "Quadro FX 5600",
+    "Quadro K420"
+  ]
+}

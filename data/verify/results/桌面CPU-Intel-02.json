@@ -1,0 +1,55 @@
+{
+  "file": "桌面CPU-Intel-02.json",
+  "sheet": "桌面CPU·Intel",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "Core 5 120F",
+      "field": "row",
+      "current": "2025–2026 · Ultra 200S Plus",
+      "suggested": "2025 · Raptor Lake（Core 系列，LGA-1700）",
+      "severity": "high",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/245111/intel-core-5-processor-120f-18m-cache-up-to-4-50-ghz/specifications.html",
+      "note": "120F 是 2025 Q3 上市的 Raptor Lake 系产品：6 个 P 核 + 0 个 E 核、12 线程、4.5GHz、Intel 7、LGA-1700、65W/110W、支持 DDR4-3200（topcpu 亦记 2025-06、LGA-1700）。而 Ultra 200S Plus 属 Arrow Lake（LGA-1851、DDR5）。代号与平台均不符，行归属错误。"
+    },
+    {
+      "name": "i9-10900",
+      "field": "variant",
+      "current": 10677.0,
+      "suggested": 13293.0,
+      "severity": "high",
+      "source": "https://www.intel.cn/content/www/cn/zh/products/compare.html?productIds=203682,201838,199324,199331,199332,199329,199328,205904",
+      "note": "i9-10900 与 i9-10900F 仅差核显，10C/20T、2.8/5.2GHz、65W 完全相同（Intel 官方对比表可查），实测两者持平（fpsbench 记 10900F 16753 / 10900 16219，10900F 甚至略高），不可能低 24.5%。表中 F 型 10677 系混用了 chipdb、topcpu 的离群数据，应与基础型一致记 13293。"
+    },
+    {
+      "name": "i7-10700",
+      "field": "score",
+      "current": 10429.0,
+      "suggested": 12149.0,
+      "severity": "high",
+      "source": "https://www.cpu-monkey.com/en/benchmark-intel_core_i7_10700f-cinebench_r23_multi_core",
+      "note": "本表把 i7-10700 记 10429、其 F 变体记 12149，两型除核显外规格完全相同（8C/16T、2.9/4.8GHz、65W），差值 16.5% 不成立。CPU-Monkey 对 10700 与 10700F 给同一分 12250，接近表中 F 型值，故基础型应上调至与 F 一致的约 12149。反证较弱：notebookcheck 的 8532 仅 n=4 低样本，topcpu 自身也自相矛盾（10429 与 9478）。"
+    },
+    {
+      "name": "i5-11400",
+      "field": "score",
+      "current": 9558.0,
+      "suggested": 10168.0,
+      "severity": "medium",
+      "source": "https://www.cpu-monkey.com/zh-cn/compare_cpu-intel_core_i5_11400f-vs-intel_core_i5_11400",
+      "note": "i5-11400 与 11400F 同为 6C/12T、2.6/4.4GHz、65W；CPU-Monkey 对两者均记 Cinebench R23 多核 10155（该站 i5-11400 单项页亦为 10155）。表中 F 型 10168 与之吻合，基础型 9558 偏低 5.9%，应上调至约 10168。"
+    },
+    {
+      "name": "i5-10600",
+      "field": "variant",
+      "current": 9816.0,
+      "suggested": 10477.0,
+      "severity": "medium",
+      "source": "https://www.cpu-monkey.com/en/compare_cpu-intel_core_i5_10600k-vs-intel_core_i5_10600kf",
+      "note": "i5-10600K 与 10600KF 仅差核显（6C/12T、4.1/4.8GHz、125W），CPU-Monkey 对两者均记 10489，属“基本相同”判定。表中 KF 的 10477 与之吻合，K 记 9816 偏低 6.4%，应上调至约 10477。"
+    }
+  ],
+  "unverifiable": [
+    "i5-12490F"
+  ]
+}

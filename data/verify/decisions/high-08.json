@@ -1,0 +1,45 @@
+{
+  "file": "data/verify/high-08.json",
+  "decisions": [
+    {
+      "sheet": "移动GPU·NVIDIA",
+      "name": "GTX 1050",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "1672",
+      "confidence": 0.86,
+      "source": "https://www.notebookcheck.net/GeForce-GTX-1070-Ti-Desktop-vs-GeForce-GT-540M-vs-GeForce-GTX-1050-Mobile_8258_2054_7503.247598.0.html",
+      "reason": "同 SKU（GTX 1050 Mobile / N17P-G0）、同指标（Time Spy Graphics）、同平台（移动），实测 min 1416 / avg 1672 / median 1610 / max 2130。原值 2085 落在实测最大值 2130 的 98% 处，明显属“极值取样”，与本表同区 GTX 1050 Ti(2345≈实测 median 2326)、GTX 1060(3686≈median 3580)、RTX 3050(4879) 一致采用的中位/均值口径不符；且会反超同表桌面 GTX 1050(1734) 20%，物理上不成立。取 avg 1672（median 1610 低 4%，同样可用；取 1672 使 Ti/1050 比值 1.40 与实测 1.27–1.40 区间更贴合）。残留张力：correction 后 1672 略低于本表 GTX 965M(1800)，而 965M 本身疑高估（实测 Time Spy Graphics 约 1,450–1,550），该格不在本文件范围，留给后续处理。"
+    },
+    {
+      "sheet": "移动GPU·NVIDIA",
+      "name": "GTX 1050",
+      "field": "variant",
+      "decision": "apply",
+      "corrected": "Max Q 1615",
+      "confidence": 0.8,
+      "source": "https://www.notebookcheck.net/HD-Graphics-Skylake-vs-GeForce-GTX-1050-Ti-Desktop-vs-GeForce-GTX-1050-Max-Q_6474_7582_8482.247598.0.html",
+      "reason": "同 SKU（GTX 1050 Max-Q）、同指标（Time Spy Graphics）、同平台（移动），实测 min 1596 / avg 1615 / median 1615 / max 1634（样本窄、离散度 <3%）。原 2214 与同族 “Ti Max Q 2212” 仅差 2 分，且高于标准版 GTX 1050，与本表自身规律（GTX 1060：3686→Max Q 3415；GTX 1650：3443→Max Q 2932 / Ti Max Q 3150，Max-Q 一律低于标准版）矛盾，判定为串值复制错误。修正后 1615 < Ti Max Q 2212、< 标准版 1672，方向自洽。属结构型改动（变体标签+分数），field 保留 variant，corrected 写目标文本。"
+    },
+    {
+      "sheet": "移动GPU·NVIDIA",
+      "name": "RTX 2050",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "3220",
+      "confidence": 0.8,
+      "source": "https://www.notebookcheck.net/GeForce-RTX-2050-Mobile-vs-Pro-A30M-vs-GeForce-RTX-2080-Super-Max-Q_11108_13399_10305.247598.0.html",
+      "reason": "同 SKU（RTX 2050 Mobile，GA107，30–45W TGP）、同指标（Time Spy Graphics）、同平台（移动），实测 min 1072 / avg 3155 / median 3220.5（另有页 median 3192.5 / avg 3074），原 3904 贴着实测 max 3938 的 99%。4604 类单样本极值口径与本表不符：同表 RTX 3050(4879) 为 median，4879/3220=1.51，与两卡规格比（同为 2048 SP，但 2050 为 64-bit、30–45W，3050 为 128-bit、75–95W，约 1.4–1.6×）吻合。原值还会使 2050 反超实测中位数更高（约 3,580）的 GTX 1060 移动版（表内 3686），顺序错误。取 median 3220。"
+    },
+    {
+      "sheet": "移动GPU·NVIDIA",
+      "name": "GeForce Go 7600",
+      "field": "score",
+      "decision": "reject",
+      "corrected": null,
+      "confidence": 0.72,
+      "source": "https://www.notebookcheck.pl/NVIDIA-GeForce-Go-7600.46111.0.html ; https://www.notebookcheck.net/GeForce-8600M-GT-vs-HD-Graphics-405-Braswell-vs-GeForce-8600M-GT-SLI_81_7348_510.247598.0.html ; https://www.notebookcheck.net/NVIDIA-GeForce-Go-7600.2144.0.html",
+      "reason": "方向可信但数值不可采，三重不合规：① 指标不符——来源为 3DMark06 1280x1024，非本表口径 Time Spy Graphics，2006 年 DX9 卡无 TS 锚点，且 34 是从“06 比值×邻行估算值”反推，不构成同指标实测；② 口径链混用——被用作基准的 8600M GT(43) 由 3DMark Vantage GPU 843→3DMark11 289→×DX10 折减 0.15 得来，而 Go 7600(44) 由 3DMark06 1,877×0.0234 得来，两条换算链本身相差约 1.7×，正是倒挂的根源；用 A 链比值去改 B 链的数，等于把误差单向摊到 B 链，修完 8600M GT 仍相对 7600 高估/低估约 25%；③ 与工程内其他锚点冲突——按同一 06 因子（0.022–0.0234），本表 Go 6800 Ultra(2,500→55) 与 Go 7600(1,877→44) 是自洽的，而 Go 7900 GTX(4,750→58)、Go 7950 GTX(67) 才明显被压缩约 2×；同时移动 8M/6-7Go 整块相对桌面表被压低约 2×（桌面 8500 GT=62、8600 GT=128，而 8600M GT 仅 43，8600M GT 甚至优于 8500 GT 桌面版）。故倒挂的根因在 8600M GT/8M 整块偏低，而非 Go 7600 偏高；在 ±50% 的 est 区间内把 44 下调 29%（26–38 本身跨度 44%）不改善整块一致性。建议改由跨行修：把 8600M GT 提到 ~85–100（对齐桌面 8500 GT−8600 GT 档）并同步重标 8M/9M 移动块，或对整块保留 est 并加注“移动老卡折算 ±50%，跨代排序不可靠”，而非单格 −29%。"
+    }
+  ]
+}

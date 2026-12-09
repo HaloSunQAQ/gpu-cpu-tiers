@@ -1,0 +1,125 @@
+{
+  "file": "data/verify/high-05.json",
+  "decisions": [
+    {
+      "sheet": "桌面GPU·AMD",
+      "name": "HD 6770",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "530",
+      "confidence": 0.7,
+      "source": "https://www.3dcenter.org/print/book/export/html/5388",
+      "reason": "已抓取核对原页：ComputerBase / HT4U / TechPowerUp 三套实测中 HD 5770/6770 = 121/122%、110%、117–118%，HD 7750 = 115/113%、104/106%、118/115/113，比值 0.99–1.06，原文并称 7750「minimal langsamer als die Radeon HD 5770/6770」——6770 与 7750 基本同速。三者同为桌面平台、同分辨率同设置的相对性能指数，锚点 HD 7750 = 513 是本表同口径的 Time Spy Graphics 实测值（est=false），故 6770 ≈ 513×1.03 ≈ 530，落在建议区间 530–542 的下沿。HD 6770 属 TeraScale 2，无法运行 Time Spy，530 是按本表 2000–2012 段既定方法（同芯片/后继消费卡比例拟合）得到的估算值，量级与同段 HD 6790 ~520、HD 6850 ~620 相容。已知连带项：与 6790(520) 有 2% 交叉（该段 ±30% 估算带内可接受），6790 本身上低约 15%，另案处理。"
+    },
+    {
+      "sheet": "桌面GPU·AMD",
+      "name": "HD 6750",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "450",
+      "confidence": 0.68,
+      "source": "https://www.3dcenter.org/print/book/export/html/5388",
+      "reason": "同一页的汇总表把「HD 5750/6750」并列为 100% 基准，HD 7750 为 104/106/113/115%，即 6750 = 513÷(1.04–1.13) = 454–493；取 450 偏保守，且使 6750/6770 = 0.85，与实测 100÷(110–121%) 的 0.83–0.91 一致。同为 TeraScale 2、无 Time Spy 实测，属既有估算方法的插值；同时修掉本格「6750(320) 仅 6770(340) 的 94%、比 7750 低 60%」的落差。"
+    },
+    {
+      "sheet": "桌面GPU·AMD",
+      "name": "HD 5750",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "450",
+      "confidence": 0.65,
+      "source": "https://www.computerbase.de/artikel/grafikkarten/ati-radeon-hd-5750-test.1106/seite-11 ; https://phavi.umcs.pl/at/attachments/2017/1019/132748-wyniki-testow-dla-kart-graficznych-z-dnia-19-10-2017r.pdf ; https://www.3dcenter.org/print/book/export/html/5388",
+      "reason": "两条独立来源方向一致：ComputerBase 同页 1280×1024 Bioshock 82.1 vs 43.2 fps（≈1.9× HD 4670），PassMark G3D 1425 vs 547（≈2.6×）；再加上第 1 条已核实的 3DCenter 汇总把「HD 5750/6750」并为同一 100% 基准（两者本就是同一 Juniper 芯片、同频改名）。故 5750 应与 6750 取同值 450，而不是与 HD 4670 同为 300（前者实测约是后者 2 倍）。5750 无 Time Spy 实测，450 与本行 5830 ~470、6750 450 自洽。"
+    },
+    {
+      "sheet": "桌面GPU·NVIDIA",
+      "name": "GTX 750",
+      "field": "variant",
+      "decision": "reject",
+      "corrected": null,
+      "confidence": 0.92,
+      "source": "https://gpuark.com/en/gpu/nvidia-geforce-gtx-750-gm206/ ; https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/37360-nvidia-soll-neuauflage-der-geforce-gtx-750-mit-hdmi-2-0-planen.html ; https://www.maxsun.com.cn/2015/1229/4359.html",
+      "reason": "GM206 不是笔误而是真实存在的第二个 SKU：GM107-300 停产后，NVIDIA 于 2015-11-17 用 GM206-150-A1 重发 GTX 750（512 SP、1038/1188MHz、32 ROP，即 GTX 750 v2 / GTX 750 GM206），GPU 数据库单列「GeForce GTX 750 GM206」，维基 GeForce 700 规格表亦列「GTX 750v2 / GM206-150-A1 / 2015-11-17」，国内零售页（Maxsun GTX750 变形金刚 2G）标核心代号 GM206。表内「GTX 750 / GM206 / Ti 1169/1169/1276」正是「GM107 原版 + GM206 重发版 + Ti」三款；把 GM206 改成 GM107 会把两颗不同芯片的 SKU 合并，并与同格重复的 GTX 750 名称冲突。所给来源（EVGA GTX 750 产品页）只描述 GM107 原版，不构成对标签的反证。分数 1169 与 GM107 版同值亦合理（两版频率 1020/1085 vs 1038/1188，性能几乎一致）。"
+    },
+    {
+      "sheet": "桌面GPU·NVIDIA",
+      "name": "GT 240",
+      "field": "score",
+      "decision": "uncertain",
+      "corrected": null,
+      "confidence": 0.55,
+      "source": "https://fpsbench.com/gpu/nvidia-geforce-gt-240 ; https://fpsbench.com/gpu/nvidia-geforce-gts-450",
+      "reason": "方向成立但数值不可单独采纳。成立的部分：423 明显偏高——同格 GT 220 = 174，而 GT 240（96SP@1340、257 GFLOPS）约为其 2 倍；同列 9600 GT = 347、9800 GT = 394 也应按实物低于 GT 240 的反面，即 GT 240 应低于 9800 GT。不成立的部分：建议值 120 是按 Fermi 行标尺（GTS 450 = 246）折算的，但 GT 240 所在的 2008/2009 行整体比 Fermi 行高约 2–3 倍（9600 GT 347、9800 GT 394、GTX 280 570；按 TS/TF≈990 折算这些卡只值 100–150 / 350 左右），两行标尺互不兼容；一旦只把 GT 240 压到 120，就会出现「GT 240(120) < GT 220(174)」的同格硬倒挂，比现状更糟。另：GT 215 仅 DX10.1，不可能有 Time Spy 实测，该条 est=false 本身已是标记错误（另一字段）。正解是 2008–2011 整段统一重标定；若必须单点修，行内两个锚点（1.8× GT 220、0.8× 9800 GT）一致指向 ~310–330。故本条留待整段成批复核。"
+    },
+    {
+      "sheet": "桌面GPU·NVIDIA",
+      "name": "9800 GT",
+      "field": "col",
+      "decision": "apply",
+      "corrected": "60",
+      "confidence": 0.65,
+      "source": "https://www.techpowerup.com/gpu-specs/geforce-9800-gtx.c237",
+      "reason": "已核表：该 2008 行 col 80 = 9800 GT(394)+9800 GTX+(~437)、GTX 280(~570)、GTX 285(~620)；col 70 空置；col 60 = GTX 260(~470)、9600 GT(347)。9800 GT/GTX+ 是 G92b 中高端（112/128 SP、600/738MHz），既非 90/80 档次旗舰，分数 394/437 也正好落在 col 60 的 347 与 470 之间；移入后列内单调、左强右弱均保持（437 < 470），col 80 只剩 GTX 280/285 也更符合「80 档 = 该代次旗舰」。修正后同格 3 个家族，未超「同格最多 3 个家族」约定。备注：说明里「col 70 空置 / col 60 才是它该在的位置」前后略有矛盾，按分数序列与列单调性判定目标应为 60（若放 70，则 437 仍低于右侧 col 60 的 470，违反列序）。"
+    },
+    {
+      "sheet": "移动CPU·AMD",
+      "name": "R7 6800H",
+      "field": "variant",
+      "decision": "apply",
+      "corrected": "13000",
+      "confidence": 0.8,
+      "source": "https://www.notebookcheck.net/i7-1255U-vs-R9-6900HS-vs-R7-6800H_14074_14118_14082.247596.0.html",
+      "reason": "本条 field=variant 实指 R7 6800U 家族「H」变体的分数（本表 6800U/HS/H = 10400/12624/14586），故 corrected 为数字而非标签。已核对 NBC 同页 CB R23 多核：6800H min 11481 / avg 12957 / median 13094 / max 14660（n=11）——现 14586 高于均值 12.6%，基本等于 max，属「取峰值」；而本表既定口径是取 NBC 型号均值、不取峰值（见 data/REPORT.md 对掌机/移动芯片的处理）。且 14586 反超 R9 6900HX(14096) 与 6900HS(12922)：6900HX 频率与功耗更高，6800H 不应更快。取 13000（≈均值 12957 / 中位 13094）。同 SKU、同指标（R23 多核）、同平台（移动）。"
+    },
+    {
+      "sheet": "移动CPU·AMD",
+      "name": "R7 7435HS",
+      "field": "row",
+      "decision": "apply",
+      "corrected": "2023 · Zen 3+（Rembrandt 刷新）",
+      "confidence": 0.92,
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-7-7435hs.html ; https://www.techpowerup.com/cpu-specs/ryzen-7-7435hs.c3919",
+      "reason": "AMD 官方产品页明确：Former Codename = Rembrandt R、Processor Architecture = Zen 3+、8C/16T、3.1–4.5GHz、45W(cTDP 35–54W)、TSMC 6nm、FP7r2、2023 年；TechPowerUp 同写 Rembrandt-R / Zen 3+。7435HS 属 7735HS/7535U/7435HS/7235HS 这一族 Rembrandt 刷新（无核显版），与 7640U/8640U 的 Phoenix/Hawk Point Zen 4 不是同一代核心，留在「2023 · Zen 4」行会把 Zen 3+ 芯片混进 Zen 4。年份 2023 正确，仅架构需改。若流水线不能新建行，可并入既有「2022 · Zen 3+」行（同一 Rembrandt 硅片）。"
+    },
+    {
+      "sheet": "移动CPU·AMD",
+      "name": "R5 7535U",
+      "field": "row",
+      "decision": "apply",
+      "corrected": "2023 · Zen 3+（Rembrandt 刷新）",
+      "confidence": 0.92,
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7535u.html",
+      "reason": "已抓取 AMD 官方页：Former Codename = Rembrandt R、Processor Architecture = Zen 3+、6C/12T、2.9/4.55GHz、28W(cTDP 15–30W)、TSMC 6nm、FP7、DDR5/LPDDR5、Launch Date Q1 2023。故「2023 · Zen 4」为硬错误；属于 7035 系列（Rembrandt 刷新的低编号命名），与同批 7640U（Phoenix, Zen 4）不同代。若不能新建行，可并入既有「2022 · Zen 3+」行。"
+    },
+    {
+      "sheet": "移动CPU·AMD",
+      "name": "R7 5700U",
+      "field": "row",
+      "decision": "apply",
+      "corrected": "2021 · Zen 2",
+      "confidence": 0.9,
+      "source": "https://www.techpowerup.com/cpu-specs/ryzen-7-5700u.c2744 ; https://www.notebookcheck.net/AMD-Ryzen-7-5700U-Processor-Benchmarks-and-Specs.510416.0.html",
+      "reason": "TechPowerUp 已核实：5700U = Lucienne，架构写明「Zen 2 (Lucienne)」，2021-01-12 发布，8C/16T 1.8/4.3GHz、8MB L3、FP6；NBC 机型页亦注明「In spite of what its name may suggest, Ryzen 7 5700U is not a Zen 3 part」。真正的 Zen 3 U 是 5600U/5800U（本表已正确标 2021 · Zen 3），此处是按 5000 序列误推架构。分数 8,959 与 NBC 8,650（n=20）差 3.6%，在容差内，无需改分。若不能新建行，可并入既有「2020 · Zen 2」行（Lucienne 即 Renoir 改名硅片）。同批 R5 5500U、R3 5300U 的同类行标签错误不在本批，建议一并处理。"
+    },
+    {
+      "sheet": "移动CPU·AMD",
+      "name": "R3 7320U",
+      "field": "row",
+      "decision": "apply",
+      "corrected": "2022 · Zen 2",
+      "confidence": 0.9,
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-3-7320u.html ; https://www.techpowerup.com/cpu-specs/ryzen-3-7320u.c3045",
+      "reason": "已验证 AMD 官方页：Former Codename = Mendocino、Processor Architecture = Zen 2、Launch Date = 09/20/2022、4C/8T、4MB L3、RDNA2 核显；TechPowerUp 写「Zen 2 (Mendocino)」。原「2023 · Zen 4」错，年份亦应改 2022（本表其余条目按发布年记，如 5700U=2021、5425U=2021）。Mendocino 与 Renoir/Lucienne 不是同一颗 die，故 corrected 取「2022 · Zen 2」建议单列一行（可标 Mendocino）；若流水线只能并入既有行，则退为「2020 · Zen 2」并在备注注明 Mendocino，以免把 2022 年入门 SoC 混进 Renoir。附注（不属本条）：同批 R3 7330U 应为 Barcelo R / Zen 3（AMD 官方页），7320U 分值 4,433 与 NBC 4,809 差 7.8%，在 10% 容差内，不改分。"
+    },
+    {
+      "sheet": "移动CPU·AMD",
+      "name": "R7 2700U",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "3450",
+      "confidence": 0.75,
+      "source": "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html ; https://www.notebookcheck.net/Celeron-3965U-vs-R7-2700U-vs-R7-PRO-2700U_9592_9314_10132.247596.0.html",
+      "reason": "同 SKU 同指标核验：NBC 给 2700U 的 CB R23 多核 3,603（单核 886），现 2,565 低 29%，远超 10% 容差。2,565 与 topcpu 聚合库同源，且该库同时给出 2500U 2,861 高于 2700U，以及 2700U 单核 819 对应 2565/819 ≈ 3.1 的 SMT 倍率（4C/8T 常态 4.0–4.5），说明这条 multi 是坏样本。表内也自相矛盾：无 SMT、频率更低的 R3 2300U（2,637）反而高于 2700U，且 3700U(3,792) 与 2700U 形成 48% 的 Zen→Zen+ 代差（实测仅 5–10%）。取 3,450（NBC 3,603 与 3,400–3,600 区间内的保守值），使 2700U/3700U = 0.91。附带（不属本条）：R5 3500U 2,752 低于 2500U 2,861、R3 2300U 2,637 高于 NBC 2,360，建议另案复核。"
+    }
+  ]
+}

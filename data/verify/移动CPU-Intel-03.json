@@ -1,0 +1,220 @@
+{
+  "sheet": "移动CPU·Intel",
+  "part": 3,
+  "entries": [
+    {
+      "name": "i5-12600H",
+      "score": 13634.0,
+      "est": false,
+      "row": "2022 · Alder Lake 移动版",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-12500H",
+      "score": 13201.0,
+      "est": false,
+      "row": "2022 · Alder Lake 移动版",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra 7 268V",
+      "score": 12984.0,
+      "est": false,
+      "row": "2024–2025 · Ultra 200 (Arrow/Lunar Lake)",
+      "col": "7 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Core 5 210H",
+      "score": 12891.0,
+      "est": false,
+      "row": "2025–2026 · Ultra 200 Plus / Ultra 300",
+      "col": "入门",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-11950H",
+      "score": 12649.0,
+      "est": false,
+      "row": "2021 · Tiger Lake",
+      "col": "9 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra 5 125U",
+      "score": 9808.0,
+      "est": false,
+      "row": "2024 · Ultra 100 (Meteor Lake)",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "H",
+          "score": 12621.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-11850H",
+      "score": 12233.0,
+      "est": false,
+      "row": "2021 · Tiger Lake",
+      "col": "7 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-11800H",
+      "score": 12069.0,
+      "est": false,
+      "row": "2021 · Tiger Lake",
+      "col": "7 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-11900H",
+      "score": 12038.0,
+      "est": false,
+      "row": "2021 · Tiger Lake",
+      "col": "9 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-11600H",
+      "score": 10540.0,
+      "est": false,
+      "row": "2021 · Tiger Lake",
+      "col": "7 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-10980HK",
+      "score": 10535.0,
+      "est": false,
+      "row": "2020 · Comet Lake 移动版",
+      "col": "9 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra 9 288V",
+      "score": 10529.0,
+      "est": false,
+      "row": "2024–2025 · Ultra 200 (Arrow/Lunar Lake)",
+      "col": "9 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-12450H",
+      "score": 9883.0,
+      "est": false,
+      "row": "2022 · Alder Lake 移动版",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "X",
+          "score": 10026.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-10870H",
+      "score": 9824.0,
+      "est": false,
+      "row": "2020 · Comet Lake 移动版",
+      "col": "7 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-11500H",
+      "score": 9505.0,
+      "est": false,
+      "row": "2021 · Tiger Lake",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i9-10885H",
+      "score": 9395.0,
+      "est": false,
+      "row": "2020 · Comet Lake 移动版",
+      "col": "9 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-11400H",
+      "score": 9315.0,
+      "est": false,
+      "row": "2021 · Tiger Lake",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i5-11260H",
+      "score": 8943.0,
+      "est": false,
+      "row": "2021 · Tiger Lake",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "i7-10875H",
+      "score": 8877.0,
+      "est": false,
+      "row": "2020 · Comet Lake 移动版",
+      "col": "7 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Ultra 5 335",
+      "score": 8775.0,
+      "est": false,
+      "row": "2025–2026 · Ultra 200 Plus / Ultra 300",
+      "col": "5 系",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动 CPU"
+    }
+  ]
+}

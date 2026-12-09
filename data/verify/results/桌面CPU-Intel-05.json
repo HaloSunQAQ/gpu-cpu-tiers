@@ -1,0 +1,59 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/桌面CPU-Intel-05.json",
+  "sheet": "桌面CPU·Intel",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "i3-530",
+      "field": "row",
+      "current": "2008–2009 · Core i7 (Nehalem)",
+      "suggested": "2010 · Core i7 (Westmere)",
+      "severity": "medium",
+      "source": "https://www.cpu-monkey.com/en/compare_cpu-intel_core_i3_530-vs-intel_core_i3_550",
+      "note": "i3-530 是 Clarkdale（32nm、LGA1156、2C/4T、4MB L3、73W），发布时间 Q1/2010（CPU-Monkey 该页记为 Q1/2010，Intel ARK 为 2010-01-07），不属于「2008–2009 · Core i7 (Nehalem)」行。同硅的兄弟型号 i3-550（Q2/2010、3.2GHz）本表已正确放在「2010 · Core i7 (Westmere)」行（同行的 i5-680 也是 Clarkdale），530/550 被拆到两个代际行属自相矛盾。建议把 i3-530 移到 2010 行。"
+    },
+    {
+      "name": "i3-530",
+      "field": "score",
+      "current": 666.0,
+      "suggested": 920.0,
+      "severity": "high",
+      "source": "https://www.cpu-monkey.com/en/compare_cpu-intel_core_i3_530-vs-intel_core_i3_550",
+      "note": "CPU-Monkey 同硅对比结论：多核 i3-550 仅比 i3-530 高约 10%（单核约 10%），两者同为 2C/4T、4MB L3、73W，只有频率 3.2GHz vs 2.93GHz（+9%）之差。本表却给 i3-550=1011、i3-530=666，相差 34%，且 530 比 550 低 34% 远大于频率差——530 明显被低估（疑似拟合时按 2C/2T 或无 HT 处理）。按本表自身 i3-550=1011 反推 530≈1011/1.10≈920；绝对 CB R23 多核两者实测约 1,100–1,250，本表 Clarkdale 整体偏低，但 530 的偏差最大。改后 tier 仍为 0（入门）。"
+    },
+    {
+      "name": "i7-920",
+      "field": "score",
+      "current": 1500.0,
+      "suggested": 2440.0,
+      "severity": "high",
+      "source": "https://fpsbench.com/compare/cpu/intel-core-i7-920-vs-intel-xeon-e5540",
+      "note": "该页收录 i7-920 Cinebench R23 多核 2,442（单核 344）；同为 Nehalem 4C/8T 的 Xeon W5590（3.33GHz）R23 多核约 2,867，按频率折算 i7-920 也应在 2,300–2,450 区间。本表 1,500 偏低约 38%。同表 i5-2500K（Sandy 4C/4T）为 2,826（与实测相符），而真实 R23 中 i7-920 与 2500K 基本同级，本表却只有 2500K 的 53%，把 Nehalem→Sandy 的代际落差夸大成 1.88 倍。若采纳 2,440，tier 会由 1（低端）升到 2（中低端）。est=true（表内 2000–2013 段为硬估算），但有多来源实测反证，故仍报。"
+    },
+    {
+      "name": "i7-870",
+      "field": "score",
+      "current": 1567.0,
+      "suggested": 2400.0,
+      "severity": "high",
+      "source": "https://www.computerbase.de/forum/threads/neuer-cpu-benchmark-die-community-testet-prozessoren-in-cinebench-r23.1980752/page-129#post-31186774",
+      "note": "ComputerBase 社区实测：i7-870 @3.2GHz 多核 2,392、单核 521（R23），多核/单核比 4.6 符合 Lynnfield 4C/8T 预期；CPU-Monkey 亦给约 2,672。本表 1,567 偏低约 35–41%。est=true 的老平台，但有实测反证故仍报。同排 i7-965（1631）、i7-975（1662）同样偏低约 40%（R23 应在 2,700–2,900），本批未单列，建议整排 Nehalem/Lynnfield 数值统一按实测重标。"
+    }
+  ],
+  "unverifiable": [
+    "i7-975",
+    "i7-965",
+    "i5-750",
+    "i5-680",
+    "i3-550",
+    "i3-2100",
+    "i3-3220",
+    "i3-4130",
+    "Core 2 Extreme QX9650",
+    "Core 2 Quad Q9650",
+    "Core 2 Extreme QX6800",
+    "Core 2 Quad Q6600",
+    "Pentium EE 840",
+    "Core 2 Duo E8600"
+  ]
+}

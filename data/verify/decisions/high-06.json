@@ -1,0 +1,127 @@
+{
+  "file": "data/verify/high-06.json",
+  "sheet": "移动CPU·Intel",
+  "standard": "CPU 单一指标：Cinebench R23 多核（笔记本单路整机样本）；须同一 SKU、同一测试模式、同一平台",
+  "decisions": [
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "Ultra X7 368H",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "18200",
+      "confidence": 0.75,
+      "source": "https://www.notebookcheck-cn.com/Intel-Panther-Lake-Ultra-X7-368H.1202514.0.html",
+      "reason": "同 SKU 同指标锚点成立但样本极薄（NBC 368H 页：R23 多核均值 17,201，n=2），故以同代同平台兄弟 SKU 交叉定标：358H NBC 均值 18,086（XPS 14 实测 18,932）、386H 实测 20,841–21,186。368H 相对 358H 仅 +0.2GHz、同为 4P+8E+4LPE、25W/80W，落在 18,100–18,300 合理。原值 23,725 比同表旗舰 386H(17,506) 高 36%、比 386H 实测上限 21,186 高 12%，实测与物理双双不成立。取 18,200，使 386H > 368H > 358H(修正 18,100) 的序正确。"
+    },
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "Ultra X7 358H",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "18100",
+      "confidence": 0.75,
+      "source": "https://www.notebookcheck-tr.com/Intel-Panther-Lake-Ultra-X7-358H-Notebook-Processor.1202334.0.html",
+      "reason": "同 SKU 同指标（NBC 358H 页 R23 多核：均值 18,086 / 中位 18,932 / 上限 19,916；样本含 XPS 14 18,932 与 Framework 13 Pro 13,204）。原值 21,056 超实测上限 5.7%，无任何样本支持。取 18,100，与均值偏差 0.1%；中位/高值档 18,900 同在噪声带内，按保守取均值口径，且与本次修正后 368H(18,200)、386H(20,841) 保持同代正序。"
+    },
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "Ultra 9 275HX",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "35500",
+      "confidence": 0.8,
+      "source": "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html",
+      "reason": "同 SKU 同指标（NBC 榜单 275HX 的 R23 多核均值 35,589，n=31），另有 35,481（专业评测）与 34,616/39,375（10 轮连续）互证，量级一致。原值 31,244 低于多源实测约 12%，且低于同表 i9-14900HX(31,592)，而实测 275HX 多核领先 14900HX 约 11%，倒挂成立。取 35,500 亦与同表 Ultra 9 290HX(38,581)、285HX(38,999) 保持正序。"
+    },
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "Ultra 9 386H",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "20841",
+      "confidence": 0.7,
+      "source": "https://www.notebookcheck.net/Core-Ultra-9-386H-is-barely-any-faster-than-the-Core-Ultra-9-285H-in-first-benchmark-tests.1284894.0.html",
+      "reason": "同 SKU 同指标直接实测（NBC 2026-04，Lenovo Pro 9 16IPH11，R23 多核 20,841）。原值 17,506 低约 16%，并与同表 368H(23,725)/358H(21,056) 形成旗舰低于 X7 的倒挂。按实测锚点取 20,841。遗留问题（另案）：表中 Ultra 9 285H 记 22,192，而 NBC 实测 285H=20,191、386H=20,841（差 3%），故修正后 386H 反低于 285H，属 285H 一项偏高约 10%，本批不在范围内。"
+    },
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "Ultra 5 135U",
+      "field": "variant",
+      "decision": "apply",
+      "corrected": "H（Ultra 5 135H）= 11876",
+      "confidence": 0.85,
+      "source": "https://www.notebookcheck-tr.com/Intel-Intel-Meteor-Lake-H-Ultra-5-135H-Notebook-Processor.783485.0.html",
+      "reason": "同 SKU（135H 变体）同指标：NBC R23 多核均值 11,876 ≈ 中位 11,875.5（n>20，区间 10,951–12,800）。原值 13,888 超实测上限 8.5%。同批自检支持：Ultra 7 155H 表值 15,052 与 NBC 15,028 吻合，说明系列整体按 NBC 标定，仅此变体偏高。仅改 H 值，U 值（8,654）不动，故以 variant 文本形式给出目标。"
+    },
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "i5-13450HX",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "16797",
+      "confidence": 0.8,
+      "source": "https://www.notebookcheck-ru.com/Intel-i5-13450HX.846492.0.html",
+      "reason": "同 SKU 同指标：NBC R23 多核 最小值 16,575 / 均值 16,869 / 中位 16,797 / 最大 17,234。原值 14,791 低于实测最小值 11%，且与同表 i5-13500H(14,722) 几乎持平——55W 的 6P+4E HX 件不应只与 45W 的 13500H 打平。取实测中位 16,797，仍低于同表 i5-14500HX(19,041)、i5-12650HX(18,291)，序不破坏。"
+    },
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "Ultra 7 268V",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "10600",
+      "confidence": 0.78,
+      "source": "https://www.notebookcheck.net/Arc-G3-vs-Core-Ultra-7-268V-vs-Ultra-7-365_21189_17991_20450.247596.0.html",
+      "reason": "同 SKU 同指标：NBC R23 多核 最小 9,835 / 均值 10,561 / 中位 10,653 / 最大 10,913。原值 12,984 超实测上限 19%。同批自检：Ultra 9 288V 表值 10,529（NBC 均值 10,097、中位 10,178）已按 NBC 标定，268V 却高出 23%，Lunar Lake 内部倒挂。取 10,600（均值与中位之间），与 288V 的 0.7% 差在噪声内。"
+    },
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "i5-12450H",
+      "field": "score",
+      "decision": "reject",
+      "corrected": null,
+      "confidence": 0.55,
+      "source": "https://www.notebookcheck.net/i5-12500H-vs-i3-10110U-vs-i5-12450H_14055_11463_14057.247596.0.html",
+      "reason": "同 SKU 同指标锚点存在（NBC R23 多核 最小 7,662 / 均值 8,809 / 中位 8,511 / 最大 10,610），但原值 9,883 落在实测样本区间内，仅高于均值 12%、低于实测上限 7%，属 45W+ 机型的可达值，不构成必须纠错的离群。提案的两条旁证均不成立：①『本表按中位数标定』自检与事实相反——同表 i5-12500H 记 13,201，反而低于 NBC 中位 13,461；②与 12500H 的比值论证依赖两家样本构成（12450H 样本多为薄型 45W，12500H 多为游戏本）不同，不能推出 11% 下调。维持 9,883，若数据方后续以同一机型实测（如同机同功耗）证伪再改。"
+    },
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "i7-8850H",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "5800",
+      "confidence": 0.8,
+      "source": "https://www.notebookcheck.com/i5-8400H-vs-i3-8109U-vs-i7-8850H_9572_10066_9578.247552.0.html",
+      "reason": "同 SKU 同指标：NBC 该型号 R23 多核均值 5,742（n=15，另一页 n=35 同值）。原值 4,984 低约 13%。同表倒挂成立：i7-8750H 记 6,297，两型同核（6C/12T）、同 TDP（45W），8850H 频率更高（2.6/4.3 vs 2.2/4.1）却低 21%，物理不成立。按实测均值取 5,800（落在 5,700–6,000 区间）。遗留（另案）：修正后 8850H(5,800) 仍低于 8750H(6,297) 约 8%，该对同规格 SKU 需整对复核。"
+    },
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "i5-8400H",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "4500",
+      "confidence": 0.7,
+      "source": "https://www.notebookcheck.com/i5-8400H-vs-i3-8109U-vs-i7-8850H_9572_10066_9578.247552.0.html",
+      "reason": "同 SKU 同指标：NBC 对比页 8400H 的 R23 多核 4,657（该页三列归属明确：8400H=4,657 / i3-8109U=2,004 / 8850H=5,742），与同页 8850H 的 5,742 互相印证判读无误。原值 4,035 低约 13%，且低于同核同线、频率更低的 i5-8300H(4,417) 8.7%，倒挂成立。取 4,500：贴近实测 4,657，同时以 8300H 的 4,417 为下界，避免修完又造出新的反序。"
+    },
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "i3-8130U",
+      "field": "score",
+      "decision": "uncertain",
+      "corrected": null,
+      "confidence": 0.4,
+      "source": "https://www.cpu-monkey.com/de/compare_cpu-intel_core_i3_8130u-vs-intel_core_i3_10110u",
+      "reason": "方向可信但锚点不合规：唯一同 SKU 同指标的 R23 多核数值（CPU-Monkey 1,391）被提案自身否定，提议的 1,720 实际依据是 NBC 的 Cinebench R20（774）×2.3–2.4 的跨测试模式折算与跨 SKU 物理标定，属『换指标推算』而非同指标锚点，且该建议值恰好等于库内 i3-8145U(1,720)，取值依据是凑平而非实测。倒挂事实成立（8130U 2,124 高于更快的 8145U 1,720 达 23%，也高于 i5-7200U 2,040、i7-7500U 1,952），说明原值很可能偏高，但缺 R23 直接锚点，无法产出可审计的单一数字。建议数据方补 NBC/CPU-Monkey 的 R23 多核实测（或同机型整机样本）后再改，本批不改。"
+    },
+    {
+      "sheet": "移动CPU·Intel",
+      "name": "i7-6500U",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "1858",
+      "confidence": 0.65,
+      "source": "https://cpugate.com/zh/cpu-comparison/intel_core_i7-6500u-vs-intel_core_i7-6700hq",
+      "reason": "同 SKU 同指标：CPU-Monkey 与 cpugate 均给 R23 多核 1,858（同源家族，独立性有限，故置信度打折）。库内物理标定同向支持：i5-6200U（2.3/2.8，同为 2C/4T 15W Skylake）记 1,694，i7-6500U 仅 +0.2GHz 基频/+0.3GHz 睿频、多 1MB L3，不可能高出 22%（2,072），1,850–1,950 才是合理带。提案 note 中『2072 排在 2040、2124 之下』的表述有误（2,072 实高于 2,040），但不影响结论。取 1,858。"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "sheet": "专业显卡·NVIDIA",
+  "part": 3,
+  "entries": [
+    {
+      "name": "Quadro K600",
+      "score": 230.0,
+      "est": true,
+      "row": "Quadro Kepler (2012–2013)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "NVS 510",
+      "score": 200.0,
+      "est": true,
+      "row": "Quadro Kepler (2012–2013)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro 400",
+      "score": 120.0,
+      "est": true,
+      "row": "Quadro Fermi (2010–2011)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro FX 4500",
+      "score": 90.0,
+      "est": true,
+      "row": "Quadro FX (2003–2007)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro FX 380",
+      "score": 50.0,
+      "est": true,
+      "row": "Quadro FX Tesla (2008–2009)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro FX 1400",
+      "score": 45.0,
+      "est": true,
+      "row": "Quadro FX (2003–2007)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro4 900 XGL",
+      "score": 40.0,
+      "est": true,
+      "row": "Quadro4 (2002)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    },
+    {
+      "name": "Quadro2 Pro",
+      "score": 20.0,
+      "est": true,
+      "row": "Quadro2 (2000–2001)",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "专业显卡"
+    }
+  ]
+}

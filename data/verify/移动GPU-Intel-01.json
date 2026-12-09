@@ -1,0 +1,133 @@
+{
+  "sheet": "移动GPU·Intel",
+  "part": 1,
+  "entries": [
+    {
+      "name": "Arc A770M (移动独显)",
+      "score": 10649.0,
+      "est": false,
+      "row": "Alchemist (DG2)",
+      "col": "独显 旗舰",
+      "tier": 4,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Arc A730M (移动独显)",
+      "score": 7485.0,
+      "est": false,
+      "row": "Alchemist (DG2)",
+      "col": "独显 主流",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "Arc A550M (移动独显)",
+          "score": 5235.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Arc B390 (Panther Lake 核显, 12 Xe3)",
+      "score": 6656.0,
+      "est": false,
+      "row": "Xe3 (Panther Lake)",
+      "col": "核显 高",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Arc B370 (Panther Lake 核显, 10 Xe3)",
+      "score": 6030.0,
+      "est": false,
+      "row": "Xe3 (Panther Lake)",
+      "col": "核显 中",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Arc 140V (Lunar Lake 核显, 8 Xe2)",
+      "score": 4222.0,
+      "est": false,
+      "row": "Xe2-LPG (Lunar Lake)",
+      "col": "核显 高",
+      "tier": 3,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Arc 140T (Arrow Lake-H 核显, 8 Xe)",
+      "score": 3790.0,
+      "est": false,
+      "row": "Xe-LPG+ (Arrow Lake-H)",
+      "col": "核显 高",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Iris Xe MAX (DG1, 移动独显)",
+      "score": 1743.0,
+      "est": false,
+      "row": "Xe-LP (DG1)",
+      "col": "独显 旗舰",
+      "tier": 2,
+      "variants": [
+        {
+          "label": "Arc 130T (Arrow Lake-H 核显, 7 Xe)",
+          "score": 3448.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "Arc 140T (Arrow Lake-H 核显, 8 Xe)",
+          "score": 3790.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Arc 130V (Lunar Lake 核显, 7 Xe2)",
+      "score": 3545.0,
+      "est": false,
+      "row": "Xe2-LPG (Lunar Lake)",
+      "col": "核显 中",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Arc 130T (Arrow Lake-H 核显, 7 Xe)",
+      "score": 3448.0,
+      "est": false,
+      "row": "Xe-LPG+ (Arrow Lake-H)",
+      "col": "核显 中",
+      "tier": 2,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "Arc A370M (移动独显)",
+      "score": 3440.0,
+      "est": false,
+      "row": "Alchemist (DG2)",
+      "col": "独显 入门",
+      "tier": 2,
+      "variants": [
+        {
+          "label": "Arc A350M (移动独显)",
+          "score": 2749.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "移动显卡"
+    }
+  ]
+}

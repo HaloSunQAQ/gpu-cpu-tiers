@@ -1,0 +1,166 @@
+{
+  "sheet": "移动GPU·NVIDIA",
+  "part": 3,
+  "entries": [
+    {
+      "name": "GeForce GTX 280M",
+      "score": 219.0,
+      "est": true,
+      "row": "GeForce 9M / GTX 200M (Tesla)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 555M",
+      "score": 193.0,
+      "est": false,
+      "row": "Fermi (GTX 4xxM/5xxM)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 445M",
+      "score": 187.0,
+      "est": false,
+      "row": "Fermi (GTX 4xxM/5xxM)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce GTX 260M",
+      "score": 184.0,
+      "est": true,
+      "row": "GeForce 9M / GTX 200M (Tesla)",
+      "col": "70",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce 9800M GTX",
+      "score": 177.0,
+      "est": true,
+      "row": "GeForce 9M / GTX 200M (Tesla)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 550M",
+      "score": 170.0,
+      "est": false,
+      "row": "Fermi (GTX 4xxM/5xxM)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 540M",
+      "score": 158.0,
+      "est": false,
+      "row": "Fermi (GTX 4xxM/5xxM)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GT 435M",
+      "score": 151.0,
+      "est": false,
+      "row": "Fermi (GTX 4xxM/5xxM)",
+      "col": "30 · GT",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce 8800M GTX",
+      "score": 147.0,
+      "est": true,
+      "row": "GeForce 9M / GTX 200M (Tesla)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce Go 7950 GTX",
+      "score": 67.0,
+      "est": true,
+      "row": "GeForce 6/7 Go (2004–2006)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce Go 7900 GTX",
+      "score": 58.0,
+      "est": true,
+      "row": "GeForce 6/7 Go (2004–2006)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce Go 6800 Ultra",
+      "score": 55.0,
+      "est": true,
+      "row": "GeForce 6/7 Go (2004–2006)",
+      "col": "70",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce Go 7600",
+      "score": 44.0,
+      "est": true,
+      "row": "GeForce 6/7 Go (2004–2006)",
+      "col": "60",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce 8600M GT",
+      "score": 43.0,
+      "est": true,
+      "row": "GeForce 8/9M 中端 (2007)",
+      "col": "60",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce4 4200 Go",
+      "score": 31.0,
+      "est": true,
+      "row": "GeForce2/4 Go (2001–2002)",
+      "col": "60",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    },
+    {
+      "name": "GeForce FX Go 5700",
+      "score": 25.0,
+      "est": true,
+      "row": "GeForce FX Go (2003–2005)",
+      "col": "60",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动显卡"
+    }
+  ]
+}

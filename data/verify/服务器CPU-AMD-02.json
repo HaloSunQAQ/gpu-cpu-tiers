@@ -1,0 +1,206 @@
+{
+  "sheet": "服务器CPU·AMD",
+  "part": 2,
+  "entries": [
+    {
+      "name": "EPYC 75F3",
+      "score": 16249.0,
+      "est": true,
+      "row": "EPYC Milan / Milan-X",
+      "col": "入门",
+      "tier": 5,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 7J13",
+      "score": 13812.0,
+      "est": true,
+      "row": "EPYC Milan / Milan-X",
+      "col": "入门",
+      "tier": 4,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6386 SE",
+      "score": 3945.0,
+      "est": false,
+      "row": "Opteron Abu Dhabi (2012–2014)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6338P",
+      "score": 3800.0,
+      "est": true,
+      "row": "Opteron Abu Dhabi (2012–2014)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6282 SE",
+      "score": 3667.0,
+      "est": true,
+      "row": "Opteron Interlagos (2011–2012)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6380",
+      "score": 3566.0,
+      "est": false,
+      "row": "Opteron Abu Dhabi (2012–2014)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6276",
+      "score": 3419.0,
+      "est": true,
+      "row": "Opteron Interlagos (2011–2012)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6272",
+      "score": 3170.0,
+      "est": true,
+      "row": "Opteron Interlagos (2011–2012)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6366 HE",
+      "score": 3058.0,
+      "est": true,
+      "row": "Opteron Abu Dhabi (2012–2014)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6180 SE",
+      "score": 2944.0,
+      "est": false,
+      "row": "Opteron Interlagos (2011–2012)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6348",
+      "score": 2902.0,
+      "est": true,
+      "row": "Opteron Abu Dhabi (2012–2014)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6344",
+      "score": 2714.0,
+      "est": true,
+      "row": "Opteron Abu Dhabi (2012–2014)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6238",
+      "score": 2704.0,
+      "est": false,
+      "row": "Opteron Interlagos (2011–2012)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6176 SE",
+      "score": 2677.0,
+      "est": true,
+      "row": "Opteron Magny-Cours (2010)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6172",
+      "score": 2444.0,
+      "est": true,
+      "row": "Opteron Magny-Cours (2010)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6168",
+      "score": 2212.0,
+      "est": true,
+      "row": "Opteron Magny-Cours (2010)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6220",
+      "score": 2051.0,
+      "est": true,
+      "row": "Opteron Interlagos (2011–2012)",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6320",
+      "score": 1903.0,
+      "est": true,
+      "row": "Opteron Abu Dhabi (2012–2014)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6136",
+      "score": 1862.0,
+      "est": true,
+      "row": "Opteron Magny-Cours (2010)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "Opteron 6128",
+      "score": 1552.0,
+      "est": true,
+      "row": "Opteron Magny-Cours (2010)",
+      "col": "入门",
+      "tier": 1,
+      "variants": [],
+      "platform": "服务器 CPU"
+    }
+  ]
+}

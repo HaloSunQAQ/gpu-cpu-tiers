@@ -1,0 +1,125 @@
+{
+  "file": "data/verify/high-04.json",
+  "decisions": [
+    {
+      "sheet": "桌面CPU·AMD",
+      "name": "A10-7850K",
+      "field": "score",
+      "decision": "uncertain",
+      "corrected": null,
+      "confidence": "low",
+      "source": "https://www.notebookcheck.net/AMD-A-Series-A10-7850K-APU-Desktop.112876.0.html",
+      "reason": "来源只有该 SKU 的 R20 多核 681 / R15 多核 318，建议值 1700 是用跨 SKU 的 R20→R23 系数 2.5 折算而来，不是该型号的 R23 实测，属「不同测试模式 + 模型系数」，按口径只能 uncertain。方向可信（Kaveri 7850K 的 R23 约 1600-1750，与表内 i3-2100=1710 同档），但单独上调会破坏本表 AMD 段内部次序：同表 A10-5800K=1242、FX-4100=1105，真实 7850K 仅比 5800K 快约 14%，落到 1700 会变成快 37%，形成新倒挂。note 自身也指出 2006-2014 段整体只有实测的 0.6-0.65 倍，应整段按同一系数重标，不宜单改一格。"
+    },
+    {
+      "sheet": "桌面CPU·AMD",
+      "name": "Athlon II X4 640",
+      "field": "score",
+      "decision": "uncertain",
+      "corrected": null,
+      "confidence": "medium",
+      "source": "https://www.cpu-monkey.com/en/cpu-amd_athlon_ii_x4_640",
+      "reason": "证据质量是本批最好的一条：cpu-monkey 给该型号 Cinebench R23 多核 1471（单核 389），hwbot 的 @3770MHz R20 741cb 折算回 3.0GHz 约 590、×2.5≈1475，同 SKU 同指标同平台，两条独立来源互证。但不能按 1470 单条落表：同表 Athlon II X4 645（3.1GHz）=949、X4 620（2.6GHz）=875 仍处在 0.6-0.65 倍压缩标尺上，单条改成 1470 会让 640（3.0GHz）反超 645 达 55%，明显倒挂。建议与 645/620 及 2006-2014 整段按统一系数（约 1.55-1.6）一起重标，届时 1470 可直接采用。"
+    },
+    {
+      "sheet": "桌面CPU·Intel",
+      "name": "Core 5 120F",
+      "field": "row",
+      "decision": "apply",
+      "corrected": "2025 · Raptor Lake（Core 系列，LGA-1700）",
+      "confidence": "high",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/245111/intel-core-5-processor-120f-18m-cache-up-to-4-50-ghz/specifications.html",
+      "reason": "Intel ARK 可查：Desktop、6 个 P 核 + 0 个 E 核、12 线程、18MB L3、4.5GHz、Intel 7、FCLGA1700、DDR4-3200/DDR5-4800、Q3'25 上市、65W/110W；媒体（heise、VideoCardz、PConline）一致指出它是 Core i5-12400(F) 的改名型号（Intel 官网归入 Raptor Lake 家族，硅片实为 Alder Lake），与 Ultra 200S Plus（Arrow Lake、LGA-1851、DDR5）既不同代也不同平台，行归属错误成立。备注：命名上按 Intel 官方口径写 Raptor Lake 即可；若要更严谨可写「2025 · Core 100（Alder Lake 改名，LGA-1700）」，但留在 Ultra 200S Plus 行肯定是错的。"
+    },
+    {
+      "sheet": "桌面CPU·Intel",
+      "name": "i9-10900",
+      "field": "variant",
+      "decision": "apply",
+      "corrected": "13293",
+      "confidence": "medium",
+      "source": "https://www.intel.cn/content/www/cn/zh/products/compare.html?productIds=203682,201838,199324,199331,199332,199329,199328,205904",
+      "reason": "i9-10900 与 F 型同为 10C/20T、2.8/5.2GHz、65W，仅差核显，R23 多核必然持平。表内 variant F=10677 既低于本体 13293，又低于 35W 的 T 型 12454，属自相矛盾的离群值（fpsbench 实测 10900 16219 / 10900F 16753 亦显示两者持平）。改为与本体一致 13293 只消除倒挂、不改动本体标尺，落表安全。置信中：Intel 对比页只证明规格同一性，具体数值靠归一化而非 F 型独立 R23 实测。"
+    },
+    {
+      "sheet": "桌面CPU·Intel",
+      "name": "i7-10700",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "12149",
+      "confidence": "medium",
+      "source": "https://www.cpu-monkey.com/en/benchmark-intel_core_i7_10700f-cinebench_r23_multi_core",
+      "reason": "同硅证据强：i7-10700 与 10700F 同为 8C/16T、2.9/4.8GHz、65W，仅差核显，本表却给本体 10429、F 型 12149，本体低于自己的 F 型在物理上不成立；CPU-Monkey 对两型给同一分 12250，与本表 F 值 12149 吻合。故把本体上调到 12149（等于表内 F 值）。注意 source 是 10700F 的单项页，本体数值由同页对照+归一化得到，非本体独立实测，故置信中；落表后本体与 i9-9900（12084）几乎并列，属既有标尺问题，不因本条新增。"
+    },
+    {
+      "sheet": "桌面CPU·Intel",
+      "name": "i7-7700T",
+      "field": "variant",
+      "decision": "uncertain",
+      "corrected": null,
+      "confidence": "low",
+      "source": "https://www.notebookcheck.net/i5-10310U-vs-i7-7700T-vs-Celeron-5205U_12202_12579_11526.247596.0.html",
+      "reason": "结构矛盾成立（35W 的 T 型 5605 > 65W 本体 5443），方向必对；但建议值缺锚点：来源只有 Notebookcheck 的 R15 多核 714，4400-4900 的区间与 4600 都是推估（按 R15 比例 714/1000×5443 只有约 3890），属不同测试模式 + 宽区间，未达 R23 口径。若要最小改动消除倒挂，把 T 压到 ≤ 本体（约 5300-5440）即可；若要落 4600，请先补一条该 SKU 的 R23 多核实测（该 NB 页通常含 R20/R23 段，建议核对后重报）。"
+    },
+    {
+      "sheet": "桌面CPU·Intel",
+      "name": "Processor N150",
+      "field": "row",
+      "decision": "apply",
+      "corrected": "2025 · Twin Lake",
+      "confidence": "high",
+      "source": "https://www.notebookcheck.net/TexHoo-QN15-launches-as-affordable-mini-PC-with-Intel-Twin-Lake-CPU.1018946.0.html",
+      "reason": "Notebookcheck、CNX Software 与厂商零售页一致：N150 属 Twin Lake（N100 的提频版，4C/4T、最高 3.6GHz、6W 级，2025 年上市），与「Ultra 200S Plus」= Arrow Lake-S Refresh 桌面平台毫无关系，行错配成立。表内无 N100/N305 条目，无法合并成「2023-2025 · Alder Lake-N/Twin Lake」复合行，故按建议单列「2025 · Twin Lake」。同批另一分表的 Processor N250 是同一处系统性误标，应一并改；分数 3412 与「入门」列/tier 2 不动。"
+    },
+    {
+      "sheet": "桌面CPU·Intel",
+      "name": "i7-8705G",
+      "field": "row",
+      "decision": "apply",
+      "corrected": "2018 · Kaby Lake G",
+      "confidence": "high",
+      "source": "https://www.intel.cn/content/www/cn/zh/ark/products/130411/intel-core-i78705g-processor-with-radeon-rx-vega-m-gl-graphics-8m-cache-up-to-4-10-ghz.html",
+      "reason": "Intel ARK（sku/130411）明确：代号 / 产品原名 Kaby Lake G、垂直市场 Mobile、发行 Q1'18、65W Package TDP、4C/8T + Radeon RX Vega M GL、DDR4-2400、BGA 封装，与「2018 · Coffee Lake」所代表的 8 代桌面 6 核 LGA1151 既不同代也不同封装，行错标成立，改为「2018 · Kaby Lake G」。更彻底的处理是把该条整体迁到移动 CPU 分表（Intel 桌面/移动各分片均只此一处收录，不会重复），但那是跨表迁移，超出本条 row 字段范围。"
+    },
+    {
+      "sheet": "桌面CPU·Intel",
+      "name": "i3-530",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "920",
+      "confidence": "medium",
+      "source": "https://www.cpu-monkey.com/en/compare_cpu-intel_core_i3_530-vs-intel_core_i3_550",
+      "reason": "同硅关系成立：i3-530（2.93GHz）与 i3-550（3.2GHz）同为 Clarkdale 2C/4T、4MB L3、73W，频率差 +9.3%，R23 多核不可能差 34%（CPU-Monkey 同硅对比也显示差距约 10%）。按表内自身 i3-550=1011 反推 1011/1.093≈925，取 920；920 落在 Core 2 Quad Q6600=700 与 i5-750=1023 之间，不产生任何行内倒挂，只是让 530/550 回到应有的相对位置，属安全的局部归一（绝对口径仍偏低，该段整体 0.6-0.65 倍不在此条解决）。另注：该条 row 标签本身也错（i3-530 是 2010 Clarkdale/Westmere，不属 2008-2009 Nehalem），建议另开一条 row 修正。"
+    },
+    {
+      "sheet": "桌面CPU·Intel",
+      "name": "i7-920",
+      "field": "score",
+      "decision": "uncertain",
+      "corrected": null,
+      "confidence": "medium",
+      "source": "https://fpsbench.com/compare/cpu/intel-core-i7-920-vs-intel-xeon-e5540",
+      "reason": "同 SKU 同指标：fpsbench 该页收录 i7-920 R23 多核 2442（单核 344），数值也落在 Nehalem 4C/8T 的合理区间（2200-2450），方向与量级可信；但来源是二手聚合站，且不能单条落表——同排 i7-975=1662、i7-965=1631、i7-870=1567 仍在 0.53-0.6 倍压缩标尺上，单改 920 会让它反超 975/965（真实应低于 975），正是 note 自己说的「整排 Nehalem 统一重标」。建议把 920/870/965/975/i5-750 整排按实测重标后一并落表，届时 2440 可直接采用（tier 1→2 随之成立）。落表前最好再补一条 ComputerBase/HWBOT 类一手实测。"
+    },
+    {
+      "sheet": "桌面CPU·Intel",
+      "name": "i7-870",
+      "field": "score",
+      "decision": "uncertain",
+      "corrected": null,
+      "confidence": "medium",
+      "source": "https://www.computerbase.de/forum/threads/neuer-cpu-benchmark-die-community-testet-prozessoren-in-cinebench-r23.1980752/page-129#post-31186774",
+      "reason": "同 SKU 同指标：ComputerBase 社区 R23 实测 i7-870 多核 2392、单核 521（多核/单核 4.6，符合 Lynnfield 4C/8T），CPU-Monkey 的约 2672 亦不矛盾，证据质量较好。问题与 i7-920 相同：整排 Nehalem/Lynnfield（975=1662、965=1631、750=1023）仍在 0.55-0.6 倍压缩标尺上，单条改 2400 会让 870 反超 975/965，形成明显倒挂。建议随整排统一重标一并落表；单独落表会破坏「同一把尺子」。"
+    },
+    {
+      "sheet": "桌面GPU·AMD",
+      "name": "HD 5850",
+      "field": "score",
+      "decision": "apply",
+      "corrected": "690",
+      "confidence": "medium",
+      "source": "https://www.computerbase.de/artikel/grafikkarten/bericht-radeon-hd-6800.1353/seite-13",
+      "reason": "该卡是 TeraScale 2（RV870，DX11），3DMark Time Spy 无法运行，任何 Time Spy 分值都只能是估算，本表 est=false 本身就不对；来源给的是 ComputerBase 游戏 Performancerating（1xAA/4xAA/8xAA 相对比率），不是 Time Spy 绝对分。但这里不是跨口径硬套，而是用同表内同代邻居的相对关系定位，三个锚点自洽：5850/6850 = 85.5/78.6 → 620×1.088≈675；5850/6870 = 85.5/92.4 → 752×0.925≈696；取 690 落在其间（±2%），且能把「col=800 却低于 HD 6850=620」的自相矛盾修掉，不产生新倒挂。落表时请把 est 改为 true 并加 ~（无 Time Spy 实测）。附：同段 HD 6790(520)、HD 6850(620) 也偏低 12-15%，宜随后统一校准。"
+    }
+  ]
+}

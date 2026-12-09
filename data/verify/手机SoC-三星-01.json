@@ -1,0 +1,206 @@
+{
+  "sheet": "手机SoC·三星",
+  "part": 1,
+  "entries": [
+    {
+      "name": "Exynos 2600",
+      "score": 10359.0,
+      "est": true,
+      "row": "2025 · 2 颗",
+      "col": "Exynos 2 系 （当代旗舰）",
+      "tier": 4,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 2500",
+      "score": 7480.0,
+      "est": true,
+      "row": "2025 · 2 颗",
+      "col": "Exynos 2 系 （当代旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 2400",
+      "score": 6812.0,
+      "est": true,
+      "row": "2023 · 3 颗",
+      "col": "Exynos 2 系 （当代旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 2400e",
+      "score": 6077.0,
+      "est": true,
+      "row": "2024 · 3 颗",
+      "col": "Exynos 2 系 （当代旗舰）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 1680",
+      "score": 4253.0,
+      "est": true,
+      "row": "2026 · 2 颗",
+      "col": "Exynos 1 系 （中端）",
+      "tier": 3,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 2200",
+      "score": 3760.0,
+      "est": true,
+      "row": "2022 · 2 颗",
+      "col": "Exynos 2 系 （当代旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 1580",
+      "score": 3694.0,
+      "est": true,
+      "row": "2024 · 3 颗",
+      "col": "Exynos 1 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 2100",
+      "score": 3377.0,
+      "est": true,
+      "row": "2021 · 1 颗",
+      "col": "Exynos 2 系 （当代旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 1480",
+      "score": 3265.0,
+      "est": true,
+      "row": "2024 · 3 颗",
+      "col": "Exynos 1 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 990",
+      "score": 2907.0,
+      "est": true,
+      "row": "2019 · 6 颗",
+      "col": "Exynos 9 系 （旧旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 1380",
+      "score": 2575.0,
+      "est": true,
+      "row": "2023 · 3 颗",
+      "col": "Exynos 1 系 （中端）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 9820",
+      "score": 2575.0,
+      "est": true,
+      "row": "2018 · 4 颗",
+      "col": "Exynos 9 系 （旧旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 9825",
+      "score": 2402.0,
+      "est": true,
+      "row": "2019 · 6 颗",
+      "col": "Exynos 9 系 （旧旗舰）",
+      "tier": 2,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 1280",
+      "score": 1978.0,
+      "est": true,
+      "row": "2022 · 2 颗",
+      "col": "Exynos 1 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 9810",
+      "score": 1770.0,
+      "est": true,
+      "row": "2018 · 4 颗",
+      "col": "Exynos 9 系 （旧旗舰）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 980",
+      "score": 1765.0,
+      "est": true,
+      "row": "2019 · 6 颗",
+      "col": "Exynos 9 系 （旧旗舰）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 1330",
+      "score": 1735.0,
+      "est": true,
+      "row": "2023 · 3 颗",
+      "col": "Exynos 1 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 1610",
+      "score": 1726.0,
+      "est": true,
+      "row": "2026 · 2 颗",
+      "col": "Exynos 1 系 （中端）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 8895",
+      "score": 1373.0,
+      "est": true,
+      "row": "2017 · 1 颗",
+      "col": "7 / 8 系 （入门）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "Exynos 9611",
+      "score": 1052.0,
+      "est": true,
+      "row": "2019 · 6 颗",
+      "col": "Exynos 9 系 （旧旗舰）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

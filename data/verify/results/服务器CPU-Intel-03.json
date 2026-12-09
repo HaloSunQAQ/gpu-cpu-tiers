@@ -1,0 +1,39 @@
+{
+  "file": "服务器CPU-Intel-03.json",
+  "sheet": "服务器CPU·Intel",
+  "checked": 14,
+  "findings": [
+    {
+      "name": "Xeon 5080 (Dempsey, 2C/4T, 3.73GHz)",
+      "field": "row",
+      "current": "Xeon NetBurst (2002–2005)",
+      "suggested": "Xeon NetBurst (2002–2006)",
+      "severity": "low",
+      "source": "https://www.anandtech.com/show/2118",
+      "note": "代际行年份范围不含本条型号的上市年。Dempsey（双核 Xeon 5000 系列，5080/5063/5060/5050）于 2006 年 5 月 23 日发布，是最后一代 NetBurst 至强；本条 5080 与同行的 Irwindale 3.8 / Nocona 3.6 / Prestonia 3.06、2.8（2003–2005）并列为 \"2002–2005\" 会把 2006 年型号归入 2005 年之前。规格部分（2C/4T、3.73GHz、L2 2MB×2、1066MHz FSB、LGA771、130W）核对无误，仅行标签范围需扩到 2006。"
+    },
+    {
+      "name": "Pentium III Xeon 900 (Cascades, 2MB L2)",
+      "field": "row",
+      "current": "Pentium III Xeon (2000)",
+      "suggested": "Pentium III Xeon (2000–2001)",
+      "severity": "low",
+      "source": "https://www.intel.com/pressroom/archive/releases/2001/20010321comp.htm",
+      "note": "900MHz 大缓存（2MB）Cascades 是 2001 年 3 月才开始出货的型号，与同行的 700MHz（2000-05 首批 2MB Cascades）相差一年。Intel 2001-03-21 新闻稿称已开始出货 900MHz 大缓存 Pentium III Xeon；TechPowerUp 亦记 900 2.8V 为 2001 年 3 月上市、$3692、2MB L2。行标签写成单一年份 2000 会与该型号实际上市年冲突，建议扩为 2000–2001。型号名与 2MB L2 规格无误。"
+    }
+  ],
+  "unverifiable": [
+    "Xeon X5550 (Nehalem-EP, 4C/8T, 2.66GHz)",
+    "Xeon X5492 (Harpertown, 4C, 3.40GHz)",
+    "Xeon X5460 (Harpertown, 4C, 3.16GHz)",
+    "Xeon E5520 (Nehalem-EP, 4C/8T, 2.26GHz)",
+    "Xeon X5355 (Clovertown, 4C, 2.66GHz)",
+    "Xeon E5-2603 (Sandy-EP, 4C/4T, 1.80GHz)",
+    "Xeon 5160 (Woodcrest, 2C, 3.0GHz)",
+    "Xeon 3.8 (Irwindale, 2MB L2)",
+    "Xeon 3.6 (Nocona, 1MB L2, EM64T)",
+    "Xeon 3.06 (Prestonia, HT)",
+    "Xeon 2.8 (Prestonia, 512KB L2)",
+    "Pentium III Xeon 700 (Cascades, 2MB L2)"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "file": "移动CPU-Intel-03.json",
+  "sheet": "移动CPU·Intel",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "Ultra 7 268V",
+      "field": "score",
+      "current": 12984.0,
+      "suggested": 10600.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/Arc-G3-vs-Core-Ultra-7-268V-vs-Ultra-7-365_21189_17991_20450.247596.0.html",
+      "note": "Notebookcheck 实测 Cinebench R23 多核 min 9835 / avg 10561 / median 10653 / max 10913，本表 12984 比实测最高值还高 19%。268V 是 17W（PL2 37W）的 Lunar Lake 8C/8T、无超线程，多核性能约相当于 i7-1360P，12984 已接近 8C/16T 的 i7-11800H（NBC median 12197）。同批 Ultra 9 288V 记 10529（NBC avg 10097/median 10178，吻合），268V 反而比它快 23%，Lunar Lake 内部倒挂。建议 10600 左右。"
+    },
+    {
+      "name": "i5-12450H",
+      "field": "score",
+      "current": 9883.0,
+      "suggested": 8800.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/i5-12500H-vs-i3-10110U-vs-i5-12450H_14055_11463_14057.247596.0.html",
+      "note": "Notebookcheck 实测 R23 多核 min 7662 / avg 8809 / median 8511 / max 10610；本表 9883 高于中位 16%、高于均值 12%，已接近 NBC 样本最高值。本批 i5-12500H 记 13201（NBC median 13461）说明本表按中位数标定，此处 12450H 明显偏高（8C/12T 的入门 H 处理器常见 8500-9500）。变体 X 的 10026 同样偏高。建议 8800-9000。"
+    },
+    {
+      "name": "i5-11400H",
+      "field": "score",
+      "current": 9315.0,
+      "suggested": 8500.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/i7-12850HX-vs-i5-11400H-vs-i7-11800H_14407_13147_13145.247596.0.html",
+      "note": "Notebookcheck 实测 R23 多核 min 6674 / avg 8150 / median 8451 / max 9406，本表 9315 已贴近其样本最高值、比中位高 10%。本表 8 核档（i7-11800H 12069 对 NBC 12197、i9-10980HK 10535 对 10590）与 NBC 吻合，但 6 核 Tiger Lake-H 档整体偏高：11400H 9315、11500H 9505 均高出 NBC 6 核均值约 10-14%。建议 8500 左右。"
+    },
+    {
+      "name": "Core 5 210H",
+      "field": "score",
+      "current": 12891.0,
+      "suggested": 11900.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.com/Intel-Core-5-210H-Prozessor-Benchmarks-und-Specs.936301.0.html",
+      "note": "Notebookcheck 实测 R23 多核 min 8784 / avg 11074 / median 11830 / max 12609；本表 12891 略高于实测最高值（+2%）、高于中位 9%。210H 为 8C/12T（4P+4E）Raptor Lake-H Refresh，Boost 仅比 i5-13420H 高 200MHz，NBC 实测多核集中在 11000-12600。建议 11900 左右。"
+    },
+    {
+      "name": "i7-11600H",
+      "field": "score",
+      "current": 10540.0,
+      "suggested": 9600.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.com/i7-11600H-vs-i7-10875H_14133_11949.247552.0.html",
+      "note": "i7-11600H 与同批 i5-11500H 规格几乎相同（6C/12T、2.9-4.6GHz、45W，仅 L3/缓存与 vPro 有差），本表却给 11600H 10540、11500H 9505，相差 10.9%，同芯片不可能有这种差距。NBC 6 核 Tiger Lake-H 实测多核区间约 8100-9400（i5-11400H avg 8150/median 8451），10540 已达 8C/16T 的 i9-10980HK（10535）水平，明显偏高。建议 9600 左右（略高于 11500H）。"
+    }
+  ],
+  "unverifiable": [
+    "i5-12600H",
+    "i5-11500H",
+    "i5-11260H",
+    "i7-11850H",
+    "i9-11900H",
+    "Ultra 5 335"
+  ]
+}

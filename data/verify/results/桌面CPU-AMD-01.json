@@ -1,0 +1,37 @@
+{
+  "file": "data/verify/桌面CPU-AMD-01.json",
+  "sheet": "桌面CPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "R9 7900",
+      "field": "score",
+      "current": 29358,
+      "suggested": 24800,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/R9-7900-vs-MT6795-vs-MT6737T_15014_6467_8500.247552.0.html ; https://specpicks.com/benchmarks/amd-ryzen-9-7900",
+      "note": "Cinebench R23 多核：Notebookcheck 为 24,776；SpecPicks 汇总 Hardwareluxx / Notebookcheck / Custom PC / TechPowerUp 四家为 24,665–25,155。当前 29,358 与同条目内 7900X variant 的 29,242 几乎一致，疑似误用了 X 型号成绩；7900 为 65W 版本（88W PPT），多核应比 7900X 低约 15%，建议改为 ~24,800。"
+    },
+    {
+      "name": "R7 7800X",
+      "field": "variant",
+      "current": "R7 7800X（22,550 分）",
+      "suggested": "删除该 variant（无此零售型号）",
+      "severity": "high",
+      "source": "https://www.techspot.com/news/96489-geekbench-tricked-ryzen-7-7800x-doesnt-exist.html",
+      "note": "AMD 从未发布零售版 Ryzen 7 7800X。2022-10 出现在 Geekbench 的 7800X 是 Chips and Cheese 伪造 CPUID 造出的假型号（实为 7950X 关闭 6 核并降 PBO 350MHz），其本人已承认，多家媒体据此确认该 CPU「不存在」。此外该行其他条目的 variant 均用后缀标签（X/X3D/G），此处直接写完整型号也不一致。"
+    },
+    {
+      "name": "R9 7950X3D",
+      "field": "score",
+      "current": 38581,
+      "suggested": 37200,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/R9-7950X3D-vs-i7-1165G7-vs-R9-7900_15000_12118_15014.247596.0.html ; https://wccftech.com/review/amd-ryzen-7-7700x3d-4-5-ghz-3d-v-cache-cpu-review-the-budget-x3d-champ-for-am5/",
+      "note": "7950X3D 第二个 CCD 无 3D 缓存且加速频率受限，Cinebench R23 多核实测略低于 7950X：Notebookcheck 36,291、Wccftech 37,724。本表 38,581 反而高于 7950X 的 38,165（倒挂），偏差 +6.3%，建议调到 37,000–37,500 区间。"
+    }
+  ],
+  "unverifiable": [
+    "R9 9950X3D2"
+  ]
+}

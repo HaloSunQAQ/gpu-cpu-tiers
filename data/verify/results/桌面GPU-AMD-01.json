@@ -1,0 +1,49 @@
+{
+  "file": "data\\verify\\桌面GPU-AMD-01.json",
+  "sheet": "桌面GPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "RX 6750 GRE 10 GB",
+      "field": "variant",
+      "current": "变体 \"RX 6750 GRE\" = 12611 与 \"RX 6750 GRE 12 GB\" = 12611 完全重复",
+      "suggested": "删除裸名变体 \"RX 6750 GRE\"（AMD 只发布 RX 6750 GRE 10GB 与 12GB 两个型号）",
+      "severity": "medium",
+      "source": "https://www.donews.com/news/detail/4/3731195.html",
+      "note": "AMD 2023-10-18 开卖的 RX 6750 GRE 只有 10GB（36CU/160bit）与 12GB（40CU/192bit）两版，不存在无后缀的\"RX 6750 GRE\"独立型号。该变体与 12GB 版同分同规格，属 TopCPU 同源重复收录，会让变体栏出现两条完全一样的条目、并在排序里去重失败。"
+    },
+    {
+      "name": "RX 7650 GRE",
+      "field": "row",
+      "current": "2022–2024 · RDNA 3",
+      "suggested": "2022–2025 · RDNA 3（或在该格注明 2025-02 发布）",
+      "severity": "low",
+      "source": "https://m.mydrivers.com/newsview/1030255_3.html",
+      "note": "RX 7650 GRE 为 2025-02 发布的中国特供 Navi 33 卡（首发评测 2025-02-14），架构（RDNA 3）判断正确，但已超出该行标签的 2024 年上界，而下一行正是\"2025–2026 · RDNA 4\"，容易被误读成 RDNA 4。分值 10906 与首发实测 Time Spy 图形分 11348 相符（-3.9%，在容差内）。"
+    },
+    {
+      "name": "RX 6750 GRE 10 GB",
+      "field": "row",
+      "current": "2020–2022 · RDNA 2",
+      "suggested": "2022–2024 · RDNA 2（或把行标签年份改为 2020–2023）",
+      "severity": "low",
+      "source": "https://www.kitguru.net/components/graphic-cards/joao-silva/amd-announces-radeon-rx-6750-gre-with-10gb-and-12gb-of-vram/",
+      "note": "RX 6750 GRE（10GB/12GB）2023-10-18 上市，属 RDNA 2 晚期的换名清库存产品；架构无误，但年份超出该行 2020–2022 窗口一年多。同批 RX 7900 GRE（2023-07）落在 2022–2024 行是正常的。"
+    },
+    {
+      "name": "VII",
+      "field": "name",
+      "current": "VII",
+      "suggested": "Radeon VII",
+      "severity": "low",
+      "source": "https://en.wikipedia.org/wiki/Radeon_VII",
+      "note": "厂商前缀统一剥离后，\"Radeon VII\" 只剩下裸罗马数字 \"VII\"，是全表唯一无法单独检索识别的型号名（同批 NVIDIA 表的 TITAN V / TITAN Xp 都保留了族名前缀）。官方名为 Radeon VII（Vega 20，2019-02）。分值 8923 与独立榜单 8931 一致。"
+    }
+  ],
+  "unverifiable": [
+    "RX 9070（26876：仅见 TopCPU / ChipDB 同源数据，未找到可引用的独立实测或第二家榜单；同族 9070 XT 30445 与 RX 7900 XTX 30512 的关系合理）",
+    "RX 6750 GRE 10 GB（11171：12GB 变体 12611 同；两家独立榜单未收录 6750 GRE 系列，无实测可对）",
+    "RX 6600 LE（7720：ixbt / IT之家 2024-04 报道其规格与 RX 6600 完全相同，仅出厂频率差 4MHz；表内比 RX 6600 低 4.9%，落在 5% 容差内但无公开 3DMark 实测可证）",
+    "RX 5700 XT 50th Anniversary（作为 RX 5700 变体 9199：无独立实测；官方 Boost 1980MHz 高于 XT 的 1905MHz，表内反比 XT 9425 低 2.4%，差在容差内，仅提示排序异常）"
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "sheet": "桌面GPU·AMD",
+  "part": 1,
+  "entries": [
+    {
+      "name": "RX 7900 GRE",
+      "score": 22476.0,
+      "est": false,
+      "row": "2022–2024 · RDNA 3",
+      "col": "900",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "XT",
+          "score": 26829.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "XTX",
+          "score": 30512.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 9070",
+      "score": 26876.0,
+      "est": false,
+      "row": "2025–2026 · RDNA 4",
+      "col": "700",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "GRE",
+          "score": 22072.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "XT",
+          "score": 30445.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 6950 XT",
+      "score": 21537.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2",
+      "col": "900",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 6900 XT",
+      "score": 20764.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2",
+      "col": "900",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 7800 XT",
+      "score": 20086.0,
+      "est": false,
+      "row": "2022–2024 · RDNA 3",
+      "col": "800",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 6800",
+      "score": 16182.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2",
+      "col": "800",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "XT",
+          "score": 19329.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 7700 XT",
+      "score": 17075.0,
+      "est": false,
+      "row": "2022–2024 · RDNA 3",
+      "col": "700",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 9060",
+      "score": 14259.0,
+      "est": false,
+      "row": "2025–2026 · RDNA 4",
+      "col": "600",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "XT 16 GB",
+          "score": 16494.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "XT 8 GB",
+          "score": 16565.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 6750 GRE 10 GB",
+      "score": 11171.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2",
+      "col": "700",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "RX 6750 GRE 12 GB",
+          "score": 12611.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "RX 6750 GRE",
+          "score": 12611.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "XT",
+          "score": 13542.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 6700",
+      "score": 11195.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2",
+      "col": "700",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "XT",
+          "score": 12804.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 7600",
+      "score": 10990.0,
+      "est": false,
+      "row": "2022–2024 · RDNA 3",
+      "col": "600",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "XT",
+          "score": 11241.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 7650 GRE",
+      "score": 10906.0,
+      "est": false,
+      "row": "2022–2024 · RDNA 3",
+      "col": "600",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 6650 XT",
+      "score": 9926.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2",
+      "col": "600",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 6600",
+      "score": 8115.0,
+      "est": false,
+      "row": "2020–2022 · RDNA 2",
+      "col": "600",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "LE",
+          "score": 7720.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "XT",
+          "score": 9656.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 5700",
+      "score": 8374.0,
+      "est": false,
+      "row": "2019 · RDNA 1",
+      "col": "700",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "XT 50th Anniversary",
+          "score": 9199.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "XT",
+          "score": 9425.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "VII",
+      "score": 8923.0,
+      "est": false,
+      "row": "2018–2019 · Vega",
+      "col": "900",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 5600 XT",
+      "score": 7633.0,
+      "est": false,
+      "row": "2019 · RDNA 1",
+      "col": "600",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX Vega 64",
+      "score": 7373.0,
+      "est": false,
+      "row": "2018–2019 · Vega",
+      "col": "900",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX Vega 56",
+      "score": 6783.0,
+      "est": false,
+      "row": "2018–2019 · Vega",
+      "col": "800",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "R9 FURY X",
+      "score": 5227.0,
+      "est": false,
+      "row": "2014–2015 · GCN 3.0",
+      "col": "900",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面显卡"
+    }
+  ]
+}

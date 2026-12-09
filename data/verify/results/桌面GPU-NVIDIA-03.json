@@ -1,0 +1,51 @@
+{
+  "file": "data/verify/桌面GPU-NVIDIA-03.json",
+  "sheet": "桌面GPU·NVIDIA",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "GTX 660",
+      "field": "score",
+      "current": 1194,
+      "suggested": 1308,
+      "severity": "medium",
+      "source": "https://benchmarks.ul.com/hardware/gpu/NVIDIA+GeForce+GTX+660/review",
+      "note": "UL（3DMark 官方）硬件库中 GTX 660 的 Time Spy Graphics 中位数为 1308（MSRP $229、TDP 150W、3DMark rank 174，对应零售 GTX 660），本表 1194 偏低 8.7%。同批 Kepler 的内部间距也偏窄：GTX 650 Ti(1118) 与 GTX 660 只差 7%，实测两者约差 20%+；660 提到 ~1300 后与 660 Ti(1616)、GTX 760(1660) 的间距才符合实测比例。"
+    },
+    {
+      "name": "GTX 750",
+      "field": "variant",
+      "current": "GM206",
+      "suggested": "GM107",
+      "severity": "high",
+      "source": "https://www.techpowerup.com/gpu-specs/evga-gtx-750.b2779",
+      "note": "GTX 750 与 GTX 750 Ti 都是 GM107（Maxwell 1 代，512 / 640 CUDA，128-bit GDDR5，2014-02-18 发布）；GM206 是 GTX 960 / GTX 950 的芯片（Maxwell 2 代）。变体标签把芯片写成了下一代另一颗 GPU，属型号级硬错误。分数 1169 本身与 GT 1030 的实测（Time Spy Graphics 约 1030-1090，Notebookcheck 中位 1090.5 / gpu-monkey 1027-1045）基本自洽，无需改动。"
+    }
+  ],
+  "unverifiable": [
+    "GTX 760 1660（Kepler 无独立 Time Spy 样本：Notebookcheck 该卡页面只有 Fire Strike 5431 / FS Graphics 5959，无 Time Spy；UL 页面已下线。按 GTX 660 实测 1308 × 实测比例(760/660≈1.37) 推算约 1790，即本值可能偏低约 7%，但无直接实测，不列为 finding）",
+    "GTX 750 分数 1169（只能靠 GT 1030 实测间接印证，无该卡直接 Time Spy 实测）",
+    "GTX 750 Ti 1276（无 Time Spy 实测源；且与基版 750 仅差 9%，而 750 Ti 的 CUDA 多 25%，实测差距通常 20-25%，疑似偏低但无据）",
+    "GTX 660 Ti 1616（变体，无 Time Spy 实测源）",
+    "GTX 660 OEM 1194（变体；OEM 为 GK104 1152SP@823-888MHz、零售为 GK106 960SP@980-1033MHz，理论 FP32 约 1.97 vs 1.93 TFLOPS 接近，同分可解释，无法判定对错）",
+    "GTX 650 782（est=true，老 Kepler 无源）",
+    "GTX 650 Ti 1118（est=true，无源）",
+    "GTX 580 1050（est=true，Fermi 无公开 Time Spy 数据）",
+    "GTX 480 948（est=true，Fermi 无公开 Time Spy 数据）",
+    "GTX 570 943（est=true，Fermi 无公开 Time Spy 数据）",
+    "GTX 590 935（est=true；双芯旗舰却低于单芯 GTX 580 的 1050、仅与 GTX 570 持平，Time Spy 下 SLI 是否计入存疑，但无实测可判）",
+    "GTX 560 799（est=true，无源）",
+    "GTX 560 Ti 878（est=true，无源）",
+    "GTX 470 802（est=true，无源）",
+    "GTX 295 700（est=true，双芯 Tesla，无源）",
+    "GTX 465 661（est=true，无源）",
+    "GTX 460 652（est=true，无源）",
+    "GTX 285 620（est=true，无源）",
+    "GTX 550 Ti 599（est=true，无源）",
+    "GTX 280 570（est=true，无源）",
+    "GTS 250 480（est=true，无源）",
+    "GT 1010 543（2021 年极冷门 OEM 卡，无公开 Time Spy 成绩；架构行 Pascal、列 30·GT 无误）",
+    "GT 740 516（无公开 Time Spy 实测；相对 GT 1030 约 0.47，偏低但证据不足）",
+    "GT 1030 DDR4 变体 638（无独立实测，只能确认其约为 GDDR5 版 60%，符合 DDR4 版带宽劣势）"
+  ]
+}

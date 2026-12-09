@@ -1,0 +1,146 @@
+{
+  "sheet": "桌面GPU·NVIDIA",
+  "part": 5,
+  "entries": [
+    {
+      "name": "8500 GT",
+      "score": 62.0,
+      "est": true,
+      "row": "GeForce 8 (Tesla G80)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GeForce 4 Ti 4600",
+      "score": 60.0,
+      "est": true,
+      "row": "GeForce 4 (2002)",
+      "col": "TITAN / 90",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GeForce 4 Ti 4400",
+      "score": 54.0,
+      "est": true,
+      "row": "GeForce 4 (2002)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "FX 5200",
+      "score": 50.0,
+      "est": true,
+      "row": "GeForce FX (Rankine)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GeForce 4 Ti 4200",
+      "score": 50.0,
+      "est": true,
+      "row": "GeForce 4 (2002)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "FX 5500",
+      "score": 42.0,
+      "est": true,
+      "row": "GeForce FX (Rankine)",
+      "col": "50",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GeForce 3 Ti 500",
+      "score": 38.0,
+      "est": true,
+      "row": "GeForce 2/3 (2000–2001)",
+      "col": "TITAN / 90",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GeForce 3",
+      "score": 33.0,
+      "est": true,
+      "row": "GeForce 2/3 (2000–2001)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GeForce 4 MX 460",
+      "score": 28.0,
+      "est": true,
+      "row": "GeForce 4 (2002)",
+      "col": "70",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GeForce 3 Ti 200",
+      "score": 28.0,
+      "est": true,
+      "row": "GeForce 2/3 (2000–2001)",
+      "col": "80",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GeForce 4 MX 440",
+      "score": 26.0,
+      "est": true,
+      "row": "GeForce 4 (2002)",
+      "col": "70",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GeForce 2 Ultra",
+      "score": 20.0,
+      "est": true,
+      "row": "GeForce 2/3 (2000–2001)",
+      "col": "70",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GeForce 2 Pro",
+      "score": 18.0,
+      "est": true,
+      "row": "GeForce 2/3 (2000–2001)",
+      "col": "70",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "GeForce 2 GTS",
+      "score": 16.0,
+      "est": true,
+      "row": "GeForce 2/3 (2000–2001)",
+      "col": "70",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    }
+  ]
+}

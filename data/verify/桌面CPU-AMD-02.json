@@ -1,0 +1,311 @@
+{
+  "sheet": "桌面CPU·AMD",
+  "part": 2,
+  "entries": [
+    {
+      "name": "R7 5700X3D",
+      "score": 13524.0,
+      "est": false,
+      "row": "2020 · Zen 3",
+      "col": "R7",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "G",
+          "score": 13945.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "R7 5700X",
+          "score": 14028.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 3800XT",
+      "score": 12952.0,
+      "est": false,
+      "row": "2019 · Zen 2",
+      "col": "R7",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "R7 3800X",
+          "score": 13812.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 7500F",
+      "score": 13809.0,
+      "est": false,
+      "row": "2022 · Zen 4",
+      "col": "R5",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 7400F",
+      "score": 13500.0,
+      "est": false,
+      "row": "2022 · Zen 4",
+      "col": "R5",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 9500F",
+      "score": 12810.0,
+      "est": false,
+      "row": "2025–2026 · Zen 5 刷新",
+      "col": "R5",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 4700GE",
+      "score": 11392.0,
+      "est": false,
+      "row": "2019 · Zen 2",
+      "col": "R7",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "R7 4700G",
+          "score": 12570.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 3700X",
+      "score": 12173.0,
+      "est": false,
+      "row": "2019 · Zen 2",
+      "col": "R7",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 5600",
+      "score": 11040.0,
+      "est": false,
+      "row": "2020 · Zen 3",
+      "col": "R5",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "X3D",
+          "score": 10227.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "F",
+          "score": 10505.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "G",
+          "score": 10850.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "X",
+          "score": 11464.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 5500",
+      "score": 10550.0,
+      "est": false,
+      "row": "2020 · Zen 3",
+      "col": "R5",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "GT",
+          "score": 6907.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "X3D",
+          "score": 9804.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 5600X3D",
+      "score": 10231.0,
+      "est": false,
+      "row": "2020 · Zen 3",
+      "col": "R7",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 2700",
+      "score": 8871.0,
+      "est": false,
+      "row": "2018 · Zen+",
+      "col": "R7",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "E",
+          "score": 7973.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "X",
+          "score": 10106.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 3600",
+      "score": 9245.0,
+      "est": false,
+      "row": "2019 · Zen 2",
+      "col": "R5",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "X",
+          "score": 9493.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "XT",
+          "score": 9812.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R3 8300G",
+      "score": 9695.0,
+      "est": false,
+      "row": "2022 · Zen 4",
+      "col": "R3",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 4600G",
+      "score": 9332.0,
+      "est": false,
+      "row": "2019 · Zen 2",
+      "col": "R5",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 4500",
+      "score": 9298.0,
+      "est": false,
+      "row": "2019 · Zen 2",
+      "col": "R5",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 1800X",
+      "score": 9232.0,
+      "est": false,
+      "row": "2017 · Zen",
+      "col": "R7",
+      "tier": 4,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R7 1700",
+      "score": 8046.0,
+      "est": false,
+      "row": "2017 · Zen",
+      "col": "R7",
+      "tier": 4,
+      "variants": [
+        {
+          "label": "X",
+          "score": 8737.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R5 2600",
+      "score": 7101.0,
+      "est": false,
+      "row": "2018 · Zen+",
+      "col": "R5",
+      "tier": 3,
+      "variants": [
+        {
+          "label": "X",
+          "score": 7506.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R3 5300G",
+      "score": 7399.0,
+      "est": false,
+      "row": "2020 · Zen 3",
+      "col": "R3",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "R3 3300X",
+      "score": 6787.0,
+      "est": false,
+      "row": "2019 · Zen 2",
+      "col": "R3",
+      "tier": 3,
+      "variants": [],
+      "platform": "桌面 CPU"
+    }
+  ]
+}

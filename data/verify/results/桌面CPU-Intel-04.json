@@ -1,0 +1,52 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/桌面CPU-Intel-04.json",
+  "sheet": "桌面CPU·Intel",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "Processor N150",
+      "field": "row",
+      "current": "2025–2026 · Ultra 200S Plus",
+      "suggested": "2025 · Twin Lake",
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/TexHoo-QN15-launches-as-affordable-mini-PC-with-Intel-Twin-Lake-CPU.1018946.0.html",
+      "note": "N150 是 Twin Lake 平台（4 核 4 线程、最高 3.6 GHz、6W 级低功耗，N100 的提频版），与「Ultra 200S Plus」= Arrow Lake-S Refresh 桌面平台毫无关系，代际行完全错配。同批第 5 分表的 Processor N250 也写成「2025–2026 · Ultra 200S Plus」，属同一处系统性误标，建议一并改成「2025 · Twin Lake」（或与 N100/N305 等合并为「2023–2025 · Alder Lake-N/Twin Lake」行）。分数 3412（cpudb Cinebench R23 多核量级）与列位「入门」、tier 2 不必改动。另注：该型号主要出货形态是 mini-PC/低功耗板，放进桌面表可接受，但代际行必须修正。"
+    },
+    {
+      "name": "i7-8705G",
+      "field": "row",
+      "current": "2018 · Coffee Lake",
+      "suggested": "2018 · Kaby Lake G",
+      "severity": "high",
+      "source": "https://www.intel.cn/content/www/cn/zh/ark/products/130411/intel-core-i78705g-processor-with-radeon-rx-vega-m-gl-graphics-8m-cache-up-to-4-10-ghz.html",
+      "note": "Intel ARK 明确标注：代号 Kaby Lake G、垂直市场 Mobile、发行日期 Q1'18、65W Package TDP、BGA 2270 焊死封装（TechPowerUp CPU 库同：Kaby Lake G / BGA 2270 / Jan 2018）。它是 4C/8T + Radeon RX Vega M GL 的移动芯片，与「2018 · Coffee Lake」这一行所代表的 8 代桌面 Coffee Lake（6 核、LGA1151）既不同代也不同封装，属代际行错标。建议行标改为「2018 · Kaby Lake G」；更彻底的做法是把该条整体迁到「移动CPU·Intel」分表——本工作区 Intel 桌面 6 个分片与移动 6 个分片均无第二处收录该型号，不会造成重复。分数 4907、列位「7 系」可保留。"
+    },
+    {
+      "name": "i3-9100",
+      "field": "variant",
+      "current": "变体 F = 4117.0（母型号 3686.0）",
+      "suggested": "变体 F 与母型号同分（约 3686–3700），或标注 est",
+      "severity": "low",
+      "source": "https://www.cpudb.cc/ladder/cinebench_r23_multi_core/i3",
+      "note": "i3-9100F 仅屏蔽核显，核心/线程（4C/4T）、频率（3.6–4.2 GHz）、L3（6 MB）与 i3-9100 完全一致，多核跑分不应有系统性差异；而本表把母型号记 3686、F 变体记 4117，差 11.7%，方向还反了（同硅片同频，F 不可能更快）。这两个数直接来自聚合站 cpudb 的原始值（9100F 4,117 / 9100 3,686），属于该站样本噪声被原样继承。建议 F 变体对齐母型号分数，或在变体上标 est=true。同类现象在 i5-9600K/F（6590/7218）也有，但幅度较小。"
+    },
+    {
+      "name": "i5-4690K",
+      "field": "row",
+      "current": "2013 · Haswell",
+      "suggested": "2014 · Haswell Refresh（Devil's Canyon）",
+      "severity": "low",
+      "source": "https://www.kitguru.net/components/cpu/anton-shilov/prices-of-intels-devils-canyon-chips-leak-as-stores-begin-to-take-orders/",
+      "note": "i5-4690K 属 Devil's Canyon（Haswell Refresh），2014-06-02 发布、6 月下旬上市，取代 2013 年的 i5-4670K；本批同时收录 i5-4670K（2013，正确）与 i5-4690K（2014，被写成 2013），两条同处「2013 · Haswell」行，年份会误导代际阅读。同类情况还有另一分表的 i7-4790K（同为 2014 Devil's Canyon 却标 2013 · Haswell），说明「Haswell 行统按 2013」是整表行级约定，故只给 low：建议该行改标「2013–2014 · Haswell」，或让 4690K/4790K 单列 2014。分数 3752（est）与列位「5 系」不动。"
+    }
+  ],
+  "unverifiable": [
+    "i7-3770K",
+    "i7-2700K",
+    "i7-2600K",
+    "i7-990X",
+    "i7-980X",
+    "i5-5675C",
+    "i5-4670K"
+  ]
+}

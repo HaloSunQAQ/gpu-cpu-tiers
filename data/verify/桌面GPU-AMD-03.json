@@ -1,0 +1,206 @@
+{
+  "sheet": "桌面GPU·AMD",
+  "part": 3,
+  "entries": [
+    {
+      "name": "RX 460",
+      "score": 1754.0,
+      "est": false,
+      "row": "2016–2017 · Polaris",
+      "col": "500 · 400",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 7850",
+      "score": 1334.0,
+      "est": false,
+      "row": "2012–2013 · GCN 1.0/2.0",
+      "col": "700",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 7790",
+      "score": 1307.0,
+      "est": false,
+      "row": "2012–2013 · GCN 1.0/2.0",
+      "col": "700",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "RX 550",
+      "score": 1194.0,
+      "est": false,
+      "row": "2016–2017 · Polaris",
+      "col": "500 · 400",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 6970",
+      "score": 1025.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "900",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 6990",
+      "score": 1024.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "900",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 6950",
+      "score": 913.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 5870",
+      "score": 877.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "900",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 6870",
+      "score": 752.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 6850",
+      "score": 620.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "700",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 5850",
+      "score": 544.0,
+      "est": false,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 6790",
+      "score": 520.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "700",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 7750",
+      "score": 513.0,
+      "est": false,
+      "row": "2012–2013 · GCN 1.0/2.0",
+      "col": "500 · 400",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 4890",
+      "score": 480.0,
+      "est": true,
+      "row": "2008 · Radeon HD 4000",
+      "col": "900",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 5830",
+      "score": 470.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "700",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 4870",
+      "score": 430.0,
+      "est": true,
+      "row": "2008 · Radeon HD 4000",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 4850",
+      "score": 360.0,
+      "est": true,
+      "row": "2008 · Radeon HD 4000",
+      "col": "800",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 6770",
+      "score": 340.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "600",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 6750",
+      "score": 320.0,
+      "est": true,
+      "row": "2010–2011 · Radeon HD 5000/6000",
+      "col": "600",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    },
+    {
+      "name": "HD 4830",
+      "score": 310.0,
+      "est": true,
+      "row": "2008 · Radeon HD 4000",
+      "col": "700",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面显卡"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "sheet": "桌面CPU·Intel",
+  "part": 1,
+  "entries": [
+    {
+      "name": "Ultra 7 270K",
+      "score": 43070.0,
+      "est": false,
+      "row": "2025–2026 · Ultra 200S Plus",
+      "col": "7 系",
+      "tier": 6,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Ultra 9 285",
+      "score": 33309.0,
+      "est": false,
+      "row": "2024 · Ultra 200S (Arrow Lake)",
+      "col": "9 系",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "K",
+          "score": 41583.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i9-14900",
+      "score": 34901.0,
+      "est": false,
+      "row": "2023 · Raptor Lake Refresh",
+      "col": "9 系",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "F",
+          "score": 35220.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 38497.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 38497.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KS",
+          "score": 40976.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i9-13900",
+      "score": 35774.0,
+      "est": false,
+      "row": "2022 · Raptor Lake",
+      "col": "9 系",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "F",
+          "score": 35774.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 37263.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 37263.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KS",
+          "score": 40837.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Ultra 7 265",
+      "score": 28699.0,
+      "est": false,
+      "row": "2024 · Ultra 200S (Arrow Lake)",
+      "col": "7 系",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "F",
+          "score": 28930.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 36296.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 37273.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-14700",
+      "score": 32602.0,
+      "est": false,
+      "row": "2023 · Raptor Lake Refresh",
+      "col": "7 系",
+      "tier": 6,
+      "variants": [
+        {
+          "label": "F",
+          "score": 32790.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 34805.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 34805.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-13700",
+      "score": 24993.0,
+      "est": false,
+      "row": "2022 · Raptor Lake",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "F",
+          "score": 25403.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 30770.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 30770.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-14790F",
+      "score": 29535.0,
+      "est": false,
+      "row": "2023 · Raptor Lake Refresh",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Ultra 5 250K",
+      "score": 28965.0,
+      "est": false,
+      "row": "2025–2026 · Ultra 200S Plus",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "F",
+          "score": 29012.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i9-12900",
+      "score": 26454.0,
+      "est": false,
+      "row": "2021 · Alder Lake",
+      "col": "9 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "T",
+          "score": 22804.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "F",
+          "score": 26455.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 27422.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 27422.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KS",
+          "score": 27796.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-13790F",
+      "score": 26247.0,
+      "est": false,
+      "row": "2022 · Raptor Lake",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Ultra 5 245K",
+      "score": 25099.0,
+      "est": false,
+      "row": "2024 · Ultra 200S (Arrow Lake)",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "F",
+          "score": 25194.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-14600",
+      "score": 23945.0,
+      "est": false,
+      "row": "2023 · Raptor Lake Refresh",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "K",
+          "score": 23983.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 23983.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-13600",
+      "score": 22103.0,
+      "est": false,
+      "row": "2022 · Raptor Lake",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "K",
+          "score": 23847.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 23847.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-12700",
+      "score": 20599.0,
+      "est": false,
+      "row": "2021 · Alder Lake",
+      "col": "7 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "F",
+          "score": 19795.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 22801.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "KF",
+          "score": 22801.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Ultra 5 235",
+      "score": 22685.0,
+      "est": false,
+      "row": "2024 · Ultra 200S (Arrow Lake)",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-14500",
+      "score": 21949.0,
+      "est": false,
+      "row": "2023 · Raptor Lake Refresh",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-13500",
+      "score": 21093.0,
+      "est": false,
+      "row": "2022 · Raptor Lake",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Ultra 5 230F",
+      "score": 17769.0,
+      "est": false,
+      "row": "2024 · Ultra 200S (Arrow Lake)",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-12600",
+      "score": 13367.0,
+      "est": false,
+      "row": "2021 · Alder Lake",
+      "col": "5 系",
+      "tier": 5,
+      "variants": [
+        {
+          "label": "KF",
+          "score": 17648.0,
+          "est": false,
+          "note": ""
+        },
+        {
+          "label": "K",
+          "score": 17648.0,
+          "est": false,
+          "note": ""
+        }
+      ],
+      "platform": "桌面 CPU"
+    }
+  ]
+}

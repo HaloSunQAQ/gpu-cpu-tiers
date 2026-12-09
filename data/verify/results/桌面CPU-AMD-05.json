@@ -1,0 +1,34 @@
+{
+  "file": "data/verify/桌面CPU-AMD-05.json",
+  "sheet": "桌面CPU·AMD",
+  "checked": 9,
+  "findings": [
+    {
+      "name": "Duron 1300",
+      "field": "row",
+      "current": "2000–2001 · Athlon",
+      "suggested": "2002–2003 · Athlon XP",
+      "severity": "medium",
+      "source": "https://en.wikipedia.org/wiki/List_of_AMD_Duron_processors",
+      "note": "Duron 1300（Morgan，DHD1300AMT1B，1.3GHz / 64KB L2 / 200MT/s / 60W）发布于 2002-01-21，超出本行 2000–2001 的年份带；同批 Duron 700（Spitfire，2000-06-19）放在该行是对的。本表 K7 段的下一行是「2002–2003 · Athlon XP」（2002–2003 的 K7），Duron 1300 应归该行，或为该型号另设 2002 行。参照同族 Morgan：Duron 1000 为 2001-08-20、1100 为 2001-10-01、1200 为 2001-11-15，1300 是唯一跨到 2002 年的。分数 79 属拟合估算、无 R23 实测可核，故只报行归属。"
+    },
+    {
+      "name": "Athlon XP 1800+",
+      "field": "row",
+      "current": "2002–2003 · Athlon XP",
+      "suggested": "2000–2001 · Athlon",
+      "severity": "low",
+      "source": "https://en.wikipedia.org/wiki/List_of_AMD_Athlon_XP_processors",
+      "note": "XP 1800+（Palomino，1.533GHz / 256KB L2 / 266MT/s，AX1800DMT3C）与 1500+~1700+ 一同于 2001-10-09 发布（1900+ 为 2001-11-05），比「2002–2003」行早约一个季度；同行 2600+（AXDA2600DKV3D，2002-08-21）与 3200+（AXDA3200DKV4E，2003-05-13）归属正确。与 Duron 1300 恰好互为错位（2001 的型号进了 2002 行、2002 的型号留在 2001 行）。若不愿把 XP 并入「2000–2001 · Athlon」行，可另设「2001 · Athlon XP」行。分数 93 为拟合估算、无 R23 实测，未改。"
+    }
+  ],
+  "unverifiable": [
+    "Athlon 64 4000+",
+    "Athlon 64 3200+",
+    "Athlon XP 3200+",
+    "Athlon XP 2600+",
+    "Athlon 1400",
+    "Athlon 1000",
+    "Duron 700"
+  ]
+}

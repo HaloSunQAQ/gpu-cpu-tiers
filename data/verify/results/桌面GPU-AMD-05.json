@@ -1,0 +1,12 @@
+{
+  "file": "data/verify/桌面GPU-AMD-05.json",
+  "sheet": "桌面GPU·AMD",
+  "checked": 4,
+  "findings": [],
+  "unverifiable": [
+    "Radeon 9000",
+    "Radeon 7500",
+    "Radeon 7200",
+    "Radeon 7000"
+  ]
+}

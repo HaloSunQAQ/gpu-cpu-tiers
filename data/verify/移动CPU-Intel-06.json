@@ -1,0 +1,146 @@
+{
+  "sheet": "移动CPU·Intel",
+  "part": 6,
+  "entries": [
+    {
+      "name": "i3-330M",
+      "score": 388.0,
+      "est": true,
+      "row": "2010 · 32nm 移动端",
+      "col": "3 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Core 2 Duo T9300",
+      "score": 227.0,
+      "est": true,
+      "row": "2007–2008 · Core 2 Duo 移动版",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Core Duo T2600",
+      "score": 226.0,
+      "est": true,
+      "row": "2006 · Core Duo",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Core 2 Duo P8400",
+      "score": 217.0,
+      "est": true,
+      "row": "2007–2008 · Core 2 Duo 移动版",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Core 2 Duo T6600",
+      "score": 214.0,
+      "est": true,
+      "row": "2007–2008 · Core 2 Duo 移动版",
+      "col": "5 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Core Duo T2400",
+      "score": 210.0,
+      "est": true,
+      "row": "2006 · Core Duo",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Core 2 Duo T7200",
+      "score": 205.0,
+      "est": true,
+      "row": "2007–2008 · Core 2 Duo 移动版",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Pentium M 2000",
+      "score": 64.0,
+      "est": true,
+      "row": "2003–2005 · Pentium M",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Pentium M 1600",
+      "score": 58.0,
+      "est": true,
+      "row": "2003–2005 · Pentium M",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Pentium III-M 1000",
+      "score": 57.0,
+      "est": true,
+      "row": "2001–2002 · Pentium III-M",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Celeron M 1400",
+      "score": 55.0,
+      "est": true,
+      "row": "2003–2005 · Pentium M",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Intel Mobile Pentium III 1000",
+      "score": 51.0,
+      "est": true,
+      "row": "2000 · Mobile Pentium III / Celeron",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Intel Mobile Pentium III 850",
+      "score": 43.0,
+      "est": true,
+      "row": "2000 · Mobile Pentium III / Celeron",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    },
+    {
+      "name": "Intel Mobile Celeron 700",
+      "score": 31.0,
+      "est": true,
+      "row": "2000 · Mobile Pentium III / Celeron",
+      "col": "入门",
+      "tier": 0,
+      "variants": [],
+      "platform": "移动 CPU"
+    }
+  ]
+}

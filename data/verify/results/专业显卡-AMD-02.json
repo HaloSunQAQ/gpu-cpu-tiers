@@ -1,0 +1,50 @@
+{
+  "file": "data/verify/专业显卡-AMD-02.json",
+  "sheet": "专业显卡·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "Radeon Pro WX 3200",
+      "field": "score",
+      "current": 1450.0,
+      "suggested": 1050.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.net/GeForce-RTX-2070-Mobile-vs-Radeon-Pro-WX-3200-vs-GeForce-RTX-2080-Super-Mobile_9551_9941_10231.247598.0.html ; https://www.zhuangjitang.com/gpu/amd-pro-wx-3200/",
+      "note": "Time Spy 实测：Score 平均 1059（1039/1059/1079），Graphics 平均 955（938/956/973）；桌面版 640SP@1295、65W 与所测样本同档次。现值 1450 高估约 38%。按同表 Radeon Pro WX 4100=1520 的实测基准，WX 3200 只有其约 0.67 的着色吞吐，1040 左右才自洽。"
+    },
+    {
+      "name": "Radeon Pro WX 3100",
+      "field": "score",
+      "current": 1200.0,
+      "suggested": 900.0,
+      "severity": "high",
+      "source": "https://www.notebookcheck.pl/AMD-Radeon-Pro-WX-3100-Mobile.289490.0.html ; https://2pick.xyz/laptops/gpus/847",
+      "note": "Time Spy 实测：Score 918，Graphics 820（Polaris 12，512SP@1223，与桌面版同规格）。现值 1200 高估约 31%。注意：若仅下调 WX 3200 而保留 1200，会出现 WX 3100 反超 WX 4100 半边、且与 WX 2100 倒挂，故两条需同时下调。"
+    },
+    {
+      "name": "Radeon Pro WX 2100",
+      "field": "score",
+      "current": 1000.0,
+      "suggested": 930.0,
+      "severity": "medium",
+      "source": "https://www.topcpu.net/en/gpu-c/radeon-pro-wx-2100-vs-radeon-r9-390x",
+      "note": "Time Spy 约 934（Polaris 12，512SP@1219，与 WX 3100 同芯片，仅 35W/2GB）。现值 1000 高约 7%，属可接受区间上沿，但与 WX 3100 修后值（约 900–918）相比会形成倒挂，建议一并微调到 930 保持顺序。"
+    }
+  ],
+  "unverifiable": [
+    "FirePro W5000",
+    "FirePro W4100",
+    "FirePro W2100",
+    "FirePro V9800",
+    "FirePro V8800",
+    "FirePro V8700",
+    "FirePro V5800",
+    "FirePro V5700",
+    "FirePro V3700",
+    "FireGL V7600",
+    "FireGL V7350",
+    "FireGL X3-256",
+    "FireGL X1",
+    "FireGL 8700"
+  ]
+}

@@ -81,6 +81,7 @@ CPU-GPU-SoC_代际档位表_v2.xlsx
 ## 六、怎么继续改
 
 ### 改内容（加芯片、修分数、调档位）
+> 2026-12 做过一次全校验：70 批子代理、198 条发现，终审后 51 条分数修正已落 xlsx；23 条结构改动（改名/换行/变体）仍未落，明细在 `data/verify/report.md`，改表前先看。
 > 2026-12 的「2000 年大全」补档：专业卡 / 服务器 CPU 的调研 JSON 落在 `data/research/`，用 `scripts/merge_research.py` 合并进 `data/extra_sheets.json`，再用 `scripts/build_extra_sheets.py` 重建 5 张表；桌面/移动显卡老行用 `scripts/append_old_gpu_rows.py` 插到底部。不要手改 xlsx 里的这些新表。
 > 2026-12 补 i5-14490F / i5-12490F 时是直接改 xlsx 的：openpyxl 往返已验证样式、合并、行高不变，`.univer` 没有同步。下次若从 `.univer` 导出，这两个型号会丢，记得先在 univer 里补上。
 > 2026-12 的专业显卡 / 服务器 CPU 拆表是用 `scripts/build_extra_sheets.py` 直接写 xlsx 的：删掉了「桌面CPU·特邀嘉宾」和 Intel 表的「工作站 Pro」列，新增 5 张表。`.univer` 已明显落后，别再拿它当源。

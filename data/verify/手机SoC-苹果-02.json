@@ -1,0 +1,36 @@
+{
+  "sheet": "手机SoC·苹果",
+  "part": 2,
+  "entries": [
+    {
+      "name": "A11",
+      "score": 1737.0,
+      "est": true,
+      "row": "2017 · 2 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A10",
+      "score": 1410.0,
+      "est": true,
+      "row": "2016 · 1 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 1,
+      "variants": [],
+      "platform": "手机 SoC"
+    },
+    {
+      "name": "A9",
+      "score": 963.0,
+      "est": true,
+      "row": "2015 · 1 颗",
+      "col": "A 系 （iPhone 旗舰）",
+      "tier": 0,
+      "variants": [],
+      "platform": "手机 SoC"
+    }
+  ]
+}

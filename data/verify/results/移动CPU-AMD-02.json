@@ -1,0 +1,66 @@
+{
+  "file": "移动CPU-AMD-02.json",
+  "sheet": "移动CPU·AMD",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "R7 7435HS",
+      "field": "row",
+      "current": "2023 · Zen 4",
+      "suggested": "2023 · Zen 3+（Rembrandt 刷新）",
+      "severity": "high",
+      "source": "https://www.techpowerup.com/cpu-specs/ryzen-7-7435hs.c3919",
+      "note": "7435HS 是 Rembrandt-R（Zen 3+）8 核 16 线程，3.1–4.5GHz、6nm、FP7，无核显，不是 Zen 4（Zen 4 移动为 Phoenix/Hawk Point 的 7640HS/8645HS 等）。TechPowerUp 规格页写明 \"Codename: Rembrandt-R、Zen 3+ (Rembrandt)、Release Date 2023\"；Notebookcheck 词条同样写 \"8 Zen 3+ cores / Rembrandt Refresh\"（https://www.notebookcheck.net/Ryzen-7-7435HS-vs-R5-7235HS-vs-Z2-Go_18017_19995_19312.247596.0.html）。年份 2023 成立，仅架构名需改，否则会把 Zen 3+ 芯片放进 Zen 4 行、与同批 7640U/8645HS 混为一代。"
+    },
+    {
+      "name": "R5 7535U",
+      "field": "row",
+      "current": "2023 · Zen 4",
+      "suggested": "2023 · Zen 3+（Rembrandt 刷新）",
+      "severity": "high",
+      "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7535u.html",
+      "note": "AMD 官方页明确：Former Codename = Rembrandt R，Processor Architecture = Zen 3+，6C/12T、4.55GHz、28W（cTDP 15–30W）、6nm、FP7、Launch Date Q1 2023。属于 Rembrandt 刷新的低编号命名（7735HS/7535U/7435HS/7235HS 一族），并非 Zen 4；与同批 7640U（Phoenix, Zen 4）、8640U（Hawk Point）不是同一代核心。"
+    },
+    {
+      "name": "R7 5825U",
+      "field": "row",
+      "current": "2021 · Zen 3",
+      "suggested": "2022 · Zen 3（Barcelo 刷新）",
+      "severity": "medium",
+      "source": "https://en.wikipedia.org/wiki/Template:AMD_Barcel%C3%B3",
+      "note": "5825U 属 Barcelo（Cezanne 改名刷新），Release date 2022-01-04，8C/16T 2.0–4.5GHz、7nm、FP6、15W；Zen 3 架构不变，但年份不是 2021（2021 的 5000U 是 Cezanne/Lucienne）。Notebookcheck 词条亦称其为 \"Barcelo refresh in early 2022\"（https://www.notebookcheck.net/R7-5825U-vs-R5-PRO-5650U-vs-R7-PRO-5850U_14092_13154_13156.247596.0.html）。同批之外的 5625U/5425U（第 3 批）同样落在 \"2021 · Zen 3\" 行，建议一并处理。"
+    },
+    {
+      "name": "R7 445",
+      "field": "row",
+      "current": "2024–2025 · Zen 5 (Strix/Fire Range)",
+      "suggested": "2026 · Zen 5（Gorgon Point）",
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Ryzen-AI-5-PRO-435-vs-Ryzen-AI-5-PRO-440-vs-Ryzen-AI-7-445_20466_20468_20427.247596.0.html",
+      "note": "R7 445（Ryzen AI 7 445）属 Gorgon Point，CES 2026 年 1 月发布、2026 年机型，非 2024–2025；Notebookcheck 该条明确 \"Gorgon Point family ... announced at CES in Jan 2026\"，并给出 6C/12T、2.0–4.6GHz、8MB L3。架构确为 Zen 5(+Zen 5c)，故只错年份与代号，不影响分数。本批 R5 440、R5 435 同行同问题；另第 1 批的 R9 HX 475/R9 HX 470、R7 450 也在这一行，属全表口径问题，若统一调整请一并改。"
+    },
+    {
+      "name": "R9 5900HS",
+      "field": "variant",
+      "current": "label: \"R9 5900H\"（同批 R9 4900HS 的 \"R9 4900H\"、R5 6600HS 的 \"R5 6600H\" 同）",
+      "suggested": "label: \"H\"",
+      "severity": "low",
+      "source": "https://www.notebookcheck.net/i3-1215U-vs-R9-5900HS-vs-Pentium-8500_14098_13015_14114.247596.0.html",
+      "note": "本表 variants.label 的统一约定是型号后缀（HS/U/X/S/H，如 5900HS 的 \"X\"、5800U 的 \"HS\"/\"H\"、4900HS 的 \"R9 4900H\" 例外），但 R9 5900HS 的 \"R9 5900H\"、R9 4900HS 的 \"R9 4900H\"、R5 6600HS 的 \"R5 6600H\" 三处写成了完整型号，会与左侧 name 列重复或在前端显示成\"R9 5900HS / R9 5900H\"这种畸形标签。分数本身无误：5900HS 本表 12738，Notebookcheck Cinebench R23 多核 median 12745.5（min 11426 / avg 12533 / max 13214），一致。"
+    }
+  ],
+  "unverifiable": [
+    "R7 350",
+    "R5 340",
+    "R5 440",
+    "R5 435",
+    "R5 8645HS",
+    "R5 8640U",
+    "R5 8540U",
+    "R3 8440U",
+    "R9 5980HX",
+    "R9 4900HS",
+    "R7 4800U",
+    "R5 7640U"
+  ]
+}

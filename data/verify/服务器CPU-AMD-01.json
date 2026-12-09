@@ -1,0 +1,206 @@
+{
+  "sheet": "服务器CPU·AMD",
+  "part": 1,
+  "entries": [
+    {
+      "name": "EPYC 9755",
+      "score": 131846.0,
+      "est": false,
+      "row": "EPYC Turin (Zen 5)",
+      "col": "旗舰",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 7B12",
+      "score": 129660.0,
+      "est": true,
+      "row": "EPYC Rome (Zen 2)",
+      "col": "旗舰",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 9965",
+      "score": 110000.0,
+      "est": true,
+      "row": "EPYC Turin (Zen 5)",
+      "col": "旗舰",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 9754",
+      "score": 103876.0,
+      "est": false,
+      "row": "EPYC Genoa-X / Bergamo / Siena",
+      "col": "旗舰",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 7R32",
+      "score": 100496.0,
+      "est": true,
+      "row": "EPYC Rome (Zen 2)",
+      "col": "旗舰",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 9654",
+      "score": 95000.0,
+      "est": true,
+      "row": "EPYC Genoa (Zen 4)",
+      "col": "旗舰",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 9684X",
+      "score": 93720.0,
+      "est": false,
+      "row": "EPYC Genoa-X / Bergamo / Siena",
+      "col": "旗舰",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 7763",
+      "score": 61455.0,
+      "est": false,
+      "row": "EPYC Milan / Milan-X",
+      "col": "高端",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 7773X",
+      "score": 57000.0,
+      "est": true,
+      "row": "EPYC Milan / Milan-X",
+      "col": "高端",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 7742",
+      "score": 54063.0,
+      "est": false,
+      "row": "EPYC Rome (Zen 2)",
+      "col": "高端",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 7713",
+      "score": 54000.0,
+      "est": true,
+      "row": "EPYC Milan / Milan-X",
+      "col": "高端",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 7702P",
+      "score": 49035.0,
+      "est": false,
+      "row": "EPYC Rome (Zen 2)",
+      "col": "高端",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 8534P",
+      "score": 48000.0,
+      "est": true,
+      "row": "EPYC Genoa-X / Bergamo / Siena",
+      "col": "高端",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 9354",
+      "score": 37500.0,
+      "est": true,
+      "row": "EPYC Genoa (Zen 4)",
+      "col": "主流",
+      "tier": 6,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 7601",
+      "score": 29000.0,
+      "est": true,
+      "row": "EPYC Naples (Zen)",
+      "col": "主流",
+      "tier": 5,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 9375F",
+      "score": 25593.0,
+      "est": true,
+      "row": "EPYC Genoa (Zen 4)",
+      "col": "主流",
+      "tier": 5,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 7551P",
+      "score": 25500.0,
+      "est": true,
+      "row": "EPYC Naples (Zen)",
+      "col": "主流",
+      "tier": 5,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 9335",
+      "score": 23858.0,
+      "est": true,
+      "row": "EPYC Genoa (Zen 4)",
+      "col": "主流",
+      "tier": 5,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 9474F",
+      "score": 23699.0,
+      "est": true,
+      "row": "EPYC Genoa (Zen 4)",
+      "col": "主流",
+      "tier": 5,
+      "variants": [],
+      "platform": "服务器 CPU"
+    },
+    {
+      "name": "EPYC 9274F",
+      "score": 23051.0,
+      "est": true,
+      "row": "EPYC Genoa (Zen 4)",
+      "col": "主流",
+      "tier": 5,
+      "variants": [],
+      "platform": "服务器 CPU"
+    }
+  ]
+}

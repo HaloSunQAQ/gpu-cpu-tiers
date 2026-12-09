@@ -1,0 +1,26 @@
+{
+  "file": "data/verify/手机SoC-联发科-03.json",
+  "sheet": "手机SoC·联发科",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "天玑 8050",
+      "field": "score",
+      "current": 2219,
+      "suggested": 3089,
+      "severity": "high",
+      "source": "https://www.socpk.com/chart/geekbench-6 ; https://nanoreview.net/en/soc/mediatek-dimensity-8050 ; https://nanoreview.net/en/soc/mediatek-dimensity-1200",
+      "note": "天玑 8050 是 2023 年天玑 1200 的更名版：NanoReview 对两者列出的架构、内存与 GPU 频率完全一致（1×Cortex-A78 3.0GHz + 3×A78 2.6GHz + 4×A55 2.0GHz，Mali-G77 MP9 @886MHz，LPDDR4X 2133MHz），单核也几乎相同（8050 为 1146、1200 为 1143）。极客湾 SOCPK 直接把这颗芯片合并记为「天玑 1200(8050)」，Geekbench 6 单核 1105 / 多核 3252，×0.95 = 3089，恰好等于本表天玑 1200 的 3089。NanoReview 的 8050 多核仅 2336，与其自身 1200 的 3353 相差 30%，与其单核基本持平的事实矛盾，属于典型的多核样本/降频异常数据。当前 2219 比应有值低约 28%，建议改为 3089（同表内的天玑 1200）。"
+    },
+    {
+      "name": "天玑 6020",
+      "field": "score",
+      "current": 1930,
+      "suggested": 1730,
+      "severity": "medium",
+      "source": "https://www.socpk.com/chart/geekbench-6 ; https://nanoreview.net/en/soc/mediatek-dimensity-6020 ; https://nanoreview.net/en/soc/mediatek-dimensity-700",
+      "note": "天玑 6020 与 2020 年的天玑 700 是同一颗芯片（2×Cortex-A76 2.2GHz + 6×A55 2.0GHz），极客湾 SOCPK 直接合并记为「天玑 700(6020)」，Geekbench 6 单核 702 / 多核 1821，×0.95 = 1730，与本表天玑 700 的 1730 完全一致；但本表 6020 给到 1930，同硅片在同表内相差 11.6%（+200 分）。按幅度应属 high，因 NanoReview 自身对 6020 记多核 2032（对应本表 1930）、对 700 记 1736，两家来源本就有分歧，故降为中风险，供统一口径后再定。"
+    }
+  ],
+  "unverifiable": []
+}

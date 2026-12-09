@@ -1,0 +1,26 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-高通-02.json",
+  "sheet": "手机SoC·高通",
+  "checked": 20,
+  "findings": [
+    {
+      "name": "骁龙 855+",
+      "field": "score",
+      "current": 2721.0,
+      "suggested": 2950.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Qualcomm-Snapdragon-855-Plus-855.435260.0.html",
+      "note": "方向性错误：855+ 是 855 的超频版（Cortex-A76 prime 2.96GHz vs 2.84GHz，极客湾 socpk 芯片库同款备注），分数不可能低于 855；本表 855 已是 2852，855+ 却只有 2721，比基准型号还低 4.8%。极客湾（socpk.com GB6 多核）收录 855 = 3002 → ×0.95 = 2852（与本表 855 完全吻合），但未收录 855+；NoteBookCheck 实测 855+ = 2926、855 = 2829（855+ 高 3.4%）。按 855 的 3002 上浮同比例推算 855+ ≈ 3100 GB6 → 2950。建议改 2950，并重排到 7 Gen 3（2955）与 6 Gen 3（2850）之间。"
+    },
+    {
+      "name": "骁龙 4 Gen 4",
+      "field": "score",
+      "current": 2212.0,
+      "suggested": 2100.0,
+      "severity": "medium",
+      "source": "https://www.notebookcheck.net/Qualcomm-Snapdragon-4-Gen-4-Processor-Benchmarks-and-Specs.1353439.0.html",
+      "note": "偏高约 5%。现分数反推 GB6 多核 = 2328；NoteBookCheck 汇总为 2217.5，其 4 Gen 5 首发稿同样给出 4 Gen 4「多核约 2210」（https://www.notebookcheck-cn.com/4-Gen-5-OPPO-A7-Pro-Max-Geekbench.1350925.0.html），×0.95 ≈ 2100。旁证：本表 4 Gen 5 = 2138 恰好等于 2250×0.95，而该稿实测 4 Gen 5（2250）略高于 4 Gen 4（约 2210）——本表却把 4 Gen 4 排在 4 Gen 5 之上，高低关系颠倒。改 2100 后 4 Gen 4 落在 4 Gen 2（2132，对应 socpk 2244，吻合）之下，与「4 Gen 2 ≈ 2246 > 4 Gen 4 ≈ 2217」的实测一致。"
+    }
+  ],
+  "unverifiable": []
+}

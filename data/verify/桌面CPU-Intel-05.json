@@ -1,0 +1,206 @@
+{
+  "sheet": "桌面CPU·Intel",
+  "part": 5,
+  "entries": [
+    {
+      "name": "Processor N250",
+      "score": 3050.0,
+      "est": false,
+      "row": "2025–2026 · Ultra 200S Plus",
+      "col": "入门",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-2500K",
+      "score": 2826.0,
+      "est": true,
+      "row": "2011 · Sandy Bridge",
+      "col": "5 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-6100",
+      "score": 2565.0,
+      "est": false,
+      "row": "2015–2016 · Skylake",
+      "col": "3 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-4130",
+      "score": 2306.0,
+      "est": true,
+      "row": "2013 · Haswell",
+      "col": "3 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-3220",
+      "score": 2068.0,
+      "est": true,
+      "row": "2012 · Ivy Bridge",
+      "col": "3 系",
+      "tier": 2,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-2100",
+      "score": 1710.0,
+      "est": true,
+      "row": "2011 · Sandy Bridge",
+      "col": "3 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-975",
+      "score": 1662.0,
+      "est": true,
+      "row": "2008–2009 · Core i7 (Nehalem)",
+      "col": "9 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-965",
+      "score": 1631.0,
+      "est": true,
+      "row": "2008–2009 · Core i7 (Nehalem)",
+      "col": "9 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-870",
+      "score": 1567.0,
+      "est": true,
+      "row": "2008–2009 · Core i7 (Nehalem)",
+      "col": "7 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i7-920",
+      "score": 1500.0,
+      "est": true,
+      "row": "2008–2009 · Core i7 (Nehalem)",
+      "col": "7 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-680",
+      "score": 1067.0,
+      "est": true,
+      "row": "2010 · Core i7 (Westmere)",
+      "col": "5 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i5-750",
+      "score": 1023.0,
+      "est": true,
+      "row": "2008–2009 · Core i7 (Nehalem)",
+      "col": "5 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-550",
+      "score": 1011.0,
+      "est": true,
+      "row": "2010 · Core i7 (Westmere)",
+      "col": "3 系",
+      "tier": 1,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Core 2 Extreme QX9650",
+      "score": 776.0,
+      "est": true,
+      "row": "2007 · Core 2 Quad",
+      "col": "9 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Core 2 Quad Q9650",
+      "score": 776.0,
+      "est": true,
+      "row": "2007 · Core 2 Quad",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Core 2 Extreme QX6800",
+      "score": 767.0,
+      "est": true,
+      "row": "2007 · Core 2 Quad",
+      "col": "9 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Core 2 Quad Q6600",
+      "score": 700.0,
+      "est": true,
+      "row": "2007 · Core 2 Quad",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "i3-530",
+      "score": 666.0,
+      "est": true,
+      "row": "2008–2009 · Core i7 (Nehalem)",
+      "col": "3 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Pentium EE 840",
+      "score": 481.0,
+      "est": true,
+      "row": "2004–2005 · Pentium 4",
+      "col": "9 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    },
+    {
+      "name": "Core 2 Duo E8600",
+      "score": 384.0,
+      "est": true,
+      "row": "2006 · Core 2 Duo",
+      "col": "7 系",
+      "tier": 0,
+      "variants": [],
+      "platform": "桌面 CPU"
+    }
+  ]
+}

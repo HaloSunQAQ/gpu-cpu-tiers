@@ -1,0 +1,29 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-谷歌-01.json",
+  "sheet": "手机SoC·谷歌",
+  "checked": 6,
+  "findings": [
+    {
+      "name": "Tensor G2",
+      "field": "row",
+      "current": "2021 · 2 颗",
+      "suggested": "2022 · 1 颗",
+      "severity": "high",
+      "source": "https://nanoreview.net/en/soc/google-tensor-g2",
+      "note": "Tensor G2 是 Pixel 7 / 7 Pro / 7a / Pixel Fold 的首发芯片，2022 年 10 月 6 日发布（NanoReview 页「Announced | October 2022」，机型：Pixel 7）。本站把它和 2021 年 10 月发布的 Tensor G1（Pixel 6 系列）放进同一行「2021 · 2 颗」，代际行错了整整一年：2021 行应只剩 Tensor G1，即「2021 · 1 颗」，Tensor G2 单独占「2022 · 1 颗」。根源在数据层 data/soc_raw.json 里 Tensor G2 的 year 字段被写成 2021，建议一并改正。全表 6 条中仅此一条年份有误，其余 G1=2021、G3=2023、G4=2024、G5=2025、G6=2026 与发布年份吻合。"
+    },
+    {
+      "name": "Tensor G2",
+      "field": "score",
+      "current": 3674.0,
+      "suggested": 3300.0,
+      "severity": "medium",
+      "source": "https://browser.geekbench.com/android_devices/google-pixel-7",
+      "note": "现值 3674 反推 GB6 多核 3867，取自 NanoReview 聚合。但 Geekbench 官方 Browser 的机型均值明显更低：Pixel 7 多核 3,335、Pixel 7 Pro 3,349、Pixel 7a 3,274（同页 Google Benchmarks 表），×0.95 ≈ 3,120–3,180。另一路独立数据也支持低值：芯智讯引 Geekbench 库的 Pixel 7 Pro 多核 3,498（×0.95=3,323）。旁证说明偏差来自 NanoReview 该系列聚合偏高而非本表算错：同一份 NanoReview 对 Tensor G1 给 3,595，而极客湾实测 3,167、Geekbench Browser Pixel 6 为 3,195–3,228——本表 G1 用了极客湾值（3,009，吻合），G2 因为极客湾没测才退回 NanoReview，结果沿用了它约 10% 的偏高。建议按 3,450 左右取 3,280（区间 3,170–3,330）。"
+    }
+  ],
+  "unverifiable": [
+    "Tensor G5",
+    "Tensor G6"
+  ]
+}

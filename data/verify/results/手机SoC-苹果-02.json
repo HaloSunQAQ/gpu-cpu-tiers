@@ -1,0 +1,17 @@
+{
+  "file": "C:/Users/user/Desktop/项目助手/gpu-cpu-tiers/data/verify/手机SoC-苹果-02.json",
+  "sheet": "手机SoC·苹果",
+  "checked": 3,
+  "findings": [
+    {
+      "name": "A11",
+      "field": "score",
+      "current": 1737.0,
+      "suggested": 1870.0,
+      "severity": "medium",
+      "source": "https://www.neoteo.com/en/apple/iphone-x",
+      "note": "本表 1737 正好等于 NanoReview 的 A11 Geekbench 6 多核 1828×0.95（1828×0.95=1736.6），口径没错；问题是 NR 那个 1828 其实是它库里单条 iPhone 8 成绩（2026-05-13，单核 1093），而不是均值——NR 自己收集的其余 A11 实测是 iPhone X 的 2393（2026-06-03）与 2629（2026-01-08）（https://nanoreview.net/en/benchmark-ranking/apple-a11-bionic ）。独立设备级数据也多落在 1900 以上：NeoTeo 的 iPhone X GB6 多核 1931（单核 1025）、check-mac 的 iPhone X GB6 多核 1997（https://www.check-mac.com/fr/product_benchmark-apple_iphone_x_5.8_2017-geekbench_6 ）、太平洋电脑网实测区间 2015–2038（https://g.pconline.com.cn/x/itbk/40352.html ）。取 1931/1997 的中位约 1965，×0.95≈1866–1870，本表约低 7%，属 medium；不建议按 2300+ 的高分离群值上修到 2200，故只建议 1860–1880 区间。另：A9=963 与 A10=1410 分别精确等于 NR 的 GB6 多核 1014、1484 ×0.95，且与外部来源差异均在 5% 内，判为一致；三行的年份行（2017/2016/2015，按发布年）、col（A 系）与 tier 档位（1000–2000→tier1、<1000→tier0）均与 lib/data.json 的档位阈值自洽，无 row/col/name 差异。"
+    }
+  ],
+  "unverifiable": []
+}
