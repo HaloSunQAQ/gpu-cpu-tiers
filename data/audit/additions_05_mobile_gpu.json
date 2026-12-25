@@ -1,0 +1,50 @@
+[
+  {
+    "sheet": "移动GPU·NVIDIA",
+    "row": "Ampere (RTX 30 Mobile)",
+    "col": "50",
+    "mode": "sorted",
+    "items": [
+      [
+        "RTX 3050 6GB Laptop",
+        "4696"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动GPU·NVIDIA",
+    "row": "Maxwell (GTX 8xxM/9xxM)",
+    "col": "50",
+    "mode": "append",
+    "items": [
+      [
+        "GTX 950M",
+        "971"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动GPU·NVIDIA",
+    "row": "Maxwell (GTX 8xxM/9xxM)",
+    "col": "30 · GT",
+    "mode": "append",
+    "items": [
+      [
+        "GT 940M",
+        "377"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动GPU·AMD",
+    "row": "2025–2026 · RDNA 3.5 核显（Ryzen AI Max+）",
+    "col": "800",
+    "mode": "sorted",
+    "items": [
+      [
+        "Radeon 8050S (核显)",
+        "9502"
+      ]
+    ]
+  }
+]

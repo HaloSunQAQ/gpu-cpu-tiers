@@ -1,0 +1,150 @@
+[
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2022 · Raptor Lake",
+    "col": "5 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i5-13400/F",
+        "14311/14311"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2024 · Ultra 200S (Arrow Lake)",
+    "col": "5 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "Ultra 5 225/F",
+        "17059/16114"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2024 · Ultra 200S (Arrow Lake)",
+    "col": "3 系",
+    "mode": "append",
+    "items": [
+      [
+        "Ultra 3 205",
+        "~13400"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2025–2026 · Ultra 200S Plus",
+    "col": "入门",
+    "mode": "sorted",
+    "items": [
+      [
+        "Core 5 120",
+        "~12236"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2013 · Haswell",
+    "col": "7 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i7-4770",
+        "~4415"
+      ],
+      [
+        "i7-4790",
+        "~4564"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2013 · Haswell",
+    "col": "5 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i5-4590",
+        "~3167"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2020 · Comet Lake",
+    "col": "3 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i3-10100/F",
+        "5565/5565"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2012 · Ivy Bridge",
+    "col": "7 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i7-3770",
+        "~3650"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2012 · Ivy Bridge",
+    "col": "5 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i5-3470",
+        "~2603"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2011 · Sandy Bridge",
+    "col": "7 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i7-2600",
+        "~3289"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2011 · Sandy Bridge",
+    "col": "5 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i5-2400",
+        "~2011"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·Intel",
+    "row": "2017 · Kaby Lake",
+    "col": "入门",
+    "mode": "append",
+    "items": [
+      [
+        "Pentium G4560",
+        "2160"
+      ]
+    ]
+  }
+]

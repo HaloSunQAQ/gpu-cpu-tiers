@@ -7,7 +7,7 @@
 
 1. 目录 `C:\Users\user\Desktop\项目助手\gpu-cpu-tiers\`，自己就是 git 仓库（`main`），工作区干净，最新提交 `759039d`，已 push 且 Pages 已上线。
 2. 成品：**29 张数据表 + 说明页，1253 个型号（1208 有分数 / 45 无分数）**；xlsx 共 30 个工作表（29 数据表 + 说明）。
-3. 线上三处：GitHub <https://github.com/HaloSunQAQ/gpu-cpu-tiers>、Pages <https://halosunqaq.github.io/gpu-cpu-tiers/>、npm `gpu-cpu-tiers@1.4.1`（**已发布**，2026-12-24）。
+3. 线上三处：GitHub <https://github.com/HaloSunQAQ/gpu-cpu-tiers>、Pages <https://halosunqaq.github.io/gpu-cpu-tiers/>、npm `gpu-cpu-tiers@1.4.2`（已 stage 待批准；已发布最新 1.4.1）。
 4. **不要再用 `CPU-GPU-SoC_代际档位表_v2.univer` 当数据源**——它停在 25 张表时代，早已落后。现在的真实源是 `CPU-GPU-SoC_代际档位表_v2.xlsx`（用 openpyxl 直接改是安全的，已验证往返不掉样式；`.univer` 若导出覆盖会丢数据）。
 5. 有 **9 张表是从 `data/extra_sheets.json` 重建的**：专业显卡 ×3、服务器 CPU ×2、计算卡 ×4。改这 9 张请改 JSON（或 `data/research/*.json` 后合并），再跑 `python scripts/build_extra_sheets.py`；直接改 xlsx 里这 9 张会被下次重建冲掉。
 6. 任何 xlsx / JSON 改动之后，必须跑 `python scripts/build_site_data.py` 重新生成 `docs/data.js` 和 `lib/data.json`，再 `npm test`。
@@ -24,28 +24,28 @@
 - 线上入口：
   - GitHub 仓库：<https://github.com/HaloSunQAQ/gpu-cpu-tiers>（public，`main`，Pages 源 = `main` 的 `/docs`）
   - 站点：<https://halosunqaq.github.io/gpu-cpu-tiers/>
-  - npm：<https://www.npmjs.com/package/gpu-cpu-tiers>，当前 latest `1.4.1`
+  - npm：<https://www.npmjs.com/package/gpu-cpu-tiers>，已发布 latest `1.4.1`，1.4.2 已 stage 待批准
 
 ---
 
-## 2. 当前状态快照（2026-12-25）
+## 2. 当前状态快照（2026-12-26）
 
 | 分组 | 工作表（xlsx 内部名） | 行数 | 条目数 |
 |---|---|---:|---:|
-| 桌面显卡 | 桌面GPU·NVIDIA / 桌面GPU·AMD / 桌面GPU·Intel / 桌面GPU·国产 | 15 / 14 / 2 / 8 | 94 / 84 / 5 / 19 |
-| 专业显卡 | 专业显卡·NVIDIA / 专业显卡·AMD / 专业显卡·Intel | 12 / 10 / 2 | 48 / 40 / 8 |
-| 计算卡 | 计算卡·NVIDIA / 计算卡·AMD / 计算卡·Intel / 计算卡·华为 | 9 / 6 / 4 / 6 | 29 / 15 / 8 / 12 |
-| 移动显卡 | 移动GPU·NVIDIA / 移动GPU·AMD / 移动GPU·Intel | 14 / 12 / 5 | 56 / 40 / 10 |
-| 桌面 CPU | 桌面CPU·Intel / 桌面CPU·AMD | 22 / 18 | 117 / 89 |
-| 服务器 CPU | 服务器CPU·Intel / 服务器CPU·AMD | 17 / 12 | 54 / 51 |
-| 移动 CPU | 移动CPU·Intel / 移动CPU·AMD | 22 / 17 | 114 / 81 |
+| 桌面显卡 | 桌面GPU·NVIDIA / 桌面GPU·AMD / 桌面GPU·Intel / 桌面GPU·国产 | 15 / 14 / 2 / 8 | 95 / 85 / 5 / 19 |
+| 专业显卡 | 专业显卡·NVIDIA / 专业显卡·AMD / 专业显卡·Intel | 13 / 11 / 2 | 52 / 42 / 8 |
+| 计算卡 | 计算卡·NVIDIA / 计算卡·AMD / 计算卡·Intel / 计算卡·华为 | 9 / 6 / 5 / 6 | 35 / 17 / 9 / 13 |
+| 移动显卡 | 移动GPU·NVIDIA / 移动GPU·AMD / 移动GPU·Intel | 14 / 12 / 5 | 59 / 41 / 10 |
+| 桌面 CPU | 桌面CPU·Intel / 桌面CPU·AMD | 22 / 18 | 130 / 103 |
+| 服务器 CPU | 服务器CPU·Intel / 服务器CPU·AMD | 17 / 12 | 54 / 53 |
+| 移动 CPU | 移动CPU·Intel / 移动CPU·AMD | 22 / 17 | 124 / 87 |
 | 手机 SoC | 手机SoC·高通 / 联发科 / 苹果 / 华为 / 三星 / 紫光展锐 / 谷歌 / 小米 | 13 / 10 / 12 / 9 / 11 / 6 / 5 / 2 | 76 / 84 / 23 / 26 / 27 / 15 / 6 / 2 |
 | 游戏机 | 游戏机·掌机 | 6 | 20 |
-| **合计** | **29 张数据表 + 说明** | | **1253 条（1208 有分 / 45 无分）** |
+| **合计** | **29 张数据表 + 说明** | | **1320 条（1266 有分 / 54 无分）** |
 
-- `package.json`：`version 1.4.1`，`npm test` = `node scripts/test_package.js`，当前输出 `ok · 1253 个型号 · 7 档色标`。
+- `package.json`：`version 1.4.2`，`npm test` = `node scripts/test_package.js`，当前输出 `ok · 1320 个型号 · 7 档色标`。
 - 覆盖时间：桌面 CPU / 显卡 / 专业显卡 / 服务器 CPU 从 **2000 年**到 2026 年；移动独显从 2001/2002 年起；手机 SoC 从 2014 年起。
-- 最近新增：**2026-12-22 补录 AMD Ryzen AI Max+ 395 / PRO 395 / PRO 495**（移动CPU·AMD 新行「2025–2026 · Zen 5 Halo（Ryzen AI Max+）」）及 **Radeon 8060S / 8065S 核显**（移动GPU·AMD 新行「2025–2026 · RDNA 3.5 核显」）。
+- 最近新增（2026-12-26 补漏，+67 条）：**R5 8400F / 8600G / 8500G、R7 7700X3D、R5 7500X3D、R3 3100、R5 3500X、R5 3400G、R3 3200G、Athlon 3000G**；桌面 Intel **i5-13400/F、Ultra 5 225/F、Ultra 3 205、Core 5 120、i7-4770/4790、i5-4590、i7-3770、i5-3470、i7-2600、i5-2400、i3-10100/F、Pentium G4560**；移动 **Ultra X9 388H、Ultra 7 366H/356H、Ultra 7 251HX、Core 9 270H、Core 5 220H、i7-13620H、i5-13420H、i7-10750H、i5-10300H、R9 365/465/HX 375、Ryzen AI Max+ 388、R7 8840HX、7735HS**；显卡 **RX 9050、GTX 1050 3GB、RTX 3050 6GB Laptop、GTX 950M、GT 940M、Radeon 8050S**；专业卡 **RTX A4500/A5500、Quadro RTX 8000、RTX PRO 4500 Blackwell、Radeon PRO W7700、Radeon AI PRO R9700**；服务器 **EPYC 9655P/9575F**；计算卡 **B300、H800、H20、L20、A100 SXM4 80GB、V100 32GB、MI355X、MI350P、Gaudi 3、昇腾 950DT**。
 - npm 版本历史：1.0.0/1.0.1 于 11-27 发布；1.0.2 12-02；1.1.0–1.4.0 于 12-14 集中发布；1.4.1 于 12-24 发布。**当前没有已知的待批准 staged 版本**。
 
 ---
@@ -201,11 +201,14 @@ python -m http.server 8811 --bind 127.0.0.1 -d docs   # 本地预览 http://127.
 
 - `lib/index.js`（find / level / tierOf / format）、`lib/cli.js`（`npx gpu-cpu-tiers <型号>`）、`lib/data.json`（生成）。`package.json` files 只含 `lib/` 的 3 个文件 + README + LICENSE*。
 - `npm test` 跑 `scripts/test_package.js`，需要输出 `ok · N 个型号 · 7 档色标`。
-- 当前 `1.4.1`，registry latest = 1.4.1（2026-12-24 发布）。发版流程见 §9。
+- 当前 `1.4.2`（已 stage 待批准），registry latest = 1.4.1（2026-12-24 发布）。发版流程见 §9。
 
 ---
 
 ## 7. 数据校验（2026-12）结果与遗留
+
+- 2026-12-26 补漏审计（用户问 R5 8400 + 检查全不全）：10 个子代理查漏，+67 条 → 1320 条（1266 有分 / 54 无分）。详见 `data/audit/report.md`；补录脚本 `scripts/add_cell_models.py`（配置在 `data/audit/additions_*.json`）。仍未补的缺口（HEDT/Threadripper、移动核显/MX、2025–26 掌机、2026 新 Ryzen 8000 refresh 等）也列在报告第四节。
+
 
 - 上一轮用大量只读子代理做了全校验：当时 1185 条、70 批；共 198 条发现（high 88 / medium 90 / low 20）。
 - 对 88 条 high 做了 8 批终审仲裁：**apply 73 / uncertain 10 / reject 5**。其中 **51 条数字分数修正项（去重后 46 个单元格）已全部落表**——`scripts/apply_score_fixes.py` 自动填了 41 个，另有 5 个位于变体格（R9 7900、i7-10700、Arc A370M、Arc A730M、GTX 1050）手动修正；**22 条结构改动尚未落表**（以 `data/verify/decisions/*.json` 为准；`report.md` 文本写 apply 74、且 RX 7600M 重复列了一次，是早期统计笔误，实际去重后 73 apply）。

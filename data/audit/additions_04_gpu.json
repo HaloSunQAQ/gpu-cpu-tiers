@@ -1,0 +1,26 @@
+[
+  {
+    "sheet": "桌面GPU·AMD",
+    "row": "2025–2026 · RDNA 4",
+    "col": "500 · 400",
+    "mode": "append",
+    "items": [
+      [
+        "RX 9050",
+        "8866"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面GPU·NVIDIA",
+    "row": "Pascal (GTX 10)",
+    "col": "50",
+    "mode": "sorted",
+    "items": [
+      [
+        "GTX 1050 3GB",
+        "2048"
+      ]
+    ]
+  }
+]

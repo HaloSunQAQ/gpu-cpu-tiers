@@ -356,6 +356,34 @@
           "model": "RTX PRO 6000 Blackwell",
           "score": 51776,
           "est": false
+        },
+        {
+          "arch": "Ampere",
+          "year": "2020–2021",
+          "model": "RTX A4500",
+          "score": 12815,
+          "est": false
+        },
+        {
+          "arch": "Ampere",
+          "year": "2020–2021",
+          "model": "RTX A5500",
+          "score": 15878,
+          "est": false
+        },
+        {
+          "arch": "Turing",
+          "year": "2018",
+          "model": "Quadro RTX 8000",
+          "score": 13586,
+          "est": false
+        },
+        {
+          "arch": "Blackwell",
+          "year": "2025",
+          "model": "RTX PRO 4500 Blackwell",
+          "score": 19760,
+          "est": false
         }
       ],
       "footnote": "口径：3DMark Time Spy Graphics 显卡分（桌面单卡，不是整机总分）。列按绝对分切：≥16000 旗舰 / 8000–16000 高端 / 4000–8000 主流 / <4000 入门；带 ~ 为同芯片消费卡/旧版 3DMark/PassMark 折算的估算——2000–2015 的专业卡跑不了 Time Spy，只能作档位参考，二手价格与成色才是主要变量。列是本表内的相对定位，颜色才是全站绝对档位。",
@@ -662,6 +690,20 @@
           "model": "Radeon Pro W7500",
           "score": 6500,
           "est": true
+        },
+        {
+          "arch": "RDNA3",
+          "year": "2023",
+          "model": "Radeon PRO W7700",
+          "score": 15693,
+          "est": false
+        },
+        {
+          "arch": "RDNA4",
+          "year": "2025",
+          "model": "Radeon AI PRO R9700",
+          "score": 28325,
+          "est": false
         }
       ],
       "footnote": "口径：同 NVIDIA 专业卡表。2000–2015 的 FireGL/FirePro 跑不了 Time Spy，分数按同芯片消费卡（TS≈FS×0.339）或 PassMark×1.15 折算，带 ~；W6400 为真实值。二手入门卡（W2100/W4100/WX 3100 等）也收进来，方便按预算捡卡。列是本表内定位，颜色是绝对档位。",
@@ -1532,6 +1574,20 @@
           "model": "Opteron 6366 HE",
           "score": 3058,
           "est": true
+        },
+        {
+          "arch": "EPYC Turin (Zen 5)",
+          "year": "2024",
+          "model": "EPYC 9655P",
+          "score": 121254,
+          "est": false
+        },
+        {
+          "arch": "EPYC Turin (Zen 5)",
+          "year": "2024",
+          "model": "EPYC 9575F",
+          "score": 111149,
+          "est": false
         }
       ],
       "footnote": "口径：Cinebench R23 多核，单路（1P）。列按绝对分切：≥70000 旗舰 / 40000–70000 高端 / 18000–40000 主流 / <18000 入门；带 ~ 为按每核·GHz 系数外推的估算。既有 Opteron 行沿用 PassMark÷2 口径，比真实 R23 低约 20–25%，新补型号为保持排序一致沿用同口径；R23 有 128 核/256 线程上限，不采用双路分÷2。列是本表内定位，颜色是绝对档位。",
@@ -1763,6 +1819,48 @@
           "model": "B200",
           "score": null,
           "est": false
+        },
+        {
+          "arch": "Blackwell",
+          "year": "2025",
+          "model": "B300（Blackwell Ultra）",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Hopper",
+          "year": "2023",
+          "model": "H800",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Hopper",
+          "year": "2023",
+          "model": "H20",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ada (L-series)",
+          "year": "2023",
+          "model": "L20",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ampere (A-series)",
+          "year": "2020",
+          "model": "A100 SXM4 80GB",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Volta (Tesla V)",
+          "year": "2018",
+          "model": "Tesla V100 32GB",
+          "score": 13866,
+          "est": true
         }
       ],
       "footnote": "口径：3DMark Time Spy Graphics。Tesla/Data Center 卡多数没有显示输出，A30/A100/A800/H100/H200/B200 在 TCC 模式下 3DMark 无法识别，统一放「无 Time Spy 成绩」列；带 ~ 为按同芯片/同功耗折算的估算。二手市场常见 P40/P4/P100/V100，显存与功耗比跑分更影响用途。列是本表内定位，颜色是绝对分档。"
@@ -1895,6 +1993,20 @@
           "model": "Instinct MI350X",
           "score": null,
           "est": false
+        },
+        {
+          "arch": "CDNA4 (MI350)",
+          "year": "2025",
+          "model": "Instinct MI355X",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "CDNA4 (MI350)",
+          "year": "2026",
+          "model": "Instinct MI350P",
+          "score": null,
+          "est": false
         }
       ],
       "footnote": "口径：同 NVIDIA 计算卡表。MI100 及之后的 CDNA 卡没有 Windows 驱动/显示输出，3DMark 跑不了，放「无 Time Spy 成绩」列；MI6/MI8 的 arch 沿用 GCN/Vega 归档，note 已注明真实核心。二手 MI50/MI60 常见于本地 AI。"
@@ -1976,6 +2088,13 @@
           "arch": "Xe3P (Crescent Island)",
           "year": 2026,
           "model": "D-Series GPU（Crescent Island）",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Gaudi (AI 加速器)",
+          "year": "2024",
+          "model": "Gaudi 3",
           "score": null,
           "est": false
         }
@@ -2087,6 +2206,13 @@
           "arch": "Ascend 950 (2026–)",
           "year": 2026,
           "model": "Atlas 350 加速卡（950PR）",
+          "score": null,
+          "est": false
+        },
+        {
+          "arch": "Ascend 950 (2026–)",
+          "year": "2026",
+          "model": "昇腾 950DT",
           "score": null,
           "est": false
         }

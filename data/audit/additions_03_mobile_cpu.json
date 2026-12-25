@@ -1,0 +1,162 @@
+[
+  {
+    "sheet": "移动CPU·Intel",
+    "row": "2025–2026 · Ultra 200 Plus / Ultra 300",
+    "col": "9 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "Ultra X9 388H",
+        "17663"
+      ],
+      [
+        "Core 9 270H",
+        "18000"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动CPU·Intel",
+    "row": "2025–2026 · Ultra 200 Plus / Ultra 300",
+    "col": "7 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "Ultra 7 356H",
+        "18187.5"
+      ],
+      [
+        "Ultra 7 366H",
+        "18290"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动CPU·Intel",
+    "row": "2025–2026 · Ultra 200 Plus / Ultra 300",
+    "col": "5 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "Core 5 220H",
+        "11198"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动CPU·Intel",
+    "row": "2024–2025 · Ultra 200 (Arrow/Lunar Lake)",
+    "col": "7 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "Ultra 7 251HX",
+        "26001"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动CPU·Intel",
+    "row": "2023 · Raptor Lake 移动版",
+    "col": "7 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i7-13620H",
+        "15176"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动CPU·Intel",
+    "row": "2023 · Raptor Lake 移动版",
+    "col": "5 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i5-13420H",
+        "11084"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动CPU·Intel",
+    "row": "2020 · Comet Lake 移动版",
+    "col": "7 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i7-10750H",
+        "7463.5"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动CPU·Intel",
+    "row": "2020 · Comet Lake 移动版",
+    "col": "5 系",
+    "mode": "sorted",
+    "items": [
+      [
+        "i5-10300H",
+        "5106"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动CPU·AMD",
+    "row": "2025–2026 · Zen 5 Halo（Ryzen AI Max+）",
+    "col": "R9",
+    "mode": "sorted",
+    "items": [
+      [
+        "Ryzen AI Max+ 388",
+        "18759"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动CPU·AMD",
+    "row": "2024–2025 · Zen 5 (Strix/Fire Range)",
+    "col": "R9",
+    "mode": "sorted",
+    "items": [
+      [
+        "R9 465",
+        "17462.5"
+      ],
+      [
+        "R9 365",
+        "18698"
+      ],
+      [
+        "R9 HX 375",
+        "21812"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动CPU·AMD",
+    "row": "2024 · Zen 4 刷新",
+    "col": "R7",
+    "mode": "sorted",
+    "items": [
+      [
+        "R7 8840HX",
+        "25265"
+      ]
+    ]
+  },
+  {
+    "sheet": "移动CPU·AMD",
+    "row": "2023 · Zen 4",
+    "col": "R7",
+    "mode": "sorted",
+    "items": [
+      [
+        "R7 7735HS",
+        "13106"
+      ]
+    ]
+  }
+]

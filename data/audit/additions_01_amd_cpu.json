@@ -1,0 +1,110 @@
+[
+  {
+    "sheet": "桌面CPU·AMD",
+    "row": "2022 · Zen 4",
+    "col": "R7",
+    "mode": "append",
+    "items": [
+      [
+        "R7 7700X3D",
+        "17885"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·AMD",
+    "row": "2022 · Zen 4",
+    "col": "R5",
+    "mode": "sorted",
+    "items": [
+      [
+        "R5 7500X3D",
+        "12414"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·AMD",
+    "row": "2019 · Zen 2",
+    "col": "R3",
+    "mode": "sorted",
+    "items": [
+      [
+        "R3 3100",
+        "5627"
+      ],
+      [
+        "R3 PRO 4350G",
+        "5942"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·AMD",
+    "row": "2019 · Zen 2",
+    "col": "R5",
+    "mode": "append",
+    "items": [
+      [
+        "R5 3500X",
+        "6717"
+      ],
+      [
+        "R5 PRO 4650G",
+        "9173"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·AMD",
+    "row": "2019 · Zen 2",
+    "col": "R7",
+    "mode": "append",
+    "items": [
+      [
+        "R7 PRO 4750G",
+        "12693"
+      ],
+      [
+        "R7 PRO 4750GE",
+        "9995"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·AMD",
+    "row": "2018 · Zen+",
+    "col": "R5",
+    "mode": "sorted",
+    "items": [
+      [
+        "R5 3400G",
+        "4776"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·AMD",
+    "row": "2018 · Zen+",
+    "col": "R3",
+    "mode": "sorted",
+    "items": [
+      [
+        "R3 3200G",
+        "3292"
+      ]
+    ]
+  },
+  {
+    "sheet": "桌面CPU·AMD",
+    "row": "2018 · Zen+",
+    "col": "入门",
+    "mode": "append",
+    "items": [
+      [
+        "Athlon 3000G",
+        "2163"
+      ]
+    ]
+  }
+]
